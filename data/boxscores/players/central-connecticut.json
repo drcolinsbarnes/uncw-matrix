@@ -52,14 +52,14 @@
    "num": "13",
    "pos": "MID",
    "totals": {
-    "gp": 18,
-    "starts": 17,
-    "min": 1219,
+    "gp": 19,
+    "starts": 18,
+    "min": 1301,
     "sh": 12,
     "sog": 7,
     "g": 1,
     "a": 1,
-    "fouls": 1,
+    "fouls": 3,
     "yc": 2,
     "rc": 0,
     "pk_g": 0,
@@ -409,6 +409,25 @@
      "yc": 1,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "MID",
+     "num": "13",
+     "min": 82,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 2,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -418,9 +437,9 @@
    "num": "21",
    "pos": "def",
    "totals": {
-    "gp": 15,
+    "gp": 16,
     "starts": 5,
-    "min": 435,
+    "min": 452,
     "sh": 5,
     "sog": 2,
     "g": 0,
@@ -718,6 +737,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "DEF",
+     "num": "21",
+     "min": 17,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -768,11 +806,11 @@
    "name": "DeFlorio, Taylor",
    "slug": "deflorio-taylor",
    "num": "31",
-   "pos": "gk",
+   "pos": "GK",
    "totals": {
-    "gp": 2,
+    "gp": 3,
     "starts": 1,
-    "min": 90,
+    "min": 99,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -785,10 +823,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 2,
-     "ga": 0,
-     "saves": 3,
-     "save_pct": 100.0
+     "gp": 3,
+     "ga": 1,
+     "saves": 6,
+     "save_pct": 85.7
     }
    },
    "matches": [
@@ -839,6 +877,30 @@
       "ga": 0,
       "saves": 2
      }
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "GK",
+     "num": "31",
+     "min": 9,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "09:17",
+      "ga": 1,
+      "saves": 3
+     }
     }
    ]
   },
@@ -848,9 +910,9 @@
    "num": "25",
    "pos": "mid",
    "totals": {
-    "gp": 16,
+    "gp": 17,
     "starts": 0,
-    "min": 263,
+    "min": 267,
     "sh": 6,
     "sog": 2,
     "g": 0,
@@ -1167,6 +1229,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "MID",
+     "num": "25",
+     "min": 4,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -1219,14 +1300,14 @@
    "num": "9",
    "pos": "fwd",
    "totals": {
-    "gp": 14,
+    "gp": 15,
     "starts": 5,
-    "min": 583,
+    "min": 600,
     "sh": 23,
     "sog": 11,
     "g": 3,
     "a": 3,
-    "fouls": 2,
+    "fouls": 3,
     "yc": 1,
     "rc": 0,
     "pk_g": 0,
@@ -1500,6 +1581,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "FWD",
+     "num": "9",
+     "min": 17,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 1,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -1509,9 +1609,9 @@
    "num": "11",
    "pos": "fwd",
    "totals": {
-    "gp": 18,
+    "gp": 19,
     "starts": 2,
-    "min": 394,
+    "min": 413,
     "sh": 5,
     "sog": 4,
     "g": 1,
@@ -1866,6 +1966,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "FWD",
+     "num": "11",
+     "min": 19,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -1918,9 +2037,9 @@
    "num": "1",
    "pos": "GK",
    "totals": {
-    "gp": 16,
-    "starts": 15,
-    "min": 1410,
+    "gp": 17,
+    "starts": 16,
+    "min": 1491,
     "sh": 1,
     "sog": 1,
     "g": 0,
@@ -1933,10 +2052,10 @@
     "shots_saved": 1,
     "shots_off_target": 0,
     "goalie": {
-     "gp": 16,
-     "ga": 17,
-     "saves": 87,
-     "save_pct": 83.7
+     "gp": 17,
+     "ga": 23,
+     "saves": 93,
+     "save_pct": 80.2
     }
    },
    "matches": [
@@ -2323,6 +2442,30 @@
       "ga": 1,
       "saves": 10
      }
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "GK",
+     "num": "1",
+     "min": 81,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "80:43",
+      "ga": 6,
+      "saves": 6
+     }
     }
    ]
   },
@@ -2332,9 +2475,9 @@
    "num": "12",
    "pos": null,
    "totals": {
-    "gp": 8,
+    "gp": 9,
     "starts": 0,
-    "min": 98,
+    "min": 113,
     "sh": 1,
     "sog": 1,
     "g": 0,
@@ -2499,6 +2642,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "",
+     "num": "12",
+     "min": 15,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -2594,9 +2756,9 @@
    "num": "7",
    "pos": "FWD",
    "totals": {
-    "gp": 17,
+    "gp": 18,
     "starts": 14,
-    "min": 822,
+    "min": 844,
     "sh": 18,
     "sog": 10,
     "g": 5,
@@ -2932,6 +3094,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "FWD",
+     "num": "7",
+     "min": 22,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -2984,9 +3165,9 @@
    "num": "4",
    "pos": "def",
    "totals": {
-    "gp": 14,
+    "gp": 15,
     "starts": 0,
-    "min": 314,
+    "min": 323,
     "sh": 4,
     "sog": 3,
     "g": 0,
@@ -3265,6 +3446,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "DEF",
+     "num": "4",
+     "min": 9,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -3274,9 +3474,9 @@
    "num": "26",
    "pos": "mid",
    "totals": {
-    "gp": 14,
+    "gp": 15,
     "starts": 0,
-    "min": 236,
+    "min": 243,
     "sh": 1,
     "sog": 1,
     "g": 1,
@@ -3555,6 +3755,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "MID",
+     "num": "26",
+     "min": 7,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -3564,9 +3783,9 @@
    "num": "3",
    "pos": "DEF",
    "totals": {
-    "gp": 17,
-    "starts": 15,
-    "min": 1360,
+    "gp": 18,
+    "starts": 16,
+    "min": 1401,
     "sh": 3,
     "sog": 3,
     "g": 0,
@@ -3902,6 +4121,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "DEF",
+     "num": "3",
+     "min": 41,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -3954,14 +4192,14 @@
    "num": "14",
    "pos": "DEF",
    "totals": {
-    "gp": 17,
-    "starts": 16,
-    "min": 1344,
+    "gp": 18,
+    "starts": 17,
+    "min": 1430,
     "sh": 3,
     "sog": 1,
     "g": 0,
     "a": 3,
-    "fouls": 2,
+    "fouls": 4,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
@@ -4292,6 +4530,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "",
+     "num": "14",
+     "min": 86,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 2,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -4616,9 +4873,9 @@
    "num": "28",
    "pos": "def",
    "totals": {
-    "gp": 1,
+    "gp": 2,
     "starts": 0,
-    "min": 21,
+    "min": 25,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -4642,6 +4899,25 @@
      "pos": "def",
      "num": "28",
      "min": 21,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "DEF",
+     "num": "28",
+     "min": 4,
      "sh": 0,
      "sog": 0,
      "g": 0,
@@ -4702,9 +4978,9 @@
    "num": "20",
    "pos": "DEF",
    "totals": {
-    "gp": 10,
-    "starts": 7,
-    "min": 594,
+    "gp": 11,
+    "starts": 8,
+    "min": 680,
     "sh": 1,
     "sog": 0,
     "g": 0,
@@ -4907,6 +5183,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "DEF",
+     "num": "20",
+     "min": 86,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -4916,14 +5211,14 @@
    "num": "8",
    "pos": "MID",
    "totals": {
-    "gp": 17,
-    "starts": 16,
-    "min": 1186,
+    "gp": 18,
+    "starts": 17,
+    "min": 1237,
     "sh": 25,
     "sog": 9,
     "g": 2,
     "a": 1,
-    "fouls": 2,
+    "fouls": 4,
     "yc": 1,
     "rc": 0,
     "pk_g": 0,
@@ -5254,6 +5549,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "MID",
+     "num": "8",
+     "min": 51,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 2,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -5360,9 +5674,9 @@
    "num": "22",
    "pos": "def",
    "totals": {
-    "gp": 5,
+    "gp": 6,
     "starts": 1,
-    "min": 131,
+    "min": 139,
     "sh": 1,
     "sog": 0,
     "g": 0,
@@ -5470,6 +5784,68 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "DEF",
+     "num": "22",
+     "min": 8,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    }
+   ]
+  },
+  {
+   "name": "Orellana, Stella",
+   "slug": "orellana-stella",
+   "num": "19",
+   "pos": "FWD",
+   "totals": {
+    "gp": 1,
+    "starts": 0,
+    "min": 4,
+    "sh": 0,
+    "sog": 0,
+    "g": 0,
+    "a": 0,
+    "fouls": 0,
+    "yc": 0,
+    "rc": 0,
+    "pk_g": 0,
+    "shot_pct": null,
+    "shots_saved": null,
+    "shots_off_target": null
+   },
+   "matches": [
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "FWD",
+     "num": "19",
+     "min": 4,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -5479,9 +5855,9 @@
    "num": "10",
    "pos": "FWD",
    "totals": {
-    "gp": 14,
-    "starts": 6,
-    "min": 474,
+    "gp": 15,
+    "starts": 7,
+    "min": 497,
     "sh": 10,
     "sog": 5,
     "g": 2,
@@ -5760,6 +6136,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "FWD",
+     "num": "10",
+     "min": 23,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -5905,11 +6300,11 @@
    "name": "Powers, Riley",
    "slug": "powers-riley",
    "num": "2",
-   "pos": "MID",
+   "pos": "FWD",
    "totals": {
-    "gp": 18,
-    "starts": 16,
-    "min": 1044,
+    "gp": 19,
+    "starts": 17,
+    "min": 1098,
     "sh": 42,
     "sog": 21,
     "g": 8,
@@ -6264,6 +6659,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "",
+     "num": "2",
+     "min": 54,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -6273,14 +6687,14 @@
    "num": "16",
    "pos": "MID",
    "totals": {
-    "gp": 17,
-    "starts": 16,
-    "min": 1269,
+    "gp": 18,
+    "starts": 17,
+    "min": 1344,
     "sh": 16,
     "sog": 5,
     "g": 3,
     "a": 1,
-    "fouls": 2,
+    "fouls": 3,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
@@ -6611,6 +7025,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "MID",
+     "num": "16",
+     "min": 75,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 1,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -6620,20 +7053,20 @@
    "num": "6",
    "pos": "DEF",
    "totals": {
-    "gp": 14,
-    "starts": 12,
-    "min": 939,
-    "sh": 4,
+    "gp": 15,
+    "starts": 13,
+    "min": 1029,
+    "sh": 5,
     "sog": 3,
     "g": 0,
     "a": 3,
-    "fouls": 0,
+    "fouls": 1,
     "yc": 1,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 75.0,
+    "shot_pct": 60.0,
     "shots_saved": 3,
-    "shots_off_target": 1
+    "shots_off_target": 2
    },
    "matches": [
     {
@@ -6901,6 +7334,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "DEF",
+     "num": "6",
+     "min": 90,
+     "sh": 1,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 1,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -6996,14 +7448,14 @@
    "num": "23",
    "pos": "DEF",
    "totals": {
-    "gp": 18,
-    "starts": 17,
-    "min": 1571,
+    "gp": 19,
+    "starts": 18,
+    "min": 1661,
     "sh": 5,
     "sog": 2,
     "g": 1,
     "a": 0,
-    "fouls": 1,
+    "fouls": 3,
     "yc": 2,
     "rc": 0,
     "pk_g": 0,
@@ -7353,6 +7805,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": true,
+     "pos": "DEF",
+     "num": "23",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 2,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -7592,9 +8063,9 @@
    "num": "29",
    "pos": "fwd",
    "totals": {
-    "gp": 16,
+    "gp": 17,
     "starts": 2,
-    "min": 341,
+    "min": 360,
     "sh": 8,
     "sog": 5,
     "g": 0,
@@ -7911,6 +8382,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "FWD",
+     "num": "29",
+     "min": 19,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -7998,14 +8488,14 @@
    "num": "18",
    "pos": "fwd",
    "totals": {
-    "gp": 18,
+    "gp": 19,
     "starts": 3,
-    "min": 534,
+    "min": 551,
     "sh": 18,
     "sog": 11,
     "g": 3,
     "a": 2,
-    "fouls": 1,
+    "fouls": 2,
     "yc": 2,
     "rc": 0,
     "pk_g": 0,
@@ -8355,6 +8845,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "FWD",
+     "num": "18",
+     "min": 17,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 1,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -8364,14 +8873,14 @@
    "num": "5",
    "pos": "def",
    "totals": {
-    "gp": 17,
+    "gp": 18,
     "starts": 5,
-    "min": 603,
+    "min": 663,
     "sh": 17,
     "sog": 9,
     "g": 1,
     "a": 1,
-    "fouls": 5,
+    "fouls": 6,
     "yc": 1,
     "rc": 0,
     "pk_g": 0,
@@ -8700,6 +9209,25 @@
      "a": 0,
      "fouls": 0,
      "yc": 1,
+     "rc": 0,
+     "pk_g": 0
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "Michigan State",
+     "home": false,
+     "result": "L",
+     "score": "0-7",
+     "start": false,
+     "pos": "DEF",
+     "num": "5",
+     "min": 60,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 1,
+     "yc": 0,
      "rc": 0,
      "pk_g": 0
     }
