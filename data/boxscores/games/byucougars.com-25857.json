@@ -1,0 +1,2201 @@
+{
+ "id": "byucougars.com-25857",
+ "source_url": "https://byucougars.com/boxscore/25857",
+ "platform": "wmt",
+ "wmt_game_id": 6672210,
+ "wmt_school": "byucougars",
+ "title": "Utah St. vs BYU",
+ "date": "2026-11-27",
+ "site": "South Bend, IN",
+ "stadium": "Alumni Stadium",
+ "attendance": 226,
+ "neutral_site": true,
+ "stats_finalized": true,
+ "periods": [
+  "1",
+  "2",
+  "OT1"
+ ],
+ "away": {
+  "name": "Utah St.",
+  "abbr": "Utah St.",
+  "winner": true,
+  "periods": [
+   0,
+   0,
+   1
+  ],
+  "total": 1
+ },
+ "home": {
+  "name": "BYU",
+  "abbr": "BYU",
+  "winner": false,
+  "periods": [
+   0,
+   0,
+   0
+  ],
+  "total": 0
+ },
+ "team_stats": {
+  "away": {
+   "shots": 17,
+   "shots_on_goal": 7,
+   "shots_by_period": [
+    7,
+    9,
+    1
+   ],
+   "saves": 4,
+   "saves_by_period": [
+    2,
+    2,
+    0
+   ],
+   "corner_kicks": 7,
+   "corner_kicks_by_period": [
+    5,
+    2,
+    0
+   ],
+   "fouls": 11,
+   "fouls_by_period": [
+    4,
+    7,
+    0
+   ],
+   "offsides": 3
+  },
+  "home": {
+   "shots": 23,
+   "shots_on_goal": 4,
+   "shots_by_period": [
+    11,
+    12,
+    0
+   ],
+   "saves": 6,
+   "saves_by_period": [
+    2,
+    4,
+    0
+   ],
+   "corner_kicks": 9,
+   "corner_kicks_by_period": [
+    4,
+    5,
+    0
+   ],
+   "fouls": 13,
+   "fouls_by_period": [
+    6,
+    7,
+    0
+   ],
+   "offsides": 0
+  }
+ },
+ "players": [
+  {
+   "team": "home",
+   "start": true,
+   "pos": "GK",
+   "num": "00",
+   "name": "Peterson, Chelsea",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 92,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": false,
+   "pos": "D",
+   "num": "30",
+   "name": "Summers-Oviatt, Mattyn",
+   "sh": 1,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 50,
+   "fouls": 3,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "D",
+   "num": "4",
+   "name": "Frischknecht, Avery",
+   "sh": 1,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 92,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": false,
+   "pos": "D",
+   "num": "22",
+   "name": "Jorgensen, Camryn",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 25,
+   "fouls": 1,
+   "yc": 1,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "MD",
+   "num": "9",
+   "name": "Neff, Emma",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 67,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": false,
+   "pos": "D",
+   "num": "3",
+   "name": "Rustand-Ford, Ella",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 18,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "D",
+   "num": "24",
+   "name": "Woods, Bella",
+   "sh": 5,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 92,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "F",
+   "num": "14",
+   "name": "Hamberlin, Emma",
+   "sh": 2,
+   "sog": 2,
+   "g": 0,
+   "a": 0,
+   "min": 42,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "M",
+   "num": "8",
+   "name": "Krommenhoek, Mika",
+   "sh": 2,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 92,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "D",
+   "num": "20",
+   "name": "Freeman, Presley",
+   "sh": 1,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 74,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "M",
+   "num": "33",
+   "name": "Kesler, Lucy",
+   "sh": 5,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 92,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "MD",
+   "num": "21",
+   "name": "Goettsche, Mia",
+   "sh": 4,
+   "sog": 2,
+   "g": 0,
+   "a": 0,
+   "min": 79,
+   "fouls": 3,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "M",
+   "num": "12",
+   "name": "Perry, Afton",
+   "sh": 2,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 83,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": true,
+   "pos": "FM",
+   "num": "10",
+   "name": "Sivulich, Sophie",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 61,
+   "fouls": 2,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": false,
+   "pos": "FM",
+   "num": "28",
+   "name": "Snow, Sydney",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 31,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": false,
+   "pos": "F",
+   "num": "19",
+   "name": "Tolbert, Brynnli",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 9,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "home",
+   "start": false,
+   "pos": "F",
+   "num": "29",
+   "name": "Tuilevuka, Diana",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 13,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": false,
+   "pos": "D",
+   "num": "15",
+   "name": "Winder, Talia",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 39,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": false,
+   "pos": "F",
+   "num": "6",
+   "name": "Sellers, Solena",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 27,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "M",
+   "num": "14",
+   "name": "Diamond, Summer",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 49,
+   "fouls": 2,
+   "yc": 1,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "F",
+   "num": "9",
+   "name": "Christian, Kate",
+   "sh": 1,
+   "sog": 1,
+   "g": 0,
+   "a": 0,
+   "min": 53,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "F",
+   "num": "3",
+   "name": "Mullenmeister, Mia",
+   "sh": 1,
+   "sog": 1,
+   "g": 1,
+   "a": 0,
+   "min": 54,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": false,
+   "pos": "F",
+   "num": "5",
+   "name": "Hendrix, Ellie",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 19,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "M",
+   "num": "19",
+   "name": "Miller, Austin",
+   "sh": 3,
+   "sog": 1,
+   "g": 0,
+   "a": 1,
+   "min": 48,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "D",
+   "num": "28",
+   "name": "Wilson, Kaeda",
+   "sh": 1,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 92,
+   "fouls": 3,
+   "yc": 1,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "M",
+   "num": "24",
+   "name": "Reitz, Rachel",
+   "sh": 1,
+   "sog": 1,
+   "g": 0,
+   "a": 0,
+   "min": 49,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": false,
+   "pos": "FM",
+   "num": "25",
+   "name": "Barrera, Hadli",
+   "sh": 1,
+   "sog": 1,
+   "g": 0,
+   "a": 1,
+   "min": 64,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "GK",
+   "num": "1",
+   "name": "Nystrom, Ivy",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 92,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": false,
+   "pos": "F",
+   "num": "10",
+   "name": "Sellers, Samantha",
+   "sh": 3,
+   "sog": 2,
+   "g": 0,
+   "a": 0,
+   "min": 36,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "D",
+   "num": "2",
+   "name": "Sofonia, Summer",
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 92,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "D",
+   "num": "41",
+   "name": "Winder, Capriel",
+   "sh": 1,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 67,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "F",
+   "num": "13",
+   "name": "Hirai, Kunie",
+   "sh": 2,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 85,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": true,
+   "pos": "D",
+   "num": "4",
+   "name": "Emmetsberger, Lila",
+   "sh": 1,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 78,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": false,
+   "pos": "FM",
+   "num": "22",
+   "name": "Newton, Kya",
+   "sh": 1,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 15,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0
+  },
+  {
+   "team": "away",
+   "start": false,
+   "pos": "M",
+   "num": "26",
+   "name": "Yoneda, Kei",
+   "sh": 1,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "min": 52,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0
+  }
+ ],
+ "goalies": [
+  {
+   "team": "home",
+   "pos": "GK",
+   "num": "00",
+   "name": "Peterson, Chelsea",
+   "min": "91:53",
+   "ga": 1,
+   "saves": 6
+  },
+  {
+   "team": "away",
+   "pos": "GK",
+   "num": "1",
+   "name": "Nystrom, Ivy",
+   "min": "91:53",
+   "ga": 0,
+   "saves": 4
+  }
+ ],
+ "goals": [
+  {
+   "clock": "91:53",
+   "abbr": "Utah St.",
+   "scorer": "Mullenmeister, Mia",
+   "assists": [
+    "Miller, Austin",
+    "Barrera, Hadli"
+   ],
+   "text": "Goal (goalmouth:lowleft;from:other;) by Mia Mullenmeister Assist by Miller, Austin And Barrera, Hadli.",
+   "period": 3,
+   "team": "away",
+   "penalty": false,
+   "from": "other"
+  }
+ ],
+ "cards": [
+  {
+   "type": "yellow",
+   "clock": "13:47",
+   "abbr": "Utah St.",
+   "player": "Wilson, Kaeda",
+   "num": "28",
+   "reason": "unsporting"
+  },
+  {
+   "type": "yellow",
+   "clock": "70:17",
+   "abbr": "BYU",
+   "player": "Jorgensen, Camryn",
+   "num": "22",
+   "reason": "unsporting"
+  },
+  {
+   "type": "yellow",
+   "clock": "79:07",
+   "abbr": "Utah St.",
+   "player": "Diamond, Summer",
+   "num": "14",
+   "reason": "unsporting"
+  }
+ ],
+ "pbp": [
+  {
+   "period": 1,
+   "clock": "01:56",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Presley Freeman",
+   "player": "Freeman, Presley"
+  },
+  {
+   "period": 1,
+   "clock": "05:43",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowleft;) by Emma Hamberlin",
+   "player": "Hamberlin, Emma",
+   "qual": "goalmouth:lowleft;",
+   "x": 4,
+   "y": 28
+  },
+  {
+   "period": 1,
+   "clock": "05:43",
+   "team": "away",
+   "type": "gk",
+   "text": "Save by Ivy Nystrom",
+   "player": "Nystrom, Ivy"
+  },
+  {
+   "period": 1,
+   "clock": "06:41",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:highcenter;) by Emma Hamberlin",
+   "player": "Hamberlin, Emma",
+   "qual": "goalmouth:highcenter;",
+   "x": 7,
+   "y": 64
+  },
+  {
+   "period": 1,
+   "clock": "06:41",
+   "team": "away",
+   "type": "gk",
+   "text": "Save by Ivy Nystrom",
+   "player": "Nystrom, Ivy"
+  },
+  {
+   "period": 1,
+   "clock": "07:02",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "07:11",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outhighright;) by Bella Woods",
+   "player": "Woods, Bella",
+   "qual": "goalmouth:outhighright;",
+   "x": 24,
+   "y": 52
+  },
+  {
+   "period": 1,
+   "clock": "07:41",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Mia Goettsche",
+   "player": "Goettsche, Mia"
+  },
+  {
+   "period": 1,
+   "clock": "09:44",
+   "team": "away",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "10:43",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Mika Krommenhoek",
+   "player": "Krommenhoek, Mika",
+   "qual": "blocked;",
+   "x": 10,
+   "y": 25
+  },
+  {
+   "period": 1,
+   "clock": "11:54",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Mia Goettsche",
+   "player": "Goettsche, Mia"
+  },
+  {
+   "period": 1,
+   "clock": "12:08",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Sophie Sivulich",
+   "player": "Sivulich, Sophie"
+  },
+  {
+   "period": 1,
+   "clock": "13:07",
+   "team": "away",
+   "type": "offside",
+   "text": "Offside by Team"
+  },
+  {
+   "period": 1,
+   "clock": "13:47",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Kaeda Wilson",
+   "player": "Wilson, Kaeda"
+  },
+  {
+   "period": 1,
+   "clock": "13:47",
+   "team": "away",
+   "type": "yellow",
+   "text": "Cardyellow(unsporting) by Kaeda Wilson",
+   "player": "Wilson, Kaeda"
+  },
+  {
+   "period": 1,
+   "clock": "14:37",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Rachel Reitz",
+   "player": "Reitz, Rachel"
+  },
+  {
+   "period": 1,
+   "clock": "16:29",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:outright;) by Austin Miller",
+   "player": "Miller, Austin",
+   "qual": "goalmouth:outright;",
+   "x": 78,
+   "y": 74
+  },
+  {
+   "period": 1,
+   "clock": "19:01",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Lucy Kesler",
+   "player": "Kesler, Lucy",
+   "qual": "blocked;",
+   "x": 15,
+   "y": 40
+  },
+  {
+   "period": 1,
+   "clock": "19:30",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Bella Woods",
+   "player": "Woods, Bella",
+   "qual": "blocked;",
+   "x": 30,
+   "y": 50
+  },
+  {
+   "period": 1,
+   "clock": "19:46",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Lucy Kesler",
+   "player": "Kesler, Lucy",
+   "qual": "blocked;",
+   "x": 20,
+   "y": 50
+  },
+  {
+   "period": 1,
+   "clock": "19:54",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outhigh;) by Mia Goettsche",
+   "player": "Goettsche, Mia",
+   "qual": "goalmouth:outhigh;",
+   "x": 19,
+   "y": 66
+  },
+  {
+   "period": 1,
+   "clock": "21:36",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "21:43",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Lucy Kesler",
+   "player": "Kesler, Lucy",
+   "qual": "blocked;",
+   "x": 12,
+   "y": 63
+  },
+  {
+   "period": 1,
+   "clock": "21:49",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Bella Woods",
+   "player": "Woods, Bella",
+   "qual": "blocked;",
+   "x": 14,
+   "y": 54
+  },
+  {
+   "period": 1,
+   "clock": "22:19",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "24:03",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "24:15",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outhigh;) by Lucy Kesler",
+   "player": "Kesler, Lucy",
+   "qual": "goalmouth:outhigh;",
+   "x": 18,
+   "y": 65
+  },
+  {
+   "period": 1,
+   "clock": "24:39",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Emma Hamberlin",
+   "player": "Hamberlin, Emma"
+  },
+  {
+   "period": 1,
+   "clock": "24:39",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Mattyn Summers-Oviatt",
+   "player": "Summers-Oviatt, Mattyn"
+  },
+  {
+   "period": 1,
+   "clock": "24:39",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Mia Mullenmeister",
+   "player": "Mullenmeister, Mia"
+  },
+  {
+   "period": 1,
+   "clock": "24:39",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Kei Yoneda",
+   "player": "Yoneda, Kei"
+  },
+  {
+   "period": 1,
+   "clock": "24:39",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Rachel Reitz",
+   "player": "Reitz, Rachel"
+  },
+  {
+   "period": 1,
+   "clock": "24:39",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Samantha Sellers",
+   "player": "Sellers, Samantha"
+  },
+  {
+   "period": 1,
+   "clock": "26:04",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Mattyn Summers-Oviatt",
+   "player": "Summers-Oviatt, Mattyn"
+  },
+  {
+   "period": 1,
+   "clock": "26:57",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (blocked;) by Capriel Winder",
+   "player": "Winder, Capriel",
+   "qual": "blocked;",
+   "x": 79,
+   "y": 23
+  },
+  {
+   "period": 1,
+   "clock": "27:25",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Presley Freeman",
+   "player": "Freeman, Presley"
+  },
+  {
+   "period": 1,
+   "clock": "27:25",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Ella Rustand-Ford",
+   "player": "Rustand-Ford, Ella"
+  },
+  {
+   "period": 1,
+   "clock": "27:25",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Summer Diamond",
+   "player": "Diamond, Summer"
+  },
+  {
+   "period": 1,
+   "clock": "27:25",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Hadli Barrera",
+   "player": "Barrera, Hadli"
+  },
+  {
+   "period": 1,
+   "clock": "27:36",
+   "team": "away",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "27:43",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowleft;) by Samantha Sellers",
+   "player": "Sellers, Samantha",
+   "qual": "goalmouth:lowleft;",
+   "x": 93,
+   "y": 61
+  },
+  {
+   "period": 1,
+   "clock": "27:43",
+   "team": "home",
+   "type": "gk",
+   "text": "Save by Chelsea Peterson",
+   "player": "Peterson, Chelsea"
+  },
+  {
+   "period": 1,
+   "clock": "28:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Sophie Sivulich",
+   "player": "Sivulich, Sophie"
+  },
+  {
+   "period": 1,
+   "clock": "28:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Sydney Snow",
+   "player": "Snow, Sydney"
+  },
+  {
+   "period": 1,
+   "clock": "28:12",
+   "team": "away",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "28:20",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:outright;) by Samantha Sellers",
+   "player": "Sellers, Samantha",
+   "qual": "goalmouth:outright;",
+   "x": 94,
+   "y": 62
+  },
+  {
+   "period": 1,
+   "clock": "28:29",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowright;) by Kate Christian",
+   "player": "Christian, Kate",
+   "qual": "goalmouth:lowright;",
+   "x": 94,
+   "y": 33
+  },
+  {
+   "period": 1,
+   "clock": "28:29",
+   "team": "home",
+   "type": "gk",
+   "text": "Save by Chelsea Peterson",
+   "player": "Peterson, Chelsea"
+  },
+  {
+   "period": 1,
+   "clock": "28:54",
+   "team": "away",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "29:15",
+   "team": "away",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 1,
+   "clock": "31:43",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Mia Goettsche",
+   "player": "Goettsche, Mia"
+  },
+  {
+   "period": 1,
+   "clock": "31:43",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Diana Tuilevuka",
+   "player": "Tuilevuka, Diana"
+  },
+  {
+   "period": 1,
+   "clock": "31:43",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Austin Miller",
+   "player": "Miller, Austin"
+  },
+  {
+   "period": 1,
+   "clock": "31:43",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Solena Sellers",
+   "player": "Sellers, Solena"
+  },
+  {
+   "period": 1,
+   "clock": "32:45",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Kate Christian",
+   "player": "Christian, Kate"
+  },
+  {
+   "period": 1,
+   "clock": "32:45",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Ellie Hendrix",
+   "player": "Hendrix, Ellie"
+  },
+  {
+   "period": 1,
+   "clock": "33:07",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:outleft;) by Kaeda Wilson",
+   "player": "Wilson, Kaeda",
+   "qual": "goalmouth:outleft;",
+   "x": 76,
+   "y": 68
+  },
+  {
+   "period": 1,
+   "clock": "35:38",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:outhighright;) by Lila Emmetsberger",
+   "player": "Emmetsberger, Lila",
+   "qual": "goalmouth:outhighright;",
+   "x": 85,
+   "y": 81
+  },
+  {
+   "period": 1,
+   "clock": "35:58",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Afton Perry",
+   "player": "Perry, Afton"
+  },
+  {
+   "period": 1,
+   "clock": "35:58",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Brynnli Tolbert",
+   "player": "Tolbert, Brynnli"
+  },
+  {
+   "period": 1,
+   "clock": "35:58",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Lila Emmetsberger",
+   "player": "Emmetsberger, Lila"
+  },
+  {
+   "period": 1,
+   "clock": "35:58",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Talia Winder",
+   "player": "Winder, Talia"
+  },
+  {
+   "period": 1,
+   "clock": "39:03",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Samantha Sellers",
+   "player": "Sellers, Samantha"
+  },
+  {
+   "period": 1,
+   "clock": "40:57",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Hadli Barrera",
+   "player": "Barrera, Hadli"
+  },
+  {
+   "period": 1,
+   "clock": "41:00",
+   "team": "away",
+   "type": "offside",
+   "text": "Offside by Team"
+  },
+  {
+   "period": 1,
+   "clock": "41:00",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Mattyn Summers-Oviatt",
+   "player": "Summers-Oviatt, Mattyn"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Emma Neff",
+   "player": "Neff, Emma"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Sophie Sivulich",
+   "player": "Sivulich, Sophie"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Sydney Snow",
+   "player": "Snow, Sydney"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Afton Perry",
+   "player": "Perry, Afton"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Brynnli Tolbert",
+   "player": "Tolbert, Brynnli"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Emma Hamberlin",
+   "player": "Hamberlin, Emma"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Mattyn Summers-Oviatt",
+   "player": "Summers-Oviatt, Mattyn"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Presley Freeman",
+   "player": "Freeman, Presley"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Ella Rustand-Ford",
+   "player": "Rustand-Ford, Ella"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Mia Goettsche",
+   "player": "Goettsche, Mia"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Diana Tuilevuka",
+   "player": "Tuilevuka, Diana"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Camryn Jorgensen",
+   "player": "Jorgensen, Camryn"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Talia Winder",
+   "player": "Winder, Talia"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Mia Mullenmeister",
+   "player": "Mullenmeister, Mia"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Ellie Hendrix",
+   "player": "Hendrix, Ellie"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Lila Emmetsberger",
+   "player": "Emmetsberger, Lila"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Solena Sellers",
+   "player": "Sellers, Solena"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Kate Christian",
+   "player": "Christian, Kate"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Samantha Sellers",
+   "player": "Sellers, Samantha"
+  },
+  {
+   "period": 2,
+   "clock": "45:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Austin Miller",
+   "player": "Miller, Austin"
+  },
+  {
+   "period": 2,
+   "clock": "45:37",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Kaeda Wilson",
+   "player": "Wilson, Kaeda"
+  },
+  {
+   "period": 2,
+   "clock": "47:35",
+   "team": "away",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 2,
+   "clock": "47:44",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowleft;) by Austin Miller",
+   "player": "Miller, Austin",
+   "qual": "goalmouth:lowleft;",
+   "x": 27,
+   "y": 56
+  },
+  {
+   "period": 2,
+   "clock": "47:44",
+   "team": "home",
+   "type": "gk",
+   "text": "Save by Chelsea Peterson",
+   "player": "Peterson, Chelsea"
+  },
+  {
+   "period": 2,
+   "clock": "48:15",
+   "team": "away",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 2,
+   "clock": "48:22",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Kaeda Wilson",
+   "player": "Wilson, Kaeda"
+  },
+  {
+   "period": 2,
+   "clock": "50:52",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Kate Christian",
+   "player": "Christian, Kate"
+  },
+  {
+   "period": 2,
+   "clock": "51:32",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Emma Hamberlin",
+   "player": "Hamberlin, Emma"
+  },
+  {
+   "period": 2,
+   "clock": "52:09",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:outright;) by Austin Miller",
+   "player": "Miller, Austin",
+   "qual": "goalmouth:outright;",
+   "x": 23,
+   "y": 66
+  },
+  {
+   "period": 2,
+   "clock": "53:04",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (blocked;) by Kei Yoneda",
+   "player": "Yoneda, Kei",
+   "qual": "blocked;",
+   "x": 28,
+   "y": 70
+  },
+  {
+   "period": 2,
+   "clock": "54:42",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (blocked;) by Kunie Hirai",
+   "player": "Hirai, Kunie",
+   "qual": "blocked;",
+   "x": 14,
+   "y": 25
+  },
+  {
+   "period": 2,
+   "clock": "55:25",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:outleft;) by Kunie Hirai",
+   "player": "Hirai, Kunie",
+   "qual": "goalmouth:outleft;",
+   "x": 7,
+   "y": 26
+  },
+  {
+   "period": 2,
+   "clock": "56:46",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowcenter;) by Mia Goettsche",
+   "player": "Goettsche, Mia",
+   "qual": "goalmouth:lowcenter;",
+   "x": 85,
+   "y": 60
+  },
+  {
+   "period": 2,
+   "clock": "56:46",
+   "team": "away",
+   "type": "gk",
+   "text": "Save by Ivy Nystrom",
+   "player": "Nystrom, Ivy"
+  },
+  {
+   "period": 2,
+   "clock": "58:55",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Kate Christian",
+   "player": "Christian, Kate"
+  },
+  {
+   "period": 2,
+   "clock": "58:55",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Summer Diamond",
+   "player": "Diamond, Summer"
+  },
+  {
+   "period": 2,
+   "clock": "58:55",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Austin Miller",
+   "player": "Miller, Austin"
+  },
+  {
+   "period": 2,
+   "clock": "58:55",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Solena Sellers",
+   "player": "Sellers, Solena"
+  },
+  {
+   "period": 2,
+   "clock": "60:11",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outhighright;) by Afton Perry",
+   "player": "Perry, Afton",
+   "qual": "goalmouth:outhighright;",
+   "x": 82,
+   "y": 84
+  },
+  {
+   "period": 2,
+   "clock": "61:36",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outright;) by Afton Perry",
+   "player": "Perry, Afton",
+   "qual": "goalmouth:outright;",
+   "x": 77,
+   "y": 70
+  },
+  {
+   "period": 2,
+   "clock": "62:13",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Emma Hamberlin",
+   "player": "Hamberlin, Emma"
+  },
+  {
+   "period": 2,
+   "clock": "62:13",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Mattyn Summers-Oviatt",
+   "player": "Summers-Oviatt, Mattyn"
+  },
+  {
+   "period": 2,
+   "clock": "62:13",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Capriel Winder",
+   "player": "Winder, Capriel"
+  },
+  {
+   "period": 2,
+   "clock": "62:13",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Talia Winder",
+   "player": "Winder, Talia"
+  },
+  {
+   "period": 2,
+   "clock": "64:15",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outleft;) by Mattyn Summers-Oviatt",
+   "player": "Summers-Oviatt, Mattyn",
+   "qual": "goalmouth:outleft;",
+   "x": 93,
+   "y": 33
+  },
+  {
+   "period": 2,
+   "clock": "65:02",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Summer Diamond",
+   "player": "Diamond, Summer"
+  },
+  {
+   "period": 2,
+   "clock": "66:11",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Lila Emmetsberger",
+   "player": "Emmetsberger, Lila"
+  },
+  {
+   "period": 2,
+   "clock": "67:23",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 2,
+   "clock": "67:30",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Bella Woods",
+   "player": "Woods, Bella",
+   "qual": "blocked;",
+   "x": 82,
+   "y": 63
+  },
+  {
+   "period": 2,
+   "clock": "67:35",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Kei Yoneda",
+   "player": "Yoneda, Kei"
+  },
+  {
+   "period": 2,
+   "clock": "67:35",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Rachel Reitz",
+   "player": "Reitz, Rachel"
+  },
+  {
+   "period": 2,
+   "clock": "67:56",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outhighright;) by Presley Freeman",
+   "player": "Freeman, Presley",
+   "qual": "goalmouth:outhighright;",
+   "x": 98,
+   "y": 30
+  },
+  {
+   "period": 2,
+   "clock": "68:25",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowcenter;) by Mia Goettsche",
+   "player": "Goettsche, Mia",
+   "qual": "goalmouth:lowcenter;",
+   "x": 90,
+   "y": 59
+  },
+  {
+   "period": 2,
+   "clock": "68:25",
+   "team": "away",
+   "type": "gk",
+   "text": "Save by Ivy Nystrom",
+   "player": "Nystrom, Ivy"
+  },
+  {
+   "period": 2,
+   "clock": "68:56",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 2,
+   "clock": "70:17",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Camryn Jorgensen",
+   "player": "Jorgensen, Camryn"
+  },
+  {
+   "period": 2,
+   "clock": "70:17",
+   "team": "home",
+   "type": "yellow",
+   "text": "Cardyellow(unsporting) by Camryn Jorgensen",
+   "player": "Jorgensen, Camryn"
+  },
+  {
+   "period": 2,
+   "clock": "70:17",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Camryn Jorgensen",
+   "player": "Jorgensen, Camryn"
+  },
+  {
+   "period": 2,
+   "clock": "70:17",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Emma Neff",
+   "player": "Neff, Emma"
+  },
+  {
+   "period": 2,
+   "clock": "70:17",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Mia Mullenmeister",
+   "player": "Mullenmeister, Mia"
+  },
+  {
+   "period": 2,
+   "clock": "70:17",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Samantha Sellers",
+   "player": "Sellers, Samantha"
+  },
+  {
+   "period": 2,
+   "clock": "70:59",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Solena Sellers",
+   "player": "Sellers, Solena"
+  },
+  {
+   "period": 2,
+   "clock": "70:59",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Kya Newton",
+   "player": "Newton, Kya"
+  },
+  {
+   "period": 2,
+   "clock": "71:39",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Mattyn Summers-Oviatt",
+   "player": "Summers-Oviatt, Mattyn"
+  },
+  {
+   "period": 2,
+   "clock": "72:55",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Kya Newton",
+   "player": "Newton, Kya"
+  },
+  {
+   "period": 2,
+   "clock": "72:57",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:highcenter;) by Hadli Barrera",
+   "player": "Barrera, Hadli",
+   "qual": "goalmouth:highcenter;",
+   "x": 8,
+   "y": 57
+  },
+  {
+   "period": 2,
+   "clock": "72:57",
+   "team": "home",
+   "type": "gk",
+   "text": "Save by Chelsea Peterson",
+   "player": "Peterson, Chelsea"
+  },
+  {
+   "period": 2,
+   "clock": "74:23",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Sophie Sivulich",
+   "player": "Sivulich, Sophie"
+  },
+  {
+   "period": 2,
+   "clock": "75:17",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowcenter;) by Rachel Reitz",
+   "player": "Reitz, Rachel",
+   "qual": "goalmouth:lowcenter;",
+   "x": 20,
+   "y": 28
+  },
+  {
+   "period": 2,
+   "clock": "75:17",
+   "team": "home",
+   "type": "gk",
+   "text": "Save by Chelsea Peterson",
+   "player": "Peterson, Chelsea"
+  },
+  {
+   "period": 2,
+   "clock": "75:50",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Mika Krommenhoek",
+   "player": "Krommenhoek, Mika",
+   "qual": "blocked;",
+   "x": 86,
+   "y": 50
+  },
+  {
+   "period": 2,
+   "clock": "76:10",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Sophie Sivulich",
+   "player": "Sivulich, Sophie"
+  },
+  {
+   "period": 2,
+   "clock": "76:10",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Sydney Snow",
+   "player": "Snow, Sydney"
+  },
+  {
+   "period": 2,
+   "clock": "78:16",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (blocked;) by Kya Newton",
+   "player": "Newton, Kya",
+   "qual": "blocked;",
+   "x": 10,
+   "y": 65
+  },
+  {
+   "period": 2,
+   "clock": "79:01",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Kunie Hirai",
+   "player": "Hirai, Kunie"
+  },
+  {
+   "period": 2,
+   "clock": "79:01",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Ellie Hendrix",
+   "player": "Hendrix, Ellie"
+  },
+  {
+   "period": 2,
+   "clock": "79:07",
+   "team": "away",
+   "type": "foul",
+   "text": "Foul by Summer Diamond",
+   "player": "Diamond, Summer"
+  },
+  {
+   "period": 2,
+   "clock": "79:07",
+   "team": "away",
+   "type": "yellow",
+   "text": "Cardyellow(unsporting) by Summer Diamond",
+   "player": "Diamond, Summer"
+  },
+  {
+   "period": 2,
+   "clock": "80:10",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 2,
+   "clock": "80:19",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outhighright;) by Bella Woods",
+   "player": "Woods, Bella",
+   "qual": "goalmouth:outhighright;",
+   "x": 82,
+   "y": 67
+  },
+  {
+   "period": 2,
+   "clock": "80:30",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Summer Diamond",
+   "player": "Diamond, Summer"
+  },
+  {
+   "period": 2,
+   "clock": "80:30",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Kei Yoneda",
+   "player": "Yoneda, Kei"
+  },
+  {
+   "period": 2,
+   "clock": "81:05",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Lucy Kesler",
+   "player": "Kesler, Lucy"
+  },
+  {
+   "period": 2,
+   "clock": "81:41",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowleft;) by Samantha Sellers",
+   "player": "Sellers, Samantha",
+   "qual": "goalmouth:lowleft;",
+   "x": 12,
+   "y": 23
+  },
+  {
+   "period": 2,
+   "clock": "81:41",
+   "team": "home",
+   "type": "gk",
+   "text": "Save by Chelsea Peterson",
+   "player": "Peterson, Chelsea"
+  },
+  {
+   "period": 2,
+   "clock": "83:01",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 2,
+   "clock": "83:10",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (blocked;) by Lucy Kesler",
+   "player": "Kesler, Lucy",
+   "qual": "blocked;",
+   "x": 80,
+   "y": 32
+  },
+  {
+   "period": 2,
+   "clock": "83:52",
+   "team": "home",
+   "type": "corner",
+   "text": "Corner(taken) by Team"
+  },
+  {
+   "period": 2,
+   "clock": "83:56",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:woodworkleft;) by Avery Frischknecht",
+   "player": "Frischknecht, Avery",
+   "qual": "goalmouth:woodworkleft;",
+   "x": 93,
+   "y": 62
+  },
+  {
+   "period": 2,
+   "clock": "85:47",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Samantha Sellers",
+   "player": "Sellers, Samantha"
+  },
+  {
+   "period": 2,
+   "clock": "85:47",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Solena Sellers",
+   "player": "Sellers, Solena"
+  },
+  {
+   "period": 2,
+   "clock": "85:47",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Ellie Hendrix",
+   "player": "Hendrix, Ellie"
+  },
+  {
+   "period": 2,
+   "clock": "85:47",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Kunie Hirai",
+   "player": "Hirai, Kunie"
+  },
+  {
+   "period": 2,
+   "clock": "85:47",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Kya Newton",
+   "player": "Newton, Kya"
+  },
+  {
+   "period": 2,
+   "clock": "85:47",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Kate Christian",
+   "player": "Christian, Kate"
+  },
+  {
+   "period": 2,
+   "clock": "86:21",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Sydney Snow",
+   "player": "Snow, Sydney"
+  },
+  {
+   "period": 2,
+   "clock": "87:23",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Lila Emmetsberger",
+   "player": "Emmetsberger, Lila"
+  },
+  {
+   "period": 2,
+   "clock": "87:23",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Capriel Winder",
+   "player": "Winder, Capriel"
+  },
+  {
+   "period": 2,
+   "clock": "87:31",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Solena Sellers",
+   "player": "Sellers, Solena"
+  },
+  {
+   "period": 2,
+   "clock": "87:31",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Mia Mullenmeister",
+   "player": "Mullenmeister, Mia"
+  },
+  {
+   "period": 2,
+   "clock": "88:04",
+   "team": "away",
+   "type": "offside",
+   "text": "Offside by Team"
+  },
+  {
+   "period": 2,
+   "clock": "89:17",
+   "team": "home",
+   "type": "shot",
+   "text": "Shot (goalmouth:outhigh;) by Mia Goettsche",
+   "player": "Goettsche, Mia",
+   "qual": "goalmouth:outhigh;",
+   "x": 93,
+   "y": 42
+  },
+  {
+   "period": 2,
+   "clock": "89:43",
+   "team": "home",
+   "type": "foul",
+   "text": "Foul by Mia Goettsche",
+   "player": "Goettsche, Mia"
+  },
+  {
+   "period": 3,
+   "clock": "90:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub out Sydney Snow",
+   "player": "Snow, Sydney"
+  },
+  {
+   "period": 3,
+   "clock": "90:00",
+   "team": "home",
+   "type": "sub",
+   "text": "Sub in Sophie Sivulich",
+   "player": "Sivulich, Sophie"
+  },
+  {
+   "period": 3,
+   "clock": "90:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub out Kei Yoneda",
+   "player": "Yoneda, Kei"
+  },
+  {
+   "period": 3,
+   "clock": "90:00",
+   "team": "away",
+   "type": "sub",
+   "text": "Sub in Austin Miller",
+   "player": "Miller, Austin"
+  },
+  {
+   "period": 3,
+   "clock": "91:53",
+   "team": "away",
+   "type": "shot",
+   "text": "Shot (goalmouth:lowleft;) by Mia Mullenmeister",
+   "player": "Mullenmeister, Mia",
+   "qual": "goalmouth:lowleft;",
+   "x": 6,
+   "y": 34
+  },
+  {
+   "period": 3,
+   "clock": "91:53",
+   "team": "away",
+   "type": "goal",
+   "text": "Goal (goalmouth:lowleft;from:other;) by Mia Mullenmeister",
+   "player": "Mullenmeister, Mia",
+   "qual": "goalmouth:lowleft;from:other;",
+   "x": 6,
+   "y": 34
+  }
+ ],
+ "pbp_abbr": {
+  "away": "Utah St.",
+  "home": "BYU"
+ },
+ "home_team": "BYU",
+ "away_team": "Utah State",
+ "scrape_score": "0-1"
+}
