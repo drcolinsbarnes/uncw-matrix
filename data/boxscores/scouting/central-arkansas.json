@@ -1,45 +1,45 @@
 {
  "team": "Central Arkansas",
  "season": 2026,
- "games": 23,
+ "games": 21,
  "team_slug": "central-arkansas",
  "record": {
-  "w": 8,
+  "w": 7,
   "d": 8,
-  "l": 7
+  "l": 6
  },
  "totals": {
   "for": {
-   "shots": 268,
-   "shots_on_goal": 135,
-   "saves": 109,
-   "corner_kicks": 105,
-   "fouls": 203,
-   "offsides": 27,
-   "yc": 22,
+   "shots": 243,
+   "shots_on_goal": 119,
+   "saves": 96,
+   "corner_kicks": 98,
+   "fouls": 187,
+   "offsides": 24,
+   "yc": 21,
    "rc": 0,
    "pk_g": 0,
-   "goals": 32,
-   "shot_pct": 50.4,
-   "shots_saved": 103,
-   "shots_off_target": 133,
-   "gk_save_pct": 79.6
+   "goals": 30,
+   "shot_pct": 49.0,
+   "shots_saved": 89,
+   "shots_off_target": 124,
+   "gk_save_pct": 78.7
   },
   "against": {
-   "shots": 315,
-   "shots_on_goal": 137,
-   "saves": 103,
-   "corner_kicks": 130,
-   "fouls": 228,
-   "offsides": 25,
+   "shots": 286,
+   "shots_on_goal": 122,
+   "saves": 89,
+   "corner_kicks": 117,
+   "fouls": 211,
+   "offsides": 19,
    "yc": 16,
    "rc": 0,
    "pk_g": 1,
-   "goals": 28,
-   "shot_pct": 43.5,
-   "shots_saved": 109,
-   "shots_off_target": 178,
-   "gk_save_pct": 76.3
+   "goals": 26,
+   "shot_pct": 42.7,
+   "shots_saved": 96,
+   "shots_off_target": 164,
+   "gk_save_pct": 74.8
   }
  },
  "color": "#00796b",
@@ -684,20 +684,6 @@
     "first_sub_h2": 49
    },
    {
-    "date": "2026-08-24",
-    "opponent": "Utah Valley",
-    "result": "W",
-    "score": "1-0",
-    "for_goals": 1,
-    "against_goals": 0,
-    "starters_min": 688,
-    "subs_min": 302,
-    "subs_h1": 2,
-    "first_sub_h1": 34,
-    "subs_h2": 8,
-    "first_sub_h2": 47
-   },
-   {
     "date": "2026-08-27",
     "opponent": "Alabama State",
     "result": "W",
@@ -774,11 +760,11 @@
     "score": "1-1",
     "for_goals": 1,
     "against_goals": 1,
-    "starters_min": 1632,
-    "subs_min": 340,
-    "subs_h1": 2,
-    "first_sub_h1": 40,
-    "subs_h2": 11,
+    "starters_min": 888,
+    "subs_min": 94,
+    "subs_h1": 0,
+    "first_sub_h1": null,
+    "subs_h2": 5,
     "first_sub_h2": 47
    },
    {
@@ -937,28 +923,28 @@
    }
   ],
   "season": {
-   "starters_min": 902.4,
-   "subs_min": 200.1,
-   "subs_h1": 0.8,
-   "first_sub_h1": 36.1,
-   "subs_h2": 6.5,
-   "first_sub_h2": 51.3
+   "starters_min": 875.9,
+   "subs_min": 182.7,
+   "subs_h1": 0.6,
+   "first_sub_h1": 35.9,
+   "subs_h2": 6.1,
+   "first_sub_h2": 51.5
   }
  },
  "sub_interpretation": {
   "first_half": [
-   "First substitution of the game typically comes around minute 36.1 (earliest 21, latest 45).",
-   "Averages 0.8 sub(s) before halftime.",
+   "First substitution of the game typically comes around minute 35.9 (earliest 21, latest 45).",
+   "Averages 0.6 sub(s) before halftime.",
    "Leans toward a few regulars -- A. May (3x), M. Adam (2x), C. Billings (2x) appear most often, but it's not limited to them."
   ],
   "second_half": [
-   "First second-half substitution typically comes around minute 51.3.",
-   "Averages 6.5 sub(s) after the break -- more than the first half.",
+   "First second-half substitution typically comes around minute 51.5.",
+   "Averages 6.1 sub(s) after the break -- more than the first half.",
    "Leans toward a few regulars -- R. Hanan (19x), C. Giroux (17x), A. Griffey (17x) appear most often, but it's not limited to them."
   ],
   "overall": [
-   "Close games (\u22641-goal margin, 13 this season) have averaged 7.2 total subs vs 8.6 in blowouts (3+ goals, 5 this season) -- consistent with the usual pattern of resting starters less in tight games.",
-   "Thursday games (6) have averaged 5.3 subs vs 7.8 on Sundays (13) -- more subbing on the second game of a Thursday/Sunday week, consistent with less rest before the Sunday game.",
+   "Close games (\u22641-goal margin, 12 this season) have averaged 6.2 total subs vs 8.6 in blowouts (3+ goals, 5 this season) -- consistent with the usual pattern of resting starters less in tight games.",
+   "Thursday games (6) have averaged 5.3 subs vs 7.2 on Sundays (13) -- more subbing on the second game of a Thursday/Sunday week, consistent with less rest before the Sunday game.",
    "General pattern worth watching for: heavier, earlier rotation in non-conference/early-season games (building fitness, auditioning depth) and tighter, later substitution once conference play and close games start mattering more."
   ]
  },
@@ -1076,44 +1062,6 @@
    "trend": "cold",
    "recent_games": 3,
    "slug": "adam-makenna"
-  },
-  {
-   "name": "Hendrix, Ellie",
-   "short": "E. Hendrix",
-   "num": "5",
-   "g": 1,
-   "g_l3": 0,
-   "gw": 1,
-   "a": 0,
-   "a_l3": 0,
-   "sh": 2,
-   "sh_l3": 0,
-   "sot": 2,
-   "sot_l3": 0,
-   "sh_pct": 100.0,
-   "sh_pct_l3": null,
-   "trend": "cold",
-   "recent_games": 3,
-   "slug": "hendrix-ellie"
-  },
-  {
-   "name": "Lynam, Ashton",
-   "short": "A. Lynam",
-   "num": "14",
-   "g": 1,
-   "g_l3": 0,
-   "gw": 0,
-   "a": 0,
-   "a_l3": 0,
-   "sh": 6,
-   "sh_l3": 0,
-   "sot": 2,
-   "sot_l3": 0,
-   "sh_pct": 33.3,
-   "sh_pct_l3": null,
-   "trend": "cold",
-   "recent_games": 3,
-   "slug": "lynam-ashton"
   },
   {
    "name": "May, Ashlyn",
@@ -1274,7 +1222,7 @@
   "free_kick": 0,
   "throw_in": 0,
   "run_of_play": 0,
-  "unknown": 30,
+  "unknown": 28,
   "categorized": 0
  }
 }

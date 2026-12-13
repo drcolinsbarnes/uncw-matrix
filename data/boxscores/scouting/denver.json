@@ -642,20 +642,6 @@
  "sub_table": {
   "games": [
    {
-    "date": "2026-08-13",
-    "opponent": "Northern Colorado",
-    "result": "D",
-    "score": "1-1",
-    "for_goals": 1,
-    "against_goals": 1,
-    "starters_min": 793,
-    "subs_min": 196,
-    "subs_h1": 2,
-    "first_sub_h1": 20,
-    "subs_h2": 4,
-    "first_sub_h2": 68
-   },
-   {
     "date": "2026-08-16",
     "opponent": "Colorado State",
     "result": "L",
@@ -710,6 +696,20 @@
     "first_sub_h1": 24,
     "subs_h2": 5,
     "first_sub_h2": 59
+   },
+   {
+    "date": "2026-08-30",
+    "opponent": "Northern Colorado",
+    "result": "D",
+    "score": "1-1",
+    "for_goals": 1,
+    "against_goals": 1,
+    "starters_min": 793,
+    "subs_min": 196,
+    "subs_h1": 2,
+    "first_sub_h1": 20,
+    "subs_h2": 4,
+    "first_sub_h2": 68
    },
    {
     "date": "2026-09-06",
@@ -902,7 +902,7 @@
   ],
   "overall": [
    "Close games (\u22641-goal margin, 13 this season) have averaged 6.3 total subs vs 11.0 in blowouts (3+ goals, 3 this season) -- consistent with the usual pattern of resting starters less in tight games.",
-   "Thursday games (4) have averaged 6.5 subs vs 6.8 on Sundays (4) -- more subbing on the second game of a Thursday/Sunday week, consistent with less rest before the Sunday game.",
+   "Thursday games (3) have averaged 6.7 subs vs 6.6 on Sundays (5) -- no clear Thursday-vs-Sunday gap yet in this sample.",
    "General pattern worth watching for: heavier, earlier rotation in non-conference/early-season games (building fitness, auditioning depth) and tighter, later substitution once conference play and close games start mattering more."
   ]
  },

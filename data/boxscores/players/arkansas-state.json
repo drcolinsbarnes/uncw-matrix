@@ -4,101 +4,15 @@
  "season": 2026,
  "players": [
   {
-   "name": "Aitken, Mikaela",
-   "slug": "aitken-mikaela",
-   "num": "6",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 36,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": false,
-     "pos": "DEF",
-     "num": "6",
-     "min": 36,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Arroyo, Ava",
-   "slug": "arroyo-ava",
-   "num": "23",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 42,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": false,
-     "pos": "FWD",
-     "num": "23",
-     "min": 42,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 2,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Beck, Natalie",
    "slug": "beck-natalie",
    "num": "27",
    "pos": "fwd",
    "totals": {
-    "gp": 12,
+    "gp": 13,
     "starts": 0,
-    "min": 120,
-    "sh": 5,
+    "min": 127,
+    "sh": 6,
     "sog": 2,
     "g": 0,
     "a": 0,
@@ -106,11 +20,30 @@
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 40.0,
+    "shot_pct": 33.3,
     "shots_saved": 2,
-    "shots_off_target": 3
+    "shots_off_target": 4
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "FWD",
+     "num": "27",
+     "min": 7,
+     "sh": 1,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -342,49 +275,6 @@
    ]
   },
   {
-   "name": "Bourassa, Lorie",
-   "slug": "bourassa-lorie",
-   "num": "26",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "DEF",
-     "num": "26",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 2,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Brown, Haley",
    "slug": "brown-haley",
    "num": "30",
@@ -439,25 +329,25 @@
    ]
   },
   {
-   "name": "Campanella, Amelia",
-   "slug": "campanella-amelia",
-   "num": "5",
+   "name": "Cederholm, Tindra",
+   "slug": "cederholm-tindra",
+   "num": "7",
    "pos": "DEF",
    "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 1,
-    "yc": 1,
+    "gp": 16,
+    "starts": 16,
+    "min": 1043,
+    "sh": 16,
+    "sog": 7,
+    "g": 1,
+    "a": 1,
+    "fouls": 4,
+    "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
+    "shot_pct": 43.8,
+    "shots_saved": 6,
+    "shots_off_target": 9
    },
    "matches": [
     {
@@ -465,44 +355,20 @@
      "opponent": "Lipscomb",
      "home": false,
      "result": "L",
-     "score": "0-3",
+     "score": "0-1",
      "start": true,
      "pos": "DEF",
-     "num": "5",
-     "min": 90,
-     "sh": 0,
+     "num": "7",
+     "min": 46,
+     "sh": 1,
      "sog": 0,
      "g": 0,
      "a": 0,
      "fouls": 1,
-     "yc": 1,
+     "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Cederholm, Tindra",
-   "slug": "cederholm-tindra",
-   "num": "7",
-   "pos": "DEF",
-   "totals": {
-    "gp": 15,
-    "starts": 15,
-    "min": 997,
-    "sh": 15,
-    "sog": 7,
-    "g": 1,
-    "a": 1,
-    "fouls": 3,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 46.7,
-    "shots_saved": 6,
-    "shots_off_target": 8
-   },
-   "matches": [
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -794,11 +660,11 @@
    "name": "Crotwell, Anne",
    "slug": "crotwell-anne",
    "num": "2",
-   "pos": "fwd",
+   "pos": "FWD",
    "totals": {
-    "gp": 13,
-    "starts": 3,
-    "min": 333,
+    "gp": 14,
+    "starts": 4,
+    "min": 384,
     "sh": 7,
     "sog": 3,
     "g": 0,
@@ -812,6 +678,25 @@
     "shots_off_target": 4
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "FWD",
+     "num": "2",
+     "min": 51,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -1067,9 +952,9 @@
    "num": "12",
    "pos": "def",
    "totals": {
-    "gp": 11,
+    "gp": 12,
     "starts": 2,
-    "min": 296,
+    "min": 304,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -1083,6 +968,25 @@
     "shots_off_target": null
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "DEF",
+     "num": "12",
+     "min": 8,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -1295,57 +1199,14 @@
    ]
   },
   {
-   "name": "Dirom, Julie",
-   "slug": "dirom-julie",
-   "num": "19",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 29,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 2,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": false,
-     "pos": "",
-     "num": "19",
-     "min": 29,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 2,
-     "yc": 1,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Dobbins, Leigha",
    "slug": "dobbins-leigha",
    "num": "14",
    "pos": "DEF",
    "totals": {
-    "gp": 15,
-    "starts": 15,
-    "min": 1105,
+    "gp": 16,
+    "starts": 16,
+    "min": 1147,
     "sh": 8,
     "sog": 4,
     "g": 1,
@@ -1359,6 +1220,25 @@
     "shots_off_target": 4
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "DEF",
+     "num": "14",
+     "min": 42,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -1647,101 +1527,15 @@
    ]
   },
   {
-   "name": "Dodge, Lida",
-   "slug": "dodge-lida",
-   "num": "8",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 86,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "",
-     "num": "8",
-     "min": 86,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 1,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Ferrante, Sofia",
-   "slug": "ferrante-sofia",
-   "num": "25",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 20,
-    "sh": 1,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 1
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": false,
-     "pos": "FWD",
-     "num": "25",
-     "min": 20,
-     "sh": 1,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Flores, Lucia",
    "slug": "flores-lucia",
    "num": "10",
    "pos": "fwd",
    "totals": {
-    "gp": 14,
+    "gp": 15,
     "starts": 0,
-    "min": 410,
-    "sh": 11,
+    "min": 454,
+    "sh": 13,
     "sog": 6,
     "g": 2,
     "a": 0,
@@ -1749,11 +1543,30 @@
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 54.5,
+    "shot_pct": 46.2,
     "shots_saved": 4,
-    "shots_off_target": 5
+    "shots_off_target": 7
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "FWD",
+     "num": "10",
+     "min": 44,
+     "sh": 2,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -2023,57 +1836,14 @@
    ]
   },
   {
-   "name": "Gomes, Aliya",
-   "slug": "gomes-aliya",
-   "num": "7",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 76,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "FWD",
-     "num": "7",
-     "min": 76,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 1,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Griffin, Larkyn",
    "slug": "griffin-larkyn",
    "num": "23",
    "pos": "mid",
    "totals": {
-    "gp": 6,
+    "gp": 7,
     "starts": 0,
-    "min": 85,
+    "min": 103,
     "sh": 1,
     "sog": 0,
     "g": 0,
@@ -2087,6 +1857,25 @@
     "shots_off_target": 1
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "MID",
+     "num": "23",
+     "min": 18,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -2207,7 +1996,7 @@
    "name": "Gudjonsdottir, Tinna",
    "slug": "gudjonsdottir-tinna",
    "num": "26",
-   "pos": "MID",
+   "pos": "mid",
    "totals": {
     "gp": 2,
     "starts": 0,
@@ -2266,62 +2055,19 @@
    ]
   },
   {
-   "name": "Hill, Zamiyah",
-   "slug": "hill-zamiyah",
-   "num": "32",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 67,
-    "sh": 1,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 1
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "FWD",
-     "num": "32",
-     "min": 67,
-     "sh": 1,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Horn, Kennedy",
    "slug": "horn-kennedy",
    "num": "9",
    "pos": null,
    "totals": {
-    "gp": 15,
-    "starts": 15,
-    "min": 1071,
+    "gp": 16,
+    "starts": 16,
+    "min": 1130,
     "sh": 33,
     "sog": 18,
     "g": 7,
     "a": 2,
-    "fouls": 2,
+    "fouls": 3,
     "yc": 3,
     "rc": 0,
     "pk_g": 0,
@@ -2330,6 +2076,25 @@
     "shots_off_target": 15
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "",
+     "num": "9",
+     "min": 59,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 1,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -2618,57 +2383,14 @@
    ]
   },
   {
-   "name": "Iljkic, Andrea",
-   "slug": "iljkic-andrea",
-   "num": "9",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 71,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "FWD",
-     "num": "9",
-     "min": 71,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 1,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Ivarsson, Moa",
    "slug": "ivarsson-moa",
    "num": "19",
    "pos": "DEF",
    "totals": {
-    "gp": 15,
-    "starts": 12,
-    "min": 925,
+    "gp": 16,
+    "starts": 13,
+    "min": 981,
     "sh": 1,
     "sog": 0,
     "g": 0,
@@ -2682,6 +2404,25 @@
     "shots_off_target": 1
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "DEF",
+     "num": "19",
+     "min": 56,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -2975,9 +2716,9 @@
    "num": "35",
    "pos": "DEF",
    "totals": {
-    "gp": 5,
-    "starts": 5,
-    "min": 308,
+    "gp": 6,
+    "starts": 6,
+    "min": 354,
     "sh": 4,
     "sog": 2,
     "g": 0,
@@ -2991,6 +2732,25 @@
     "shots_off_target": 2
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "DEF",
+     "num": "35",
+     "min": 46,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -3094,14 +2854,14 @@
    "num": "4",
    "pos": "MID",
    "totals": {
-    "gp": 15,
-    "starts": 15,
-    "min": 1200,
+    "gp": 16,
+    "starts": 16,
+    "min": 1282,
     "sh": 15,
     "sog": 6,
     "g": 0,
     "a": 1,
-    "fouls": 2,
+    "fouls": 3,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
@@ -3110,6 +2870,25 @@
     "shots_off_target": 9
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "MID",
+     "num": "4",
+     "min": 82,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 1,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -3398,92 +3177,6 @@
    ]
   },
   {
-   "name": "Lazar, Andrea",
-   "slug": "lazar-andrea",
-   "num": "12",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 14,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": false,
-     "pos": "FWD",
-     "num": "12",
-     "min": 14,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 1,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Matherne, Ava",
-   "slug": "matherne-ava",
-   "num": "11",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 56,
-    "sh": 1,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 1
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "FWD",
-     "num": "11",
-     "min": 56,
-     "sh": 1,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "McCarley, Lynley",
    "slug": "mccarley-lynley",
    "num": "29",
@@ -3538,57 +3231,14 @@
    ]
   },
   {
-   "name": "Meyerer, MacKenzie",
-   "slug": "meyerer-mackenzie",
-   "num": "14",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 68,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "DEF",
-     "num": "14",
-     "min": 68,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 1,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Minnaert, Scout",
    "slug": "minnaert-scout",
    "num": "16",
    "pos": "DEF",
    "totals": {
-    "gp": 10,
+    "gp": 11,
     "starts": 8,
-    "min": 634,
+    "min": 661,
     "sh": 1,
     "sog": 1,
     "g": 0,
@@ -3602,6 +3252,25 @@
     "shots_off_target": 0
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "DEF",
+     "num": "16",
+     "min": 27,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -3800,14 +3469,14 @@
    "num": "11",
    "pos": null,
    "totals": {
-    "gp": 15,
+    "gp": 16,
     "starts": 9,
-    "min": 879,
+    "min": 919,
     "sh": 24,
     "sog": 8,
     "g": 3,
     "a": 0,
-    "fouls": 4,
+    "fouls": 5,
     "yc": 4,
     "rc": 0,
     "pk_g": 0,
@@ -3816,6 +3485,25 @@
     "shots_off_target": 16
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "",
+     "num": "11",
+     "min": 40,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 1,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -4109,11 +3797,11 @@
    "num": "24",
    "pos": null,
    "totals": {
-    "gp": 10,
+    "gp": 11,
     "starts": 1,
-    "min": 244,
-    "sh": 2,
-    "sog": 1,
+    "min": 304,
+    "sh": 4,
+    "sog": 2,
     "g": 0,
     "a": 2,
     "fouls": 1,
@@ -4121,10 +3809,29 @@
     "rc": 0,
     "pk_g": 0,
     "shot_pct": 50.0,
-    "shots_saved": 1,
-    "shots_off_target": 1
+    "shots_saved": 2,
+    "shots_off_target": 2
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "",
+     "num": "24",
+     "min": 60,
+     "sh": 2,
+     "sog": 1,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -4323,9 +4030,9 @@
    "num": "34",
    "pos": "DEF",
    "totals": {
-    "gp": 2,
+    "gp": 3,
     "starts": 0,
-    "min": 41,
+    "min": 57,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -4339,6 +4046,25 @@
     "shots_off_target": null
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "DEF",
+     "num": "34",
+     "min": 16,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-23",
      "opponent": "Central Arkansas",
@@ -4385,9 +4111,9 @@
    "num": "21",
    "pos": null,
    "totals": {
-    "gp": 14,
+    "gp": 15,
     "starts": 0,
-    "min": 316,
+    "min": 334,
     "sh": 5,
     "sog": 2,
     "g": 0,
@@ -4401,6 +4127,25 @@
     "shots_off_target": 3
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "",
+     "num": "21",
+     "min": 18,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -4670,25 +4415,25 @@
    ]
   },
   {
-   "name": "Rocci, Victoria",
-   "slug": "rocci-victoria",
-   "num": "22",
-   "pos": "DEF",
+   "name": "Schwartz, Alex",
+   "slug": "schwartz-alex",
+   "num": "3",
+   "pos": "MID",
    "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 86,
-    "sh": 1,
-    "sog": 0,
+    "gp": 10,
+    "starts": 10,
+    "min": 676,
+    "sh": 6,
+    "sog": 1,
     "g": 0,
-    "a": 0,
+    "a": 1,
     "fouls": 0,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 1
+    "shot_pct": 16.7,
+    "shots_saved": 1,
+    "shots_off_target": 5
    },
    "matches": [
     {
@@ -4696,11 +4441,11 @@
      "opponent": "Lipscomb",
      "home": false,
      "result": "L",
-     "score": "0-3",
+     "score": "0-1",
      "start": true,
-     "pos": "DEF",
-     "num": "22",
-     "min": 86,
+     "pos": "MID",
+     "num": "3",
+     "min": 54,
      "sh": 1,
      "sog": 0,
      "g": 0,
@@ -4709,74 +4454,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Samonski, Brooklynn",
-   "slug": "samonski-brooklynn",
-   "num": "13",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 4,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": false,
-     "pos": "DEF",
-     "num": "13",
-     "min": 4,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Schwartz, Alex",
-   "slug": "schwartz-alex",
-   "num": "3",
-   "pos": "MID",
-   "totals": {
-    "gp": 9,
-    "starts": 9,
-    "min": 622,
-    "sh": 5,
-    "sog": 1,
-    "g": 0,
-    "a": 1,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 20.0,
-    "shots_saved": 1,
-    "shots_off_target": 4
-   },
-   "matches": [
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -4956,9 +4634,9 @@
    "num": "6",
    "pos": "DEF",
    "totals": {
-    "gp": 15,
-    "starts": 15,
-    "min": 1340,
+    "gp": 16,
+    "starts": 16,
+    "min": 1430,
     "sh": 5,
     "sog": 2,
     "g": 0,
@@ -4972,6 +4650,25 @@
     "shots_off_target": 3
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "DEF",
+     "num": "6",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -5260,14 +4957,14 @@
    ]
   },
   {
-   "name": "Smith, Mackenzie",
-   "slug": "smith-mackenzie",
-   "num": "28",
+   "name": "Sweat, Taylor",
+   "slug": "sweat-taylor",
+   "num": "0",
    "pos": "GK",
    "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
+    "gp": 16,
+    "starts": 16,
+    "min": 1383,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -5280,10 +4977,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 1,
-     "ga": 3,
-     "saves": 9,
-     "save_pct": 75.0
+     "gp": 16,
+     "ga": 25,
+     "saves": 73,
+     "save_pct": 74.5
     }
    },
    "matches": [
@@ -5292,10 +4989,10 @@
      "opponent": "Lipscomb",
      "home": false,
      "result": "L",
-     "score": "0-3",
+     "score": "0-1",
      "start": true,
      "pos": "GK",
-     "num": "28",
+     "num": "0",
      "min": 90,
      "sh": 0,
      "sog": 0,
@@ -5307,83 +5004,10 @@
      "pk_g": 0,
      "goalie": {
       "min": "90:00",
-      "ga": 3,
-      "saves": 9
+      "ga": 1,
+      "saves": 3
      }
-    }
-   ]
-  },
-  {
-   "name": "Stevens, Alyssa",
-   "slug": "stevens-alyssa",
-   "num": "16",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 65,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-08-12",
-     "opponent": "Lipscomb",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "",
-     "num": "16",
-     "min": 65,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 1,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Sweat, Taylor",
-   "slug": "sweat-taylor",
-   "num": "0",
-   "pos": "GK",
-   "totals": {
-    "gp": 15,
-    "starts": 15,
-    "min": 1293,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
-    "goalie": {
-     "gp": 15,
-     "ga": 24,
-     "saves": 70,
-     "save_pct": 74.5
-    }
-   },
-   "matches": [
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -5752,9 +5376,9 @@
    "num": "20",
    "pos": "FWD",
    "totals": {
-    "gp": 15,
+    "gp": 16,
     "starts": 7,
-    "min": 534,
+    "min": 565,
     "sh": 18,
     "sog": 7,
     "g": 1,
@@ -5768,6 +5392,25 @@
     "shots_off_target": 11
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "FWD",
+     "num": "20",
+     "min": 31,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -6061,9 +5704,9 @@
    "num": "25",
    "pos": "DEF",
    "totals": {
-    "gp": 10,
+    "gp": 11,
     "starts": 9,
-    "min": 857,
+    "min": 877,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -6077,6 +5720,25 @@
     "shots_off_target": null
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "DEF",
+     "num": "25",
+     "min": 20,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-09-13",
      "opponent": "Georgia Southern",
@@ -6273,11 +5935,11 @@
    "name": "Veatch, Sydney",
    "slug": "veatch-sydney",
    "num": "15",
-   "pos": "def",
+   "pos": "DEF",
    "totals": {
-    "gp": 13,
+    "gp": 14,
     "starts": 5,
-    "min": 666,
+    "min": 690,
     "sh": 4,
     "sog": 3,
     "g": 0,
@@ -6291,6 +5953,25 @@
     "shots_off_target": 1
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "DEF",
+     "num": "15",
+     "min": 24,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",
@@ -6546,22 +6227,41 @@
    "num": "5",
    "pos": "FWD",
    "totals": {
-    "gp": 11,
-    "starts": 5,
-    "min": 498,
-    "sh": 9,
-    "sog": 5,
+    "gp": 12,
+    "starts": 6,
+    "min": 559,
+    "sh": 10,
+    "sog": 6,
     "g": 0,
     "a": 0,
-    "fouls": 0,
+    "fouls": 2,
     "yc": 2,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 55.6,
-    "shots_saved": 5,
+    "shot_pct": 60.0,
+    "shots_saved": 6,
     "shots_off_target": 4
    },
    "matches": [
+    {
+     "date": "2026-08-12",
+     "opponent": "Lipscomb",
+     "home": false,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "FWD",
+     "num": "5",
+     "min": 61,
+     "sh": 1,
+     "sog": 1,
+     "g": 0,
+     "a": 0,
+     "fouls": 2,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
+    },
     {
      "date": "2026-08-16",
      "opponent": "Little Rock",

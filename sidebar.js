@@ -69,7 +69,7 @@
 
   // Coaching Hub version -- stamped by bump_hub_version.py (do not hand-edit).
   // HUB_VERSION_START
-  const HUB_VERSION = "6.59";
+  const HUB_VERSION = "6.60";
   const HUB_UPDATED = "13 Dec 2026";
   // HUB_VERSION_END
 

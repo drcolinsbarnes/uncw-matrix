@@ -1,45 +1,45 @@
 {
  "team": "FGCU",
  "season": 2026,
- "games": 20,
+ "games": 19,
  "team_slug": "fgcu",
  "record": {
   "w": 11,
-  "d": 6,
+  "d": 5,
   "l": 3
  },
  "totals": {
   "for": {
-   "shots": 311,
-   "shots_on_goal": 137,
-   "saves": 58,
-   "corner_kicks": 119,
-   "fouls": 198,
+   "shots": 303,
+   "shots_on_goal": 134,
+   "saves": 53,
+   "corner_kicks": 109,
+   "fouls": 187,
    "offsides": 39,
    "yc": 19,
    "rc": 0,
    "pk_g": 0,
    "goals": 33,
-   "shot_pct": 44.1,
-   "shots_saved": 104,
-   "shots_off_target": 174,
-   "gk_save_pct": 76.3
+   "shot_pct": 44.2,
+   "shots_saved": 101,
+   "shots_off_target": 169,
+   "gk_save_pct": 74.6
   },
   "against": {
-   "shots": 170,
-   "shots_on_goal": 75,
-   "saves": 104,
-   "corner_kicks": 69,
-   "fouls": 183,
+   "shots": 158,
+   "shots_on_goal": 70,
+   "saves": 101,
+   "corner_kicks": 62,
+   "fouls": 175,
    "offsides": 22,
    "yc": 22,
    "rc": 1,
    "pk_g": 0,
    "goals": 18,
-   "shot_pct": 44.1,
-   "shots_saved": 57,
-   "shots_off_target": 95,
-   "gk_save_pct": 75.9
+   "shot_pct": 44.3,
+   "shots_saved": 52,
+   "shots_off_target": 88,
+   "gk_save_pct": 75.4
   }
  },
  "color": "#00796b",
@@ -782,20 +782,6 @@
     "first_sub_h2": 49
    },
    {
-    "date": "2026-10-02",
-    "opponent": "Lipscomb",
-    "result": "D",
-    "score": "0-0",
-    "for_goals": 0,
-    "against_goals": 0,
-    "starters_min": 825,
-    "subs_min": 165,
-    "subs_h1": 0,
-    "first_sub_h1": null,
-    "subs_h2": 6,
-    "first_sub_h2": 47
-   },
-   {
     "date": "2026-10-04",
     "opponent": "Bellarmine",
     "result": "W",
@@ -923,12 +909,12 @@
    }
   ],
   "season": {
-   "starters_min": 812.7,
-   "subs_min": 175.1,
+   "starters_min": 812.1,
+   "subs_min": 175.6,
    "subs_h1": 0.7,
    "first_sub_h1": 31.5,
    "subs_h2": 6.5,
-   "first_sub_h2": 52.0
+   "first_sub_h2": 52.2
   }
  },
  "sub_interpretation": {
@@ -938,12 +924,12 @@
    "Tends to be the same faces: T. Brooks (7x), R. Acosta (3x), A. White (2x) account for 86% of these substitutions."
   ],
   "second_half": [
-   "First second-half substitution typically comes around minute 52.0.",
+   "First second-half substitution typically comes around minute 52.2.",
    "Averages 6.5 sub(s) after the break -- more than the first half.",
    "Leans toward a few regulars -- M. Henley Buisan (18x), A. Russell (16x), R. Acosta (13x) appear most often, but it's not limited to them."
   ],
   "overall": [
-   "Close games (\u22641-goal margin, 14 this season) have averaged 5.9 total subs vs 12.0 in blowouts (3+ goals, 2 this season) -- consistent with the usual pattern of resting starters less in tight games.",
+   "Close games (\u22641-goal margin, 13 this season) have averaged 5.8 total subs vs 12.0 in blowouts (3+ goals, 2 this season) -- consistent with the usual pattern of resting starters less in tight games.",
    "Thursday games (6) have averaged 7.8 subs vs 6.8 on Sundays (9) -- no clear Thursday-vs-Sunday gap yet in this sample.",
    "General pattern worth watching for: heavier, earlier rotation in non-conference/early-season games (building fitness, auditioning depth) and tighter, later substitution once conference play and close games start mattering more."
   ]
