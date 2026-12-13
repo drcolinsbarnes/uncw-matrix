@@ -571,6 +571,23 @@
    "slug": "zents-alexandra"
   },
   {
+   "name": "Howard, Mackenzie",
+   "short": "M. Howard",
+   "num": "4",
+   "pos": "MID",
+   "sub_apps": 16,
+   "sub_apps_l3": 3,
+   "starts_recent": 0,
+   "games_recent": 3,
+   "starts_season": 2,
+   "gp_season": 18,
+   "min_per_game": 23.1,
+   "avg_entry_min": 66.9,
+   "min_season": 416,
+   "score": 314.16,
+   "slug": "howard-mackenzie"
+  },
+  {
    "name": "Megill, Mackenzie",
    "short": "M. Megill",
    "num": "18",
@@ -620,23 +637,6 @@
    "min_season": 252,
    "score": 222.52,
    "slug": "mathers-piper"
-  },
-  {
-   "name": "Howard, MacKenzie",
-   "short": "M. Howard",
-   "num": "4",
-   "pos": "MID",
-   "sub_apps": 7,
-   "sub_apps_l3": 2,
-   "starts_recent": 0,
-   "games_recent": 2,
-   "starts_season": 1,
-   "gp_season": 8,
-   "min_per_game": 22.6,
-   "avg_entry_min": 67.4,
-   "min_season": 181,
-   "score": 171.81,
-   "slug": "howard-mackenzie"
   }
  ],
  "sub_table": {
@@ -940,7 +940,7 @@
   "second_half": [
    "First second-half substitution typically comes around minute 54.0.",
    "Averages 6.7 sub(s) after the break -- more than the first half.",
-   "Leans toward a few regulars -- A. Zents (17x), P. Mathers (16x), M. Megill (14x) appear most often, but it's not limited to them."
+   "Leans toward a few regulars -- A. Zents (17x), P. Mathers (16x), M. Howard (15x) appear most often, but it's not limited to them."
   ],
   "overall": [
    "Close games (\u22641-goal margin, 10 this season) have averaged 7.7 total subs vs 10.4 in blowouts (3+ goals, 5 this season) -- consistent with the usual pattern of resting starters less in tight games.",
@@ -1064,19 +1064,19 @@
    "slug": "gariepy-erika"
   },
   {
-   "name": "Howard, MacKenzie",
+   "name": "Howard, Mackenzie",
    "short": "M. Howard",
    "num": "4",
    "g": 1,
    "g_l3": 1,
-   "gw": 1,
-   "a": 0,
+   "gw": 0,
+   "a": 1,
    "a_l3": 0,
-   "sh": 2,
+   "sh": 5,
    "sh_l3": 2,
    "sot": 1,
    "sot_l3": 1,
-   "sh_pct": 50.0,
+   "sh_pct": 20.0,
    "sh_pct_l3": 50.0,
    "trend": "hot",
    "recent_games": 3,
@@ -1138,25 +1138,6 @@
    "trend": "cold",
    "recent_games": 3,
    "slug": "smith-lauryn"
-  },
-  {
-   "name": "TM TEAM",
-   "short": "T. TEAM",
-   "num": "TM",
-   "g": 1,
-   "g_l3": 0,
-   "gw": 0,
-   "a": 0,
-   "a_l3": 0,
-   "sh": 0,
-   "sh_l3": 0,
-   "sot": 0,
-   "sot_l3": 0,
-   "sh_pct": null,
-   "sh_pct_l3": null,
-   "trend": "cold",
-   "recent_games": 3,
-   "slug": "tm-team"
   },
   {
    "name": "Lopez, Maddie",

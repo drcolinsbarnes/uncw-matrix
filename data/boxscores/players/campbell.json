@@ -373,7 +373,7 @@
    "name": "Baker, Gretchen",
    "slug": "baker-gretchen",
    "num": "12",
-   "pos": "MID",
+   "pos": "mid",
    "totals": {
     "gp": 18,
     "starts": 8,
@@ -6065,49 +6065,6 @@
    ]
   },
   {
-   "name": "TM TEAM",
-   "slug": "tm-team",
-   "num": "TM",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 0,
-    "sh": 0,
-    "sog": 0,
-    "g": 1,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-10-18",
-     "opponent": "Hampton University",
-     "home": true,
-     "result": "W",
-     "score": "4-3",
-     "start": false,
-     "pos": "",
-     "num": "TM",
-     "min": 0,
-     "sh": 0,
-     "sog": 0,
-     "g": 1,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Turtle, Mia",
    "slug": "turtle-mia",
    "num": "21",
@@ -7560,14 +7517,14 @@
    ]
   },
   {
-   "name": "van Doesburg, Anais",
-   "slug": "van-doesburg-anais",
+   "name": "van Doesburg, Ana\u00efs",
+   "slug": "van-doesburg-ana-s",
    "num": "0",
    "pos": "GK",
    "totals": {
-    "gp": 7,
-    "starts": 7,
-    "min": 630,
+    "gp": 18,
+    "starts": 18,
+    "min": 1599,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -7580,10 +7537,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 7,
-     "ga": 9,
-     "saves": 36,
-     "save_pct": 80.0
+     "gp": 18,
+     "ga": 26,
+     "saves": 79,
+     "save_pct": 75.2
     }
    },
    "matches": [
@@ -7612,180 +7569,6 @@
      }
     },
     {
-     "date": "2026-08-20",
-     "opponent": "East Carolina",
-     "home": false,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 0,
-      "saves": 3
-     }
-    },
-    {
-     "date": "2026-09-20",
-     "opponent": "Elon",
-     "home": false,
-     "result": "L",
-     "score": "0-2",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 2,
-      "saves": 3
-     }
-    },
-    {
-     "date": "2026-10-02",
-     "opponent": "William & Mary",
-     "home": false,
-     "result": "L",
-     "score": "1-2",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 2,
-      "saves": 3
-     }
-    },
-    {
-     "date": "2026-10-08",
-     "opponent": "Monmouth",
-     "home": false,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 3,
-      "saves": 10
-     }
-    },
-    {
-     "date": "2026-10-11",
-     "opponent": "Northeastern",
-     "home": false,
-     "result": "W",
-     "score": "3-0",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 0,
-      "saves": 5
-     }
-    },
-    {
-     "date": "2026-11-01",
-     "opponent": "UNC Wilmington",
-     "home": false,
-     "result": "L",
-     "score": "1-2",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 2,
-      "saves": 7
-     }
-    }
-   ]
-  },
-  {
-   "name": "van Doesburg, Ana\u00efs",
-   "slug": "van-doesburg-ana-s",
-   "num": "0",
-   "pos": "GK",
-   "totals": {
-    "gp": 11,
-    "starts": 11,
-    "min": 969,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
-    "goalie": {
-     "gp": 11,
-     "ga": 17,
-     "saves": 43,
-     "save_pct": 71.7
-    }
-   },
-   "matches": [
-    {
      "date": "2026-08-16",
      "opponent": "Appalachian State",
      "home": true,
@@ -7806,6 +7589,30 @@
      "goalie": {
       "min": "90:00",
       "ga": 3,
+      "saves": 3
+     }
+    },
+    {
+     "date": "2026-08-20",
+     "opponent": "East Carolina",
+     "home": false,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 0,
       "saves": 3
      }
     },
@@ -7954,6 +7761,30 @@
      }
     },
     {
+     "date": "2026-09-20",
+     "opponent": "Elon",
+     "home": false,
+     "result": "L",
+     "score": "0-2",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 2,
+      "saves": 3
+     }
+    },
+    {
      "date": "2026-09-24",
      "opponent": "Hofstra",
      "home": true,
@@ -8002,6 +7833,78 @@
      }
     },
     {
+     "date": "2026-10-02",
+     "opponent": "William & Mary",
+     "home": false,
+     "result": "L",
+     "score": "1-2",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 2,
+      "saves": 3
+     }
+    },
+    {
+     "date": "2026-10-08",
+     "opponent": "Monmouth",
+     "home": false,
+     "result": "L",
+     "score": "0-3",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 3,
+      "saves": 10
+     }
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "Northeastern",
+     "home": false,
+     "result": "W",
+     "score": "3-0",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 0,
+      "saves": 5
+     }
+    },
+    {
      "date": "2026-10-18",
      "opponent": "Hampton University",
      "home": true,
@@ -8047,6 +7950,30 @@
       "min": "90:00",
       "ga": 0,
       "saves": 2
+     }
+    },
+    {
+     "date": "2026-11-01",
+     "opponent": "UNC Wilmington",
+     "home": false,
+     "result": "L",
+     "score": "1-2",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 2,
+      "saves": 7
      }
     }
    ]

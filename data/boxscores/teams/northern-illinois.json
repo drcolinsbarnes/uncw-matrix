@@ -1554,7 +1554,7 @@
    "name": "Kijewski, Abbey",
    "slug": "kijewski-abbey",
    "num": "12",
-   "pos": "MID",
+   "pos": "mid",
    "gp": 16,
    "starts": 5,
    "min": 687,
@@ -1617,6 +1617,28 @@
    "gk_save_pct": null
   },
   {
+   "name": "McLauchlan, Zoe",
+   "slug": "mclauchlan-zoe",
+   "num": "13",
+   "pos": "mid",
+   "gp": 11,
+   "starts": 2,
+   "min": 370,
+   "sh": 4,
+   "sog": 3,
+   "g": 0,
+   "a": 0,
+   "fouls": 3,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 75.0,
+   "shots_saved": 3,
+   "shots_off_target": 1,
+   "no": 15,
+   "gk_save_pct": null
+  },
+  {
    "name": "Sheppard, Madison",
    "slug": "sheppard-madison",
    "num": "18",
@@ -1635,7 +1657,7 @@
    "shot_pct": 66.7,
    "shots_saved": 2,
    "shots_off_target": 1,
-   "no": 15,
+   "no": 16,
    "gk_save_pct": null
   },
   {
@@ -1657,7 +1679,7 @@
    "shot_pct": 42.9,
    "shots_saved": 2,
    "shots_off_target": 4,
-   "no": 16,
+   "no": 17,
    "gk_save_pct": null
   },
   {
@@ -1679,7 +1701,7 @@
    "shot_pct": 50.0,
    "shots_saved": 1,
    "shots_off_target": 1,
-   "no": 17,
+   "no": 18,
    "gk_save_pct": null
   },
   {
@@ -1701,28 +1723,6 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 18,
-   "gk_save_pct": null
-  },
-  {
-   "name": "McLauchlan, Zoe",
-   "slug": "mclauchlan-zoe",
-   "num": "13",
-   "pos": "mid",
-   "gp": 8,
-   "starts": 1,
-   "min": 243,
-   "sh": 3,
-   "sog": 2,
-   "g": 0,
-   "a": 0,
-   "fouls": 3,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 66.7,
-   "shots_saved": 2,
-   "shots_off_target": 1,
    "no": 19,
    "gk_save_pct": null
   },
@@ -1793,28 +1793,6 @@
    "gk_save_pct": null
   },
   {
-   "name": "Mclauchlan, Zoe",
-   "slug": "mclauchlan-zoe-2",
-   "num": "13",
-   "pos": "mid",
-   "gp": 3,
-   "starts": 1,
-   "min": 127,
-   "sh": 1,
-   "sog": 1,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 100.0,
-   "shots_saved": 1,
-   "shots_off_target": 0,
-   "no": 23,
-   "gk_save_pct": null
-  },
-  {
    "name": "Moore, Rowan",
    "slug": "moore-rowan",
    "num": "19",
@@ -1833,7 +1811,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 24,
+   "no": 23,
    "gk_save_pct": null
   },
   {
@@ -1861,7 +1839,7 @@
     "saves": 5,
     "save_pct": 100.0
    },
-   "no": 25,
+   "no": 24,
    "gk_save_pct": 100.0
   },
   {
@@ -1883,7 +1861,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 26,
+   "no": 25,
    "gk_save_pct": null
   },
   {
@@ -1911,30 +1889,8 @@
     "saves": 0,
     "save_pct": 0.0
    },
-   "no": 27,
+   "no": 26,
    "gk_save_pct": 0.0
-  },
-  {
-   "name": "TM TEAM",
-   "slug": "tm-team",
-   "num": "TM",
-   "pos": null,
-   "gp": 1,
-   "starts": 0,
-   "min": 0,
-   "sh": 0,
-   "sog": 0,
-   "g": 1,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "no": 28,
-   "gk_save_pct": null
   }
  ],
  "goal_buildup": {

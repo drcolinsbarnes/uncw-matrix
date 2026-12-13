@@ -1850,10 +1850,10 @@
    "name": "Anderson, Zo\u00eb",
    "slug": "anderson-zo",
    "num": "0",
-   "pos": "gk",
-   "gp": 11,
-   "starts": 2,
-   "min": 483,
+   "pos": "GK",
+   "gp": 20,
+   "starts": 5,
+   "min": 932,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -1866,47 +1866,41 @@
    "shots_saved": null,
    "shots_off_target": null,
    "goalie": {
-    "gp": 11,
-    "ga": 7,
-    "saves": 18,
-    "save_pct": 72.0
+    "gp": 20,
+    "ga": 10,
+    "saves": 36,
+    "save_pct": 78.3
    },
    "no": 12,
-   "gk_save_pct": 72.0
+   "gk_save_pct": 78.3
   },
   {
-   "name": "Anderson, Zoe",
-   "slug": "anderson-zoe",
-   "num": "0",
-   "pos": "GK",
-   "gp": 9,
+   "name": "Umemoto, Megumi",
+   "slug": "umemoto-megumi",
+   "num": "23",
+   "pos": "mid",
+   "gp": 19,
    "starts": 3,
-   "min": 449,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
+   "min": 519,
+   "sh": 14,
+   "sog": 9,
+   "g": 3,
    "a": 0,
-   "fouls": 0,
+   "fouls": 1,
    "yc": 0,
    "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 9,
-    "ga": 3,
-    "saves": 18,
-    "save_pct": 85.7
-   },
+   "pk_g": 1,
+   "shot_pct": 64.3,
+   "shots_saved": 6,
+   "shots_off_target": 5,
    "no": 13,
-   "gk_save_pct": 85.7
+   "gk_save_pct": null
   },
   {
    "name": "Thomas, Tilly",
    "slug": "thomas-tilly",
    "num": "25",
-   "pos": "mid",
+   "pos": "DEF",
    "gp": 17,
    "starts": 0,
    "min": 420,
@@ -1991,28 +1985,6 @@
    "gk_save_pct": null
   },
   {
-   "name": "Umemoto, Megumi",
-   "slug": "umemoto-megumi",
-   "num": "23",
-   "pos": "MID",
-   "gp": 9,
-   "starts": 1,
-   "min": 280,
-   "sh": 9,
-   "sog": 7,
-   "g": 3,
-   "a": 0,
-   "fouls": 1,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 1,
-   "shot_pct": 77.8,
-   "shots_saved": 4,
-   "shots_off_target": 2,
-   "no": 18,
-   "gk_save_pct": null
-  },
-  {
    "name": "Degnan, Emily",
    "slug": "degnan-emily",
    "num": "5",
@@ -2031,29 +2003,7 @@
    "shot_pct": 80.0,
    "shots_saved": 4,
    "shots_off_target": 1,
-   "no": 19,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Umemoto, Meg",
-   "slug": "umemoto-meg",
-   "num": "23",
-   "pos": "mid",
-   "gp": 10,
-   "starts": 2,
-   "min": 239,
-   "sh": 5,
-   "sog": 2,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 40.0,
-   "shots_saved": 2,
-   "shots_off_target": 3,
-   "no": 20,
+   "no": 18,
    "gk_save_pct": null
   },
   {
@@ -2075,7 +2025,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 2,
-   "no": 21,
+   "no": 19,
    "gk_save_pct": null
   },
   {
@@ -2097,7 +2047,7 @@
    "shot_pct": 28.6,
    "shots_saved": 1,
    "shots_off_target": 5,
-   "no": 22,
+   "no": 20,
    "gk_save_pct": null
   },
   {
@@ -2119,7 +2069,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 23,
+   "no": 21,
    "gk_save_pct": null
   },
   {
@@ -2141,7 +2091,7 @@
    "shot_pct": 50.0,
    "shots_saved": 1,
    "shots_off_target": 1,
-   "no": 24,
+   "no": 22,
    "gk_save_pct": null
   },
   {
@@ -2163,7 +2113,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 25,
+   "no": 23,
    "gk_save_pct": null
   },
   {
@@ -2185,7 +2135,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 26,
+   "no": 24,
    "gk_save_pct": null
   },
   {
@@ -2207,7 +2157,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 27,
+   "no": 25,
    "gk_save_pct": null
   },
   {
@@ -2229,14 +2179,14 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 28,
+   "no": 26,
    "gk_save_pct": null
   },
   {
    "name": "Welsh, Isabelle",
    "slug": "welsh-isabelle",
    "num": "29",
-   "pos": "gk",
+   "pos": "FWD",
    "gp": 4,
    "starts": 0,
    "min": 25,
@@ -2251,7 +2201,7 @@
    "shot_pct": 100.0,
    "shots_saved": 2,
    "shots_off_target": 0,
-   "no": 29,
+   "no": 27,
    "gk_save_pct": null
   },
   {
@@ -2273,7 +2223,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 30,
+   "no": 28,
    "gk_save_pct": null
   },
   {
@@ -2301,7 +2251,7 @@
     "saves": 0,
     "save_pct": 0.0
    },
-   "no": 31,
+   "no": 29,
    "gk_save_pct": 0.0
   },
   {
@@ -2323,29 +2273,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 32,
-   "gk_save_pct": null
-  },
-  {
-   "name": "TM TEAM",
-   "slug": "tm-team",
-   "num": "TM",
-   "pos": null,
-   "gp": 1,
-   "starts": 0,
-   "min": 0,
-   "sh": 0,
-   "sog": 0,
-   "g": 1,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "no": 33,
+   "no": 30,
    "gk_save_pct": null
   }
  ],

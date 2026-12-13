@@ -1377,6 +1377,34 @@
  ],
  "roster": [
   {
+   "name": "van Doesburg, Ana\u00efs",
+   "slug": "van-doesburg-ana-s",
+   "num": "0",
+   "pos": "GK",
+   "gp": 18,
+   "starts": 18,
+   "min": 1599,
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": null,
+   "shots_saved": null,
+   "shots_off_target": null,
+   "goalie": {
+    "gp": 18,
+    "ga": 26,
+    "saves": 79,
+    "save_pct": 75.2
+   },
+   "no": 1,
+   "gk_save_pct": 75.2
+  },
+  {
    "name": "Badgett, Sadie",
    "slug": "badgett-sadie",
    "num": "19",
@@ -1395,7 +1423,7 @@
    "shot_pct": 60.0,
    "shots_saved": 3,
    "shots_off_target": 2,
-   "no": 1,
+   "no": 2,
    "gk_save_pct": null
   },
   {
@@ -1417,7 +1445,7 @@
    "shot_pct": 41.7,
    "shots_saved": 2,
    "shots_off_target": 7,
-   "no": 2,
+   "no": 3,
    "gk_save_pct": null
   },
   {
@@ -1439,7 +1467,7 @@
    "shot_pct": 40.0,
    "shots_saved": 5,
    "shots_off_target": 9,
-   "no": 3,
+   "no": 4,
    "gk_save_pct": null
   },
   {
@@ -1461,7 +1489,7 @@
    "shot_pct": 39.1,
    "shots_saved": 22,
    "shots_off_target": 42,
-   "no": 4,
+   "no": 5,
    "gk_save_pct": null
   },
   {
@@ -1483,7 +1511,7 @@
    "shot_pct": 51.5,
    "shots_saved": 14,
    "shots_off_target": 16,
-   "no": 5,
+   "no": 6,
    "gk_save_pct": null
   },
   {
@@ -1505,7 +1533,7 @@
    "shot_pct": 60.0,
    "shots_saved": 2,
    "shots_off_target": 2,
-   "no": 6,
+   "no": 7,
    "gk_save_pct": null
   },
   {
@@ -1527,36 +1555,8 @@
    "shot_pct": 60.0,
    "shots_saved": 3,
    "shots_off_target": 2,
-   "no": 7,
-   "gk_save_pct": null
-  },
-  {
-   "name": "van Doesburg, Ana\u00efs",
-   "slug": "van-doesburg-ana-s",
-   "num": "0",
-   "pos": "GK",
-   "gp": 11,
-   "starts": 11,
-   "min": 969,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 11,
-    "ga": 17,
-    "saves": 43,
-    "save_pct": 71.7
-   },
    "no": 8,
-   "gk_save_pct": 71.7
+   "gk_save_pct": null
   },
   {
    "name": "Garrison, Gillian",
@@ -1628,7 +1628,7 @@
    "name": "Baker, Gretchen",
    "slug": "baker-gretchen",
    "num": "12",
-   "pos": "MID",
+   "pos": "mid",
    "gp": 18,
    "starts": 8,
    "min": 724,
@@ -1669,34 +1669,6 @@
    "gk_save_pct": null
   },
   {
-   "name": "van Doesburg, Anais",
-   "slug": "van-doesburg-anais",
-   "num": "0",
-   "pos": "GK",
-   "gp": 7,
-   "starts": 7,
-   "min": 630,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 7,
-    "ga": 9,
-    "saves": 36,
-    "save_pct": 80.0
-   },
-   "no": 14,
-   "gk_save_pct": 80.0
-  },
-  {
    "name": "Baughan, Tyler",
    "slug": "baughan-tyler",
    "num": "25",
@@ -1715,7 +1687,7 @@
    "shot_pct": 66.7,
    "shots_saved": 7,
    "shots_off_target": 4,
-   "no": 15,
+   "no": 14,
    "gk_save_pct": null
   },
   {
@@ -1737,7 +1709,7 @@
    "shot_pct": 20.0,
    "shots_saved": 1,
    "shots_off_target": 4,
-   "no": 16,
+   "no": 15,
    "gk_save_pct": null
   },
   {
@@ -1759,7 +1731,7 @@
    "shot_pct": 57.1,
    "shots_saved": 1,
    "shots_off_target": 3,
-   "no": 17,
+   "no": 16,
    "gk_save_pct": null
   },
   {
@@ -1781,7 +1753,7 @@
    "shot_pct": 66.7,
    "shots_saved": 2,
    "shots_off_target": 1,
-   "no": 18,
+   "no": 17,
    "gk_save_pct": null
   },
   {
@@ -1803,7 +1775,7 @@
    "shot_pct": 30.8,
    "shots_saved": 4,
    "shots_off_target": 9,
-   "no": 19,
+   "no": 18,
    "gk_save_pct": null
   },
   {
@@ -1825,7 +1797,7 @@
    "shot_pct": 42.9,
    "shots_saved": 3,
    "shots_off_target": 4,
-   "no": 20,
+   "no": 19,
    "gk_save_pct": null
   },
   {
@@ -1847,7 +1819,7 @@
    "shot_pct": 75.0,
    "shots_saved": 3,
    "shots_off_target": 1,
-   "no": 21,
+   "no": 20,
    "gk_save_pct": null
   },
   {
@@ -1869,7 +1841,7 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 22,
+   "no": 21,
    "gk_save_pct": null
   },
   {
@@ -1891,7 +1863,7 @@
    "shot_pct": 66.7,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 23,
+   "no": 22,
    "gk_save_pct": null
   },
   {
@@ -1913,7 +1885,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 24,
+   "no": 23,
    "gk_save_pct": null
   },
   {
@@ -1935,7 +1907,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 25,
+   "no": 24,
    "gk_save_pct": null
   },
   {
@@ -1957,7 +1929,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 26,
+   "no": 25,
    "gk_save_pct": null
   },
   {
@@ -1985,29 +1957,7 @@
     "saves": 0,
     "save_pct": null
    },
-   "no": 27,
-   "gk_save_pct": null
-  },
-  {
-   "name": "TM TEAM",
-   "slug": "tm-team",
-   "num": "TM",
-   "pos": null,
-   "gp": 1,
-   "starts": 0,
-   "min": 0,
-   "sh": 0,
-   "sog": 0,
-   "g": 1,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "no": 28,
+   "no": 26,
    "gk_save_pct": null
   }
  ],

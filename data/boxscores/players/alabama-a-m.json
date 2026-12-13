@@ -4424,14 +4424,14 @@
    ]
   },
   {
-   "name": "LeDuff, Alexa",
+   "name": "Leduff, Alexa",
    "slug": "leduff-alexa",
    "num": "1",
    "pos": "GK",
    "totals": {
-    "gp": 2,
-    "starts": 0,
-    "min": 75,
+    "gp": 5,
+    "starts": 3,
+    "min": 193,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -4444,10 +4444,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 2,
-     "ga": 7,
-     "saves": 3,
-     "save_pct": 30.0
+     "gp": 5,
+     "ga": 10,
+     "saves": 4,
+     "save_pct": 28.6
     }
    },
    "matches": [
@@ -4475,60 +4475,6 @@
       "saves": 3
      }
     },
-    {
-     "date": "2026-11-05",
-     "opponent": "Alcorn State",
-     "home": false,
-     "result": "L",
-     "score": "1-8",
-     "start": false,
-     "pos": "gk",
-     "num": "1",
-     "min": 18,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "18:09",
-      "ga": 2,
-      "saves": 0
-     }
-    }
-   ]
-  },
-  {
-   "name": "Leduff, Alexa",
-   "slug": "leduff-alexa-2",
-   "num": "1",
-   "pos": "GK",
-   "totals": {
-    "gp": 3,
-    "starts": 3,
-    "min": 118,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
-    "goalie": {
-     "gp": 3,
-     "ga": 3,
-     "saves": 1,
-     "save_pct": 25.0
-    }
-   },
-   "matches": [
     {
      "date": "2026-09-03",
      "opponent": "North Florida",
@@ -4598,6 +4544,30 @@
      "goalie": {
       "min": "04:11",
       "ga": 0,
+      "saves": 0
+     }
+    },
+    {
+     "date": "2026-11-05",
+     "opponent": "Alcorn State",
+     "home": false,
+     "result": "L",
+     "score": "1-8",
+     "start": false,
+     "pos": "gk",
+     "num": "1",
+     "min": 18,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "18:09",
+      "ga": 2,
       "saves": 0
      }
     }
@@ -7027,7 +6997,7 @@
    "name": "Ward, Kyleigh",
    "slug": "ward-kyleigh",
    "num": "24",
-   "pos": "fwd",
+   "pos": "FWD",
    "totals": {
     "gp": 18,
     "starts": 8,

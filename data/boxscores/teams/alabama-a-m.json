@@ -1658,7 +1658,7 @@
    "name": "Ward, Kyleigh",
    "slug": "ward-kyleigh",
    "num": "24",
-   "pos": "fwd",
+   "pos": "FWD",
    "gp": 18,
    "starts": 8,
    "min": 677,
@@ -1897,6 +1897,34 @@
    "gk_save_pct": null
   },
   {
+   "name": "Leduff, Alexa",
+   "slug": "leduff-alexa",
+   "num": "1",
+   "pos": "GK",
+   "gp": 5,
+   "starts": 3,
+   "min": 193,
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": null,
+   "shots_saved": null,
+   "shots_off_target": null,
+   "goalie": {
+    "gp": 5,
+    "ga": 10,
+    "saves": 4,
+    "save_pct": 28.6
+   },
+   "no": 24,
+   "gk_save_pct": 28.6
+  },
+  {
    "name": "Cornwell, Madelyn",
    "slug": "cornwell-madelyn",
    "num": "99",
@@ -1921,7 +1949,7 @@
     "saves": 7,
     "save_pct": 70.0
    },
-   "no": 24,
+   "no": 25,
    "gk_save_pct": 70.0
   },
   {
@@ -1943,64 +1971,8 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 25,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Leduff, Alexa",
-   "slug": "leduff-alexa-2",
-   "num": "1",
-   "pos": "GK",
-   "gp": 3,
-   "starts": 3,
-   "min": 118,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 3,
-    "ga": 3,
-    "saves": 1,
-    "save_pct": 25.0
-   },
    "no": 26,
-   "gk_save_pct": 25.0
-  },
-  {
-   "name": "LeDuff, Alexa",
-   "slug": "leduff-alexa",
-   "num": "1",
-   "pos": "GK",
-   "gp": 2,
-   "starts": 0,
-   "min": 75,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 2,
-    "ga": 7,
-    "saves": 3,
-    "save_pct": 30.0
-   },
-   "no": 27,
-   "gk_save_pct": 30.0
+   "gk_save_pct": null
   },
   {
    "name": "Utley, Ryan",
@@ -2021,7 +1993,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 28,
+   "no": 27,
    "gk_save_pct": null
   },
   {
@@ -2043,7 +2015,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 29,
+   "no": 28,
    "gk_save_pct": null
   },
   {
@@ -2065,7 +2037,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 30,
+   "no": 29,
    "gk_save_pct": null
   },
   {
@@ -2087,7 +2059,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 31,
+   "no": 30,
    "gk_save_pct": null
   }
  ],

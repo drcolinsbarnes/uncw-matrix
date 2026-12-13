@@ -1716,14 +1716,14 @@
    ]
   },
   {
-   "name": "Guzman-Ortiz, Karla",
-   "slug": "guzman-ortiz-karla",
+   "name": "Guzm\u00e1n-Ortiz, Karla",
+   "slug": "guzm-n-ortiz-karla",
    "num": "1",
    "pos": "GK",
    "totals": {
-    "gp": 15,
-    "starts": 15,
-    "min": 1346,
+    "gp": 16,
+    "starts": 16,
+    "min": 1436,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -1736,10 +1736,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 15,
+     "gp": 16,
      "ga": 11,
-     "saves": 69,
-     "save_pct": 86.2
+     "saves": 72,
+     "save_pct": 86.7
     }
    },
    "matches": [
@@ -1984,6 +1984,30 @@
      }
     },
     {
+     "date": "2026-10-18",
+     "opponent": "Queens (N.C.)",
+     "home": true,
+     "result": "W",
+     "score": "1-0",
+     "start": true,
+     "pos": "GK",
+     "num": "1",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 0,
+      "saves": 3
+     }
+    },
+    {
      "date": "2026-10-22",
      "opponent": "Bellarmine",
      "home": false,
@@ -2101,60 +2125,6 @@
       "min": "90:00",
       "ga": 2,
       "saves": 4
-     }
-    }
-   ]
-  },
-  {
-   "name": "Guzm\u00e1n-Ortiz, Karla",
-   "slug": "guzm-n-ortiz-karla",
-   "num": "1",
-   "pos": "GK",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
-    "goalie": {
-     "gp": 1,
-     "ga": 0,
-     "saves": 3,
-     "save_pct": 100.0
-    }
-   },
-   "matches": [
-    {
-     "date": "2026-10-18",
-     "opponent": "Queens (N.C.)",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "GK",
-     "num": "1",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 0,
-      "saves": 3
      }
     }
    ]
@@ -5039,49 +5009,6 @@
      "sh": 0,
      "sog": 0,
      "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "TEAM",
-   "slug": "team",
-   "num": "TM",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 0,
-    "sh": 0,
-    "sog": 0,
-    "g": 1,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-09-07",
-     "opponent": "Troy",
-     "home": false,
-     "result": "W",
-     "score": "3-1",
-     "start": false,
-     "pos": "",
-     "num": "TM",
-     "min": 0,
-     "sh": 0,
-     "sog": 0,
-     "g": 1,
      "a": 0,
      "fouls": 0,
      "yc": 0,
