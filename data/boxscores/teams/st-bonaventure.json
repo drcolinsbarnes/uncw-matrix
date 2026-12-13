@@ -1,44 +1,44 @@
 {
  "team": "St. Bonaventure",
  "season": 2026,
- "games": 29,
+ "games": 17,
  "record": {
-  "w": 7,
-  "d": 2,
-  "l": 20
+  "w": 4,
+  "d": 1,
+  "l": 12
  },
  "totals": {
   "for": {
-   "shots": 246,
-   "shots_on_goal": 109,
-   "saves": 190,
-   "corner_kicks": 73,
-   "fouls": 168,
-   "offsides": 43,
-   "yc": 12,
+   "shots": 134,
+   "shots_on_goal": 61,
+   "saves": 111,
+   "corner_kicks": 41,
+   "fouls": 109,
+   "offsides": 25,
+   "yc": 9,
    "rc": 0,
    "pk_g": 1,
-   "goals": 27,
-   "shot_pct": 44.3,
-   "shots_saved": 82,
-   "shots_off_target": 137,
-   "gk_save_pct": 75.7
+   "goals": 16,
+   "shot_pct": 45.5,
+   "shots_saved": 45,
+   "shots_off_target": 73,
+   "gk_save_pct": 75.0
   },
   "against": {
-   "shots": 506,
-   "shots_on_goal": 249,
-   "saves": 83,
-   "corner_kicks": 167,
-   "fouls": 204,
-   "offsides": 72,
-   "yc": 11,
+   "shots": 301,
+   "shots_on_goal": 147,
+   "saves": 46,
+   "corner_kicks": 98,
+   "fouls": 124,
+   "offsides": 44,
+   "yc": 9,
    "rc": 0,
    "pk_g": 0,
-   "goals": 61,
-   "shot_pct": 49.2,
-   "shots_saved": 188,
-   "shots_off_target": 257,
-   "gk_save_pct": 75.5
+   "goals": 37,
+   "shot_pct": 48.8,
+   "shots_saved": 110,
+   "shots_off_target": 154,
+   "gk_save_pct": 74.2
   }
  },
  "matches": [
@@ -117,80 +117,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-08-16",
-   "opponent": "Saint Peter's",
-   "home": true,
-   "result": "W",
-   "score": "1-0",
-   "for": {
-    "shots": 10,
-    "shots_on_goal": 3,
-    "shots_by_period": [
-     5,
-     5
-    ],
-    "saves": 2,
-    "saves_by_period": [
-     0,
-     2
-    ],
-    "corner_kicks": 3,
-    "corner_kicks_by_period": [
-     1,
-     2
-    ],
-    "fouls": 5,
-    "fouls_by_period": [
-     1,
-     4
-    ],
-    "offsides": 0,
-    "goals": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 30.0,
-    "shots_saved": 2,
-    "shots_off_target": 7,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 7,
-    "shots_on_goal": 2,
-    "shots_by_period": [
-     3,
-     4
-    ],
-    "saves": 2,
-    "saves_by_period": [
-     1,
-     1
-    ],
-    "corner_kicks": 5,
-    "corner_kicks_by_period": [
-     3,
-     2
-    ],
-    "fouls": 4,
-    "fouls_by_period": [
-     1,
-     3
-    ],
-    "offsides": 4,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 28.6,
-    "shots_saved": 2,
-    "shots_off_target": 5,
-    "gk_save_pct": 66.7
-   },
-   "source": "saintpeterspeacocks.com-10421",
-   "source_url": "https://saintpeterspeacocks.com/sports/womens-soccer/stats/2026/st-bonaventure/boxscore/10421",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-08-20",
    "opponent": "Cornell",
    "home": false,
@@ -262,80 +188,6 @@
    },
    "source": "cornellbigred.com-63473",
    "source_url": "https://cornellbigred.com/sports/womens-soccer/stats/2026/st-bonaventure-university/boxscore/63473",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-08-20",
-   "opponent": "Cornell",
-   "home": false,
-   "result": "L",
-   "score": "2-3",
-   "for": {
-    "shots": 9,
-    "shots_on_goal": 6,
-    "shots_by_period": [
-     3,
-     6
-    ],
-    "saves": 6,
-    "saves_by_period": [
-     2,
-     4
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     3,
-     1
-    ],
-    "fouls": 7,
-    "fouls_by_period": [
-     2,
-     5
-    ],
-    "offsides": 1,
-    "goals": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 66.7,
-    "shots_saved": 4,
-    "shots_off_target": 3,
-    "gk_save_pct": 66.7
-   },
-   "against": {
-    "shots": 22,
-    "shots_on_goal": 9,
-    "shots_by_period": [
-     12,
-     10
-    ],
-    "saves": 4,
-    "saves_by_period": [
-     3,
-     1
-    ],
-    "corner_kicks": 6,
-    "corner_kicks_by_period": [
-     1,
-     5
-    ],
-    "fouls": 10,
-    "fouls_by_period": [
-     5,
-     5
-    ],
-    "offsides": 1,
-    "goals": 3,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 40.9,
-    "shots_saved": 6,
-    "shots_off_target": 13,
-    "gk_save_pct": 66.7
-   },
-   "source": "gobonnies.com-8645",
-   "source_url": "https://gobonnies.com/sports/womens-soccer/stats/2026/cornell/boxscore/8645",
    "platform": "sidearm"
   },
   {
@@ -413,80 +265,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-08-23",
-   "opponent": "Canisius",
-   "home": true,
-   "result": "L",
-   "score": "0-1",
-   "for": {
-    "shots": 6,
-    "shots_on_goal": 3,
-    "shots_by_period": [
-     5,
-     1
-    ],
-    "saves": 6,
-    "saves_by_period": [
-     2,
-     4
-    ],
-    "corner_kicks": 2,
-    "corner_kicks_by_period": [
-     2,
-     0
-    ],
-    "fouls": 8,
-    "fouls_by_period": [
-     4,
-     4
-    ],
-    "offsides": 1,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 50.0,
-    "shots_saved": 3,
-    "shots_off_target": 3,
-    "gk_save_pct": 85.7
-   },
-   "against": {
-    "shots": 16,
-    "shots_on_goal": 7,
-    "shots_by_period": [
-     5,
-     11
-    ],
-    "saves": 3,
-    "saves_by_period": [
-     3,
-     0
-    ],
-    "corner_kicks": 7,
-    "corner_kicks_by_period": [
-     5,
-     2
-    ],
-    "fouls": 7,
-    "fouls_by_period": [
-     3,
-     4
-    ],
-    "offsides": 1,
-    "goals": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 43.8,
-    "shots_saved": 6,
-    "shots_off_target": 9,
-    "gk_save_pct": 100.0
-   },
-   "source": "gogriffs.com-11898",
-   "source_url": "https://gogriffs.com/sports/womens-soccer/stats/2026/st-bonaventure/boxscore/11898",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-08-27",
    "opponent": "Le Moyne",
    "home": true,
@@ -558,80 +336,6 @@
    },
    "source": "gobonnies.com-8647",
    "source_url": "https://gobonnies.com/sports/womens-soccer/stats/2026/le-moyne/boxscore/8647",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-08-27",
-   "opponent": "Le Moyne",
-   "home": true,
-   "result": "W",
-   "score": "2-0",
-   "for": {
-    "shots": 17,
-    "shots_on_goal": 10,
-    "shots_by_period": [
-     7,
-     10
-    ],
-    "saves": 1,
-    "saves_by_period": [
-     0,
-     1
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     0,
-     4
-    ],
-    "fouls": 1,
-    "fouls_by_period": [
-     1,
-     0
-    ],
-    "offsides": 3,
-    "goals": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 58.8,
-    "shots_saved": 8,
-    "shots_off_target": 7,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 7,
-    "shots_on_goal": 1,
-    "shots_by_period": [
-     2,
-     5
-    ],
-    "saves": 8,
-    "saves_by_period": [
-     5,
-     3
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     1,
-     3
-    ],
-    "fouls": 7,
-    "fouls_by_period": [
-     3,
-     4
-    ],
-    "offsides": 3,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 14.3,
-    "shots_saved": 1,
-    "shots_off_target": 6,
-    "gk_save_pct": 80.0
-   },
-   "source": "lemoynedolphins.com-15976",
-   "source_url": "https://lemoynedolphins.com/sports/womens-soccer/stats/2026/st-bonaventure-university/boxscore/15976",
    "platform": "sidearm"
   },
   {
@@ -709,80 +413,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-08-31",
-   "opponent": "Niagara",
-   "home": true,
-   "result": "L",
-   "score": "1-3",
-   "for": {
-    "shots": 12,
-    "shots_on_goal": 2,
-    "shots_by_period": [
-     4,
-     8
-    ],
-    "saves": 7,
-    "saves_by_period": [
-     5,
-     2
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     1,
-     3
-    ],
-    "fouls": 3,
-    "fouls_by_period": [
-     3,
-     0
-    ],
-    "offsides": 3,
-    "goals": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 16.7,
-    "shots_saved": 1,
-    "shots_off_target": 10,
-    "gk_save_pct": 70.0
-   },
-   "against": {
-    "shots": 16,
-    "shots_on_goal": 10,
-    "shots_by_period": [
-     10,
-     6
-    ],
-    "saves": 1,
-    "saves_by_period": [
-     0,
-     1
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     2,
-     2
-    ],
-    "fouls": 9,
-    "fouls_by_period": [
-     5,
-     4
-    ],
-    "offsides": 2,
-    "goals": 3,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 62.5,
-    "shots_saved": 7,
-    "shots_off_target": 6,
-    "gk_save_pct": 50.0
-   },
-   "source": "purpleeagles.com-17916",
-   "source_url": "https://purpleeagles.com/sports/womens-soccer/stats/2026/st-bonaventure/boxscore/17916",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-09-06",
    "opponent": "Cleveland State",
    "home": true,
@@ -854,80 +484,6 @@
    },
    "source": "csuvikings.com-20863",
    "source_url": "https://csuvikings.com/sports/womens-soccer/stats/2026/st-bonaventure/boxscore/20863",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-09-06",
-   "opponent": "Cleveland State",
-   "home": true,
-   "result": "W",
-   "score": "4-0",
-   "for": {
-    "shots": 18,
-    "shots_on_goal": 9,
-    "shots_by_period": [
-     6,
-     12
-    ],
-    "saves": 7,
-    "saves_by_period": [
-     4,
-     3
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     1,
-     3
-    ],
-    "fouls": 5,
-    "fouls_by_period": [
-     3,
-     2
-    ],
-    "offsides": 4,
-    "goals": 4,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 50.0,
-    "shots_saved": 5,
-    "shots_off_target": 9,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 13,
-    "shots_on_goal": 7,
-    "shots_by_period": [
-     9,
-     4
-    ],
-    "saves": 5,
-    "saves_by_period": [
-     1,
-     4
-    ],
-    "corner_kicks": 5,
-    "corner_kicks_by_period": [
-     3,
-     2
-    ],
-    "fouls": 3,
-    "fouls_by_period": [
-     1,
-     2
-    ],
-    "offsides": 1,
-    "goals": 0,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 53.8,
-    "shots_saved": 7,
-    "shots_off_target": 6,
-    "gk_save_pct": 55.6
-   },
-   "source": "gobonnies.com-8649",
-   "source_url": "https://gobonnies.com/sports/womens-soccer/stats/2026/cleveland-state/boxscore/8649",
    "platform": "sidearm"
   },
   {
@@ -1005,80 +561,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-09-13",
-   "opponent": "LIU",
-   "home": false,
-   "result": "D",
-   "score": "0-0",
-   "for": {
-    "shots": 10,
-    "shots_on_goal": 6,
-    "shots_by_period": [
-     8,
-     2
-    ],
-    "saves": 5,
-    "saves_by_period": [
-     3,
-     2
-    ],
-    "corner_kicks": 5,
-    "corner_kicks_by_period": [
-     5,
-     0
-    ],
-    "fouls": 6,
-    "fouls_by_period": [
-     1,
-     5
-    ],
-    "offsides": 4,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 60.0,
-    "shots_saved": 6,
-    "shots_off_target": 4,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 13,
-    "shots_on_goal": 5,
-    "shots_by_period": [
-     4,
-     9
-    ],
-    "saves": 6,
-    "saves_by_period": [
-     4,
-     2
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     1,
-     3
-    ],
-    "fouls": 9,
-    "fouls_by_period": [
-     6,
-     3
-    ],
-    "offsides": 1,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 38.5,
-    "shots_saved": 5,
-    "shots_off_target": 8,
-    "gk_save_pct": 100.0
-   },
-   "source": "liuathletics.com-6208",
-   "source_url": "https://www.liuathletics.com/sports/womens-soccer/stats/2026/st-bonaventure/boxscore/6208",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-09-19",
    "opponent": "Dayton",
    "home": true,
@@ -1150,80 +632,6 @@
    },
    "source": "daytonflyers.com-17777",
    "source_url": "https://daytonflyers.com/sports/womens-soccer/stats/2026/st-bonaventure/boxscore/17777",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-09-19",
-   "opponent": "Dayton",
-   "home": true,
-   "result": "L",
-   "score": "0-5",
-   "for": {
-    "shots": 2,
-    "shots_on_goal": 2,
-    "shots_by_period": [
-     0,
-     2
-    ],
-    "saves": 13,
-    "saves_by_period": [
-     6,
-     7
-    ],
-    "corner_kicks": 2,
-    "corner_kicks_by_period": [
-     0,
-     2
-    ],
-    "fouls": 6,
-    "fouls_by_period": [
-     4,
-     2
-    ],
-    "offsides": 0,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 100.0,
-    "shots_saved": 2,
-    "shots_off_target": 0,
-    "gk_save_pct": 72.2
-   },
-   "against": {
-    "shots": 29,
-    "shots_on_goal": 17,
-    "shots_by_period": [
-     11,
-     18
-    ],
-    "saves": 2,
-    "saves_by_period": [
-     0,
-     2
-    ],
-    "corner_kicks": 6,
-    "corner_kicks_by_period": [
-     3,
-     3
-    ],
-    "fouls": 2,
-    "fouls_by_period": [
-     0,
-     2
-    ],
-    "offsides": 1,
-    "goals": 5,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 58.6,
-    "shots_saved": 12,
-    "shots_off_target": 12,
-    "gk_save_pct": 100.0
-   },
-   "source": "gobonnies.com-8651",
-   "source_url": "https://gobonnies.com/sports/womens-soccer/stats/2026/dayton/boxscore/8651",
    "platform": "sidearm"
   },
   {
@@ -1449,80 +857,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-10-04",
-   "opponent": "Fordham",
-   "home": true,
-   "result": "L",
-   "score": "0-5",
-   "for": {
-    "shots": 8,
-    "shots_on_goal": 0,
-    "shots_by_period": [
-     3,
-     5
-    ],
-    "saves": 8,
-    "saves_by_period": [
-     6,
-     2
-    ],
-    "corner_kicks": 3,
-    "corner_kicks_by_period": [
-     2,
-     1
-    ],
-    "fouls": 3,
-    "fouls_by_period": [
-     0,
-     3
-    ],
-    "offsides": 1,
-    "goals": 0,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 8,
-    "gk_save_pct": 61.5
-   },
-   "against": {
-    "shots": 20,
-    "shots_on_goal": 13,
-    "shots_by_period": [
-     11,
-     9
-    ],
-    "saves": 0,
-    "saves_by_period": [
-     0,
-     0
-    ],
-    "corner_kicks": 7,
-    "corner_kicks_by_period": [
-     2,
-     5
-    ],
-    "fouls": 2,
-    "fouls_by_period": [
-     1,
-     1
-    ],
-    "offsides": 2,
-    "goals": 5,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 65.0,
-    "shots_saved": 8,
-    "shots_off_target": 7,
-    "gk_save_pct": null
-   },
-   "source": "gobonnies.com-8654",
-   "source_url": "https://gobonnies.com/sports/womens-soccer/stats/2026/fordham/boxscore/8654",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-10-08",
    "opponent": "Loyola Chicago",
    "home": true,
@@ -1594,80 +928,6 @@
    },
    "source": "gobonnies.com-8655",
    "source_url": "https://gobonnies.com/sports/womens-soccer/stats/2026/loyola-chicago/boxscore/8655",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-10-08",
-   "opponent": "Loyola Chicago",
-   "home": true,
-   "result": "L",
-   "score": "0-3",
-   "for": {
-    "shots": 5,
-    "shots_on_goal": 2,
-    "shots_by_period": [
-     3,
-     2
-    ],
-    "saves": 10,
-    "saves_by_period": [
-     3,
-     7
-    ],
-    "corner_kicks": 0,
-    "corner_kicks_by_period": [
-     0,
-     0
-    ],
-    "fouls": 6,
-    "fouls_by_period": [
-     5,
-     1
-    ],
-    "offsides": 0,
-    "goals": 0,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 40.0,
-    "shots_saved": 2,
-    "shots_off_target": 3,
-    "gk_save_pct": 76.9
-   },
-   "against": {
-    "shots": 25,
-    "shots_on_goal": 13,
-    "shots_by_period": [
-     11,
-     14
-    ],
-    "saves": 2,
-    "saves_by_period": [
-     1,
-     1
-    ],
-    "corner_kicks": 6,
-    "corner_kicks_by_period": [
-     1,
-     5
-    ],
-    "fouls": 8,
-    "fouls_by_period": [
-     6,
-     2
-    ],
-    "offsides": 0,
-    "goals": 3,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 52.0,
-    "shots_saved": 10,
-    "shots_off_target": 12,
-    "gk_save_pct": 100.0
-   },
-   "source": "loyolaramblers.com-7224",
-   "source_url": "https://loyolaramblers.com/sports/womens-soccer/stats/2026/st-bonaventure/boxscore/7224",
    "platform": "sidearm"
   },
   {
@@ -1967,80 +1227,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-10-25",
-   "opponent": "Davidson",
-   "home": true,
-   "result": "L",
-   "score": "1-2",
-   "for": {
-    "shots": 9,
-    "shots_on_goal": 4,
-    "shots_by_period": [
-     5,
-     4
-    ],
-    "saves": 7,
-    "saves_by_period": [
-     3,
-     4
-    ],
-    "corner_kicks": 1,
-    "corner_kicks_by_period": [
-     1,
-     0
-    ],
-    "fouls": 3,
-    "fouls_by_period": [
-     2,
-     1
-    ],
-    "offsides": 0,
-    "goals": 1,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 44.4,
-    "shots_saved": 3,
-    "shots_off_target": 5,
-    "gk_save_pct": 77.8
-   },
-   "against": {
-    "shots": 17,
-    "shots_on_goal": 9,
-    "shots_by_period": [
-     7,
-     10
-    ],
-    "saves": 3,
-    "saves_by_period": [
-     1,
-     2
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     2,
-     2
-    ],
-    "fouls": 9,
-    "fouls_by_period": [
-     4,
-     5
-    ],
-    "offsides": 3,
-    "goals": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 52.9,
-    "shots_saved": 7,
-    "shots_off_target": 8,
-    "gk_save_pct": 75.0
-   },
-   "source": "gobonnies.com-8659",
-   "source_url": "https://gobonnies.com/sports/womens-soccer/stats/2026/davidson/boxscore/8659",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-11-01",
    "opponent": "George Washington",
    "home": false,
@@ -2113,80 +1299,6 @@
    "source": "gobonnies.com-8660",
    "source_url": "https://gobonnies.com/sports/womens-soccer/stats/2026/george-washington/boxscore/8660",
    "platform": "sidearm"
-  },
-  {
-   "date": "2026-11-01",
-   "opponent": "George Washington",
-   "home": false,
-   "result": "L",
-   "score": "0-2",
-   "for": {
-    "shots": 6,
-    "shots_on_goal": 1,
-    "shots_by_period": [
-     1,
-     5
-    ],
-    "saves": 7,
-    "saves_by_period": [
-     5,
-     2
-    ],
-    "corner_kicks": 0,
-    "corner_kicks_by_period": [
-     0,
-     0
-    ],
-    "fouls": 6,
-    "fouls_by_period": [
-     4,
-     2
-    ],
-    "offsides": 1,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 16.7,
-    "shots_saved": 1,
-    "shots_off_target": 5,
-    "gk_save_pct": 77.8
-   },
-   "against": {
-    "shots": 20,
-    "shots_on_goal": 9,
-    "shots_by_period": [
-     11,
-     9
-    ],
-    "saves": 1,
-    "saves_by_period": [
-     0,
-     1
-    ],
-    "corner_kicks": 11,
-    "corner_kicks_by_period": [
-     6,
-     5
-    ],
-    "fouls": 10,
-    "fouls_by_period": [
-     4,
-     6
-    ],
-    "offsides": 9,
-    "goals": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 45.0,
-    "shots_saved": 7,
-    "shots_off_target": 11,
-    "gk_save_pct": 100.0
-   },
-   "source": "gwsports.com-15624",
-   "source_url": "https://gwsports.com/sports/womens-soccer/stats/2026/st-bonaventure/boxscore/15624",
-   "platform": "sidearm"
   }
  ],
  "roster": [
@@ -2195,20 +1307,20 @@
    "slug": "tata-liana",
    "num": "18",
    "pos": "MID",
-   "gp": 29,
-   "starts": 29,
-   "min": 2604,
-   "sh": 41,
-   "sog": 26,
-   "g": 6,
+   "gp": 17,
+   "starts": 17,
+   "min": 1527,
+   "sh": 22,
+   "sog": 14,
+   "g": 3,
    "a": 0,
-   "fouls": 3,
+   "fouls": 2,
    "yc": 0,
    "rc": 0,
    "pk_g": 1,
-   "shot_pct": 63.4,
-   "shots_saved": 20,
-   "shots_off_target": 15,
+   "shot_pct": 63.6,
+   "shots_saved": 11,
+   "shots_off_target": 8,
    "no": 1,
    "gk_save_pct": null
   },
@@ -2217,20 +1329,20 @@
    "slug": "moscovici-moran",
    "num": "16",
    "pos": "MID",
-   "gp": 29,
-   "starts": 29,
-   "min": 2580,
-   "sh": 18,
-   "sog": 5,
+   "gp": 17,
+   "starts": 17,
+   "min": 1515,
+   "sh": 10,
+   "sog": 3,
    "g": 0,
    "a": 0,
    "fouls": 0,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 27.8,
-   "shots_saved": 5,
-   "shots_off_target": 13,
+   "shot_pct": 30.0,
+   "shots_saved": 3,
+   "shots_off_target": 7,
    "no": 2,
    "gk_save_pct": null
   },
@@ -2239,11 +1351,11 @@
    "slug": "brown-addison",
    "num": "24",
    "pos": "DEF",
-   "gp": 29,
-   "starts": 29,
-   "min": 2562,
-   "sh": 6,
-   "sog": 4,
+   "gp": 17,
+   "starts": 17,
+   "min": 1494,
+   "sh": 3,
+   "sog": 2,
    "g": 0,
    "a": 0,
    "fouls": 0,
@@ -2251,8 +1363,8 @@
    "rc": 0,
    "pk_g": 0,
    "shot_pct": 66.7,
-   "shots_saved": 4,
-   "shots_off_target": 2,
+   "shots_saved": 2,
+   "shots_off_target": 1,
    "no": 3,
    "gk_save_pct": null
   },
@@ -2261,20 +1373,20 @@
    "slug": "kellogg-caitlyn",
    "num": "31",
    "pos": "FWD",
-   "gp": 29,
-   "starts": 29,
-   "min": 2336,
-   "sh": 10,
-   "sog": 2,
+   "gp": 17,
+   "starts": 17,
+   "min": 1360,
+   "sh": 5,
+   "sog": 1,
    "g": 0,
    "a": 0,
    "fouls": 0,
-   "yc": 3,
+   "yc": 2,
    "rc": 0,
    "pk_g": 0,
    "shot_pct": 20.0,
-   "shots_saved": 2,
-   "shots_off_target": 8,
+   "shots_saved": 1,
+   "shots_off_target": 4,
    "no": 4,
    "gk_save_pct": null
   },
@@ -2283,20 +1395,20 @@
    "slug": "lindenberger-hannah",
    "num": "15",
    "pos": "MID",
-   "gp": 29,
-   "starts": 20,
-   "min": 2072,
-   "sh": 8,
-   "sog": 4,
+   "gp": 17,
+   "starts": 12,
+   "min": 1222,
+   "sh": 5,
+   "sog": 2,
    "g": 0,
    "a": 0,
    "fouls": 1,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 50.0,
-   "shots_saved": 4,
-   "shots_off_target": 4,
+   "shot_pct": 40.0,
+   "shots_saved": 2,
+   "shots_off_target": 3,
    "no": 5,
    "gk_save_pct": null
   },
@@ -2305,20 +1417,20 @@
    "slug": "cadman-audrey",
    "num": "12",
    "pos": "MID",
-   "gp": 29,
-   "starts": 21,
-   "min": 1852,
-   "sh": 30,
-   "sog": 12,
-   "g": 6,
+   "gp": 17,
+   "starts": 13,
+   "min": 1096,
+   "sh": 18,
+   "sog": 8,
+   "g": 4,
    "a": 0,
    "fouls": 1,
    "yc": 1,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 40.0,
-   "shots_saved": 6,
-   "shots_off_target": 18,
+   "shot_pct": 44.4,
+   "shots_saved": 4,
+   "shots_off_target": 10,
    "no": 6,
    "gk_save_pct": null
   },
@@ -2327,20 +1439,20 @@
    "slug": "neenan-emily",
    "num": "6",
    "pos": "MID",
-   "gp": 29,
-   "starts": 24,
-   "min": 1634,
-   "sh": 7,
-   "sog": 3,
+   "gp": 17,
+   "starts": 14,
+   "min": 1003,
+   "sh": 4,
+   "sog": 2,
    "g": 1,
    "a": 0,
    "fouls": 1,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 42.9,
-   "shots_saved": 2,
-   "shots_off_target": 4,
+   "shot_pct": 50.0,
+   "shots_saved": 1,
+   "shots_off_target": 2,
    "no": 7,
    "gk_save_pct": null
   },
@@ -2349,20 +1461,20 @@
    "slug": "reybitz-ava",
    "num": "14",
    "pos": "FWD",
-   "gp": 27,
-   "starts": 20,
-   "min": 1586,
-   "sh": 19,
-   "sog": 11,
-   "g": 3,
-   "a": 5,
-   "fouls": 2,
-   "yc": 2,
+   "gp": 16,
+   "starts": 11,
+   "min": 940,
+   "sh": 11,
+   "sog": 7,
+   "g": 2,
+   "a": 3,
+   "fouls": 1,
+   "yc": 1,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 57.9,
-   "shots_saved": 8,
-   "shots_off_target": 8,
+   "shot_pct": 63.6,
+   "shots_saved": 5,
+   "shots_off_target": 4,
    "no": 8,
    "gk_save_pct": null
   },
@@ -2371,12 +1483,12 @@
    "slug": "dimperio-ava",
    "num": "9",
    "pos": "MID",
-   "gp": 28,
-   "starts": 20,
-   "min": 1516,
-   "sh": 8,
-   "sog": 2,
-   "g": 2,
+   "gp": 16,
+   "starts": 12,
+   "min": 917,
+   "sh": 4,
+   "sog": 1,
+   "g": 1,
    "a": 1,
    "fouls": 0,
    "yc": 1,
@@ -2384,7 +1496,7 @@
    "pk_g": 0,
    "shot_pct": 25.0,
    "shots_saved": 0,
-   "shots_off_target": 6,
+   "shots_off_target": 3,
    "no": 9,
    "gk_save_pct": null
   },
@@ -2393,20 +1505,20 @@
    "slug": "lloyd-jada",
    "num": "8",
    "pos": "DEF",
-   "gp": 29,
-   "starts": 13,
-   "min": 1425,
-   "sh": 12,
-   "sog": 2,
+   "gp": 17,
+   "starts": 8,
+   "min": 865,
+   "sh": 6,
+   "sog": 1,
    "g": 0,
    "a": 0,
-   "fouls": 2,
+   "fouls": 1,
    "yc": 1,
    "rc": 0,
    "pk_g": 0,
    "shot_pct": 16.7,
-   "shots_saved": 2,
-   "shots_off_target": 10,
+   "shots_saved": 1,
+   "shots_off_target": 5,
    "no": 10,
    "gk_save_pct": null
   },
@@ -2415,9 +1527,9 @@
    "slug": "castellano-juliana",
    "num": "1",
    "pos": "GK",
-   "gp": 15,
-   "starts": 14,
-   "min": 1328,
+   "gp": 9,
+   "starts": 8,
+   "min": 798,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -2443,9 +1555,9 @@
    "slug": "turpin-callie",
    "num": "35",
    "pos": "GK",
-   "gp": 15,
-   "starts": 15,
-   "min": 1258,
+   "gp": 9,
+   "starts": 9,
+   "min": 720,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -2471,20 +1583,20 @@
    "slug": "romero-deanna",
    "num": "23",
    "pos": "fwd",
-   "gp": 29,
-   "starts": 6,
-   "min": 936,
-   "sh": 11,
-   "sog": 7,
+   "gp": 17,
+   "starts": 4,
+   "min": 546,
+   "sh": 6,
+   "sog": 4,
    "g": 0,
-   "a": 2,
+   "a": 1,
    "fouls": 1,
    "yc": 1,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 63.6,
-   "shots_saved": 7,
-   "shots_off_target": 4,
+   "shot_pct": 66.7,
+   "shots_saved": 4,
+   "shots_off_target": 2,
    "no": 13,
    "gk_save_pct": null
   },
@@ -2493,65 +1605,21 @@
    "slug": "silva-eduarda",
    "num": "10",
    "pos": "MID",
-   "gp": 18,
-   "starts": 12,
-   "min": 839,
-   "sh": 36,
-   "sog": 15,
-   "g": 2,
+   "gp": 11,
+   "starts": 7,
+   "min": 495,
+   "sh": 19,
+   "sog": 8,
+   "g": 1,
    "a": 0,
    "fouls": 0,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 41.7,
-   "shots_saved": 13,
-   "shots_off_target": 21,
+   "shot_pct": 42.1,
+   "shots_saved": 7,
+   "shots_off_target": 11,
    "no": 14,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Richardson, Sadie",
-   "slug": "richardson-sadie",
-   "num": "13",
-   "pos": "fwd",
-   "gp": 21,
-   "starts": 4,
-   "min": 801,
-   "sh": 8,
-   "sog": 2,
-   "g": 0,
-   "a": 2,
-   "fouls": 2,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 25.0,
-   "shots_saved": 2,
-   "shots_off_target": 6,
-   "no": 15,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Murphy, Aoife",
-   "slug": "murphy-aoife",
-   "num": "20",
-   "pos": "fwd",
-   "gp": 27,
-   "starts": 1,
-   "min": 749,
-   "sh": 13,
-   "sog": 10,
-   "g": 4,
-   "a": 0,
-   "fouls": 1,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 76.9,
-   "shots_saved": 6,
-   "shots_off_target": 3,
-   "no": 16,
    "gk_save_pct": null
   },
   {
@@ -2559,19 +1627,63 @@
    "slug": "domingos-toni",
    "num": "11",
    "pos": "FWD",
-   "gp": 29,
-   "starts": 14,
-   "min": 744,
-   "sh": 2,
+   "gp": 17,
+   "starts": 8,
+   "min": 447,
+   "sh": 1,
    "sog": 0,
    "g": 0,
    "a": 0,
    "fouls": 1,
-   "yc": 2,
+   "yc": 1,
    "rc": 0,
    "pk_g": 0,
    "shot_pct": 0.0,
    "shots_saved": 0,
+   "shots_off_target": 1,
+   "no": 15,
+   "gk_save_pct": null
+  },
+  {
+   "name": "Richardson, Sadie",
+   "slug": "richardson-sadie",
+   "num": "13",
+   "pos": "fwd",
+   "gp": 12,
+   "starts": 2,
+   "min": 432,
+   "sh": 4,
+   "sog": 1,
+   "g": 0,
+   "a": 1,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 25.0,
+   "shots_saved": 1,
+   "shots_off_target": 3,
+   "no": 16,
+   "gk_save_pct": null
+  },
+  {
+   "name": "Murphy, Aoife",
+   "slug": "murphy-aoife",
+   "num": "20",
+   "pos": "fwd",
+   "gp": 16,
+   "starts": 1,
+   "min": 427,
+   "sh": 7,
+   "sog": 5,
+   "g": 2,
+   "a": 0,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 71.4,
+   "shots_saved": 3,
    "shots_off_target": 2,
    "no": 17,
    "gk_save_pct": null
@@ -2581,9 +1693,9 @@
    "slug": "koh-chloe",
    "num": "21",
    "pos": "mid",
-   "gp": 17,
-   "starts": 4,
-   "min": 486,
+   "gp": 9,
+   "starts": 2,
+   "min": 256,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -2603,9 +1715,9 @@
    "slug": "sharma-tobar-naomi",
    "num": "19",
    "pos": "def",
-   "gp": 11,
-   "starts": 2,
-   "min": 329,
+   "gp": 6,
+   "starts": 1,
+   "min": 170,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -2625,20 +1737,20 @@
    "slug": "olson-alexis",
    "num": "7",
    "pos": null,
-   "gp": 16,
+   "gp": 10,
    "starts": 0,
-   "min": 217,
-   "sh": 7,
-   "sog": 4,
-   "g": 2,
+   "min": 132,
+   "sh": 4,
+   "sog": 2,
+   "g": 1,
    "a": 0,
    "fouls": 0,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 57.1,
-   "shots_saved": 2,
-   "shots_off_target": 3,
+   "shot_pct": 50.0,
+   "shots_saved": 1,
+   "shots_off_target": 2,
    "no": 20,
    "gk_save_pct": null
   },
@@ -2647,9 +1759,9 @@
    "slug": "jamison-kaitlyn",
    "num": "25",
    "pos": "mid",
-   "gp": 8,
-   "starts": 2,
-   "min": 192,
+   "gp": 6,
+   "starts": 1,
+   "min": 127,
    "sh": 1,
    "sog": 0,
    "g": 0,
@@ -2665,18 +1777,18 @@
    "gk_save_pct": null
   },
   {
-   "name": "Jamsion, Kaitlyn",
-   "slug": "jamsion-kaitlyn",
-   "num": "25",
+   "name": "Smith, Hannah",
+   "slug": "smith-hannah",
+   "num": "2",
    "pos": "mid",
    "gp": 7,
-   "starts": 2,
-   "min": 174,
+   "starts": 1,
+   "min": 98,
    "sh": 1,
    "sog": 0,
    "g": 0,
-   "a": 0,
-   "fouls": 1,
+   "a": 1,
+   "fouls": 0,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
@@ -2691,10 +1803,10 @@
    "slug": "heredia-nayelle",
    "num": "17",
    "pos": "fwd",
-   "gp": 11,
-   "starts": 4,
-   "min": 170,
-   "sh": 2,
+   "gp": 6,
+   "starts": 2,
+   "min": 87,
+   "sh": 1,
    "sog": 0,
    "g": 0,
    "a": 0,
@@ -2704,22 +1816,22 @@
    "pk_g": 0,
    "shot_pct": 0.0,
    "shots_saved": 0,
-   "shots_off_target": 2,
+   "shots_off_target": 1,
    "no": 23,
    "gk_save_pct": null
   },
   {
-   "name": "Smith, Hannah",
-   "slug": "smith-hannah",
-   "num": "2",
-   "pos": "mid",
-   "gp": 13,
-   "starts": 1,
-   "min": 161,
+   "name": "Bull, Jolie",
+   "slug": "bull-jolie",
+   "num": "22",
+   "pos": null,
+   "gp": 3,
+   "starts": 2,
+   "min": 79,
    "sh": 2,
    "sog": 0,
    "g": 0,
-   "a": 2,
+   "a": 0,
    "fouls": 0,
    "yc": 0,
    "rc": 0,
@@ -2731,14 +1843,14 @@
    "gk_save_pct": null
   },
   {
-   "name": "Bull, Jolie",
-   "slug": "bull-jolie",
-   "num": "22",
-   "pos": null,
-   "gp": 6,
-   "starts": 4,
-   "min": 158,
-   "sh": 4,
+   "name": "Jamsion, Kaitlyn",
+   "slug": "jamsion-kaitlyn",
+   "num": "25",
+   "pos": "MID",
+   "gp": 2,
+   "starts": 1,
+   "min": 65,
+   "sh": 0,
    "sog": 0,
    "g": 0,
    "a": 0,
@@ -2746,9 +1858,9 @@
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 0.0,
-   "shots_saved": 0,
-   "shots_off_target": 4,
+   "shot_pct": null,
+   "shots_saved": null,
+   "shots_off_target": null,
    "no": 25,
    "gk_save_pct": null
   },
@@ -2757,9 +1869,9 @@
    "slug": "burkhalter-holland",
    "num": "28",
    "pos": "gk",
-   "gp": 4,
+   "gp": 2,
    "starts": 0,
-   "min": 24,
+   "min": 12,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -2809,7 +1921,7 @@
   "free_kick": 0,
   "throw_in": 0,
   "run_of_play": 0,
-  "unknown": 17,
+  "unknown": 10,
   "categorized": 1
  }
 }

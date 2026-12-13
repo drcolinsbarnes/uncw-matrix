@@ -1,44 +1,44 @@
 {
  "team": "Wyoming",
  "season": 2026,
- "games": 34,
+ "games": 21,
  "record": {
-  "w": 24,
+  "w": 14,
   "d": 2,
-  "l": 8
+  "l": 5
  },
  "totals": {
   "for": {
-   "shots": 624,
-   "shots_on_goal": 267,
-   "saves": 113,
-   "corner_kicks": 219,
-   "fouls": 358,
-   "offsides": 75,
-   "yc": 24,
+   "shots": 379,
+   "shots_on_goal": 163,
+   "saves": 72,
+   "corner_kicks": 133,
+   "fouls": 221,
+   "offsides": 46,
+   "yc": 15,
    "rc": 0,
-   "pk_g": 5,
-   "goals": 66,
-   "shot_pct": 42.8,
-   "shots_saved": 201,
-   "shots_off_target": 357,
-   "gk_save_pct": 80.1
+   "pk_g": 3,
+   "goals": 41,
+   "shot_pct": 43.0,
+   "shots_saved": 122,
+   "shots_off_target": 216,
+   "gk_save_pct": 79.1
   },
   "against": {
-   "shots": 317,
-   "shots_on_goal": 141,
-   "saves": 203,
-   "corner_kicks": 123,
-   "fouls": 311,
-   "offsides": 29,
-   "yc": 33,
-   "rc": 3,
-   "pk_g": 2,
-   "goals": 28,
-   "shot_pct": 44.5,
-   "shots_saved": 113,
-   "shots_off_target": 176,
-   "gk_save_pct": 75.5
+   "shots": 200,
+   "shots_on_goal": 91,
+   "saves": 123,
+   "corner_kicks": 79,
+   "fouls": 192,
+   "offsides": 19,
+   "yc": 18,
+   "rc": 2,
+   "pk_g": 1,
+   "goals": 19,
+   "shot_pct": 45.5,
+   "shots_saved": 72,
+   "shots_off_target": 109,
+   "gk_save_pct": 75.0
   }
  },
  "matches": [
@@ -117,80 +117,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-08-13",
-   "opponent": "Drake",
-   "home": true,
-   "result": "W",
-   "score": "1-0",
-   "for": {
-    "shots": 19,
-    "shots_on_goal": 5,
-    "shots_by_period": [
-     9,
-     10
-    ],
-    "saves": 2,
-    "saves_by_period": [
-     2,
-     0
-    ],
-    "corner_kicks": 6,
-    "corner_kicks_by_period": [
-     4,
-     2
-    ],
-    "fouls": 14,
-    "fouls_by_period": [
-     7,
-     7
-    ],
-    "offsides": 4,
-    "goals": 1,
-    "yc": 2,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 26.3,
-    "shots_saved": 4,
-    "shots_off_target": 14,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 4,
-    "shots_on_goal": 2,
-    "shots_by_period": [
-     2,
-     2
-    ],
-    "saves": 4,
-    "saves_by_period": [
-     1,
-     3
-    ],
-    "corner_kicks": 3,
-    "corner_kicks_by_period": [
-     0,
-     3
-    ],
-    "fouls": 8,
-    "fouls_by_period": [
-     2,
-     6
-    ],
-    "offsides": 2,
-    "goals": 0,
-    "yc": 3,
-    "rc": 1,
-    "pk_g": 0,
-    "shot_pct": 50.0,
-    "shots_saved": 2,
-    "shots_off_target": 2,
-    "gk_save_pct": 80.0
-   },
-   "source": "gowyo.com-6977",
-   "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/drake-university/boxscore/6977",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-08-16",
    "opponent": "Northern Colorado",
    "home": false,
@@ -265,80 +191,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-08-16",
-   "opponent": "Northern Colorado",
-   "home": false,
-   "result": "W",
-   "score": "3-0",
-   "for": {
-    "shots": 12,
-    "shots_on_goal": 7,
-    "shots_by_period": [
-     7,
-     5
-    ],
-    "saves": 2,
-    "saves_by_period": [
-     0,
-     2
-    ],
-    "corner_kicks": 5,
-    "corner_kicks_by_period": [
-     4,
-     1
-    ],
-    "fouls": 15,
-    "fouls_by_period": [
-     6,
-     9
-    ],
-    "offsides": 3,
-    "goals": 3,
-    "yc": 2,
-    "rc": 0,
-    "pk_g": 1,
-    "shot_pct": 58.3,
-    "shots_saved": 4,
-    "shots_off_target": 5,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 10,
-    "shots_on_goal": 2,
-    "shots_by_period": [
-     6,
-     4
-    ],
-    "saves": 4,
-    "saves_by_period": [
-     2,
-     2
-    ],
-    "corner_kicks": 3,
-    "corner_kicks_by_period": [
-     3,
-     0
-    ],
-    "fouls": 10,
-    "fouls_by_period": [
-     5,
-     5
-    ],
-    "offsides": 0,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 20.0,
-    "shots_saved": 2,
-    "shots_off_target": 8,
-    "gk_save_pct": 57.1
-   },
-   "source": "uncbears.com-15011",
-   "source_url": "https://uncbears.com/sports/womens-soccer/stats/2026/wyoming/boxscore/15011",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-08-20",
    "opponent": "Weber State",
    "home": true,
@@ -410,80 +262,6 @@
    },
    "source": "gowyo.com-6979",
    "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/weber-state-university/boxscore/6979",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-08-20",
-   "opponent": "Weber State",
-   "home": true,
-   "result": "L",
-   "score": "1-2",
-   "for": {
-    "shots": 16,
-    "shots_on_goal": 5,
-    "shots_by_period": [
-     6,
-     10
-    ],
-    "saves": 3,
-    "saves_by_period": [
-     2,
-     1
-    ],
-    "corner_kicks": 6,
-    "corner_kicks_by_period": [
-     3,
-     3
-    ],
-    "fouls": 10,
-    "fouls_by_period": [
-     3,
-     7
-    ],
-    "offsides": 2,
-    "goals": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 31.2,
-    "shots_saved": 4,
-    "shots_off_target": 11,
-    "gk_save_pct": 60.0
-   },
-   "against": {
-    "shots": 9,
-    "shots_on_goal": 5,
-    "shots_by_period": [
-     7,
-     2
-    ],
-    "saves": 4,
-    "saves_by_period": [
-     0,
-     4
-    ],
-    "corner_kicks": 3,
-    "corner_kicks_by_period": [
-     2,
-     1
-    ],
-    "fouls": 11,
-    "fouls_by_period": [
-     5,
-     6
-    ],
-    "offsides": 0,
-    "goals": 2,
-    "yc": 2,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 55.6,
-    "shots_saved": 3,
-    "shots_off_target": 4,
-    "gk_save_pct": 80.0
-   },
-   "source": "weberstatesports.com-10015",
-   "source_url": "https://weberstatesports.com:443/sports/womens-soccer/stats/2026/wyoming/boxscore/10015",
    "platform": "sidearm"
   },
   {
@@ -635,80 +413,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-08-30",
-   "opponent": "South Dakota",
-   "home": true,
-   "result": "W",
-   "score": "5-2",
-   "for": {
-    "shots": 19,
-    "shots_on_goal": 10,
-    "shots_by_period": [
-     9,
-     10
-    ],
-    "saves": 0,
-    "saves_by_period": [
-     0,
-     0
-    ],
-    "corner_kicks": 5,
-    "corner_kicks_by_period": [
-     4,
-     1
-    ],
-    "fouls": 12,
-    "fouls_by_period": [
-     7,
-     5
-    ],
-    "offsides": 3,
-    "goals": 5,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 52.6,
-    "shots_saved": 5,
-    "shots_off_target": 9,
-    "gk_save_pct": 0.0
-   },
-   "against": {
-    "shots": 5,
-    "shots_on_goal": 2,
-    "shots_by_period": [
-     2,
-     3
-    ],
-    "saves": 5,
-    "saves_by_period": [
-     4,
-     1
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     2,
-     2
-    ],
-    "fouls": 16,
-    "fouls_by_period": [
-     7,
-     9
-    ],
-    "offsides": 0,
-    "goals": 2,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 40.0,
-    "shots_saved": 0,
-    "shots_off_target": 3,
-    "gk_save_pct": 50.0
-   },
-   "source": "goyotes.com-9616",
-   "source_url": "https://goyotes.com/sports/womens-soccer/stats/2026/wyoming/boxscore/9616",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-09-03",
    "opponent": "Gonzaga",
    "home": false,
@@ -780,80 +484,6 @@
    },
    "source": "gowyo.com-6982",
    "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/gonzaga-university/boxscore/6982",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-09-03",
-   "opponent": "Gonzaga",
-   "home": false,
-   "result": "W",
-   "score": "1-0",
-   "for": {
-    "shots": 17,
-    "shots_on_goal": 7,
-    "shots_by_period": [
-     6,
-     11
-    ],
-    "saves": 7,
-    "saves_by_period": [
-     4,
-     3
-    ],
-    "corner_kicks": 5,
-    "corner_kicks_by_period": [
-     2,
-     3
-    ],
-    "fouls": 8,
-    "fouls_by_period": [
-     4,
-     4
-    ],
-    "offsides": 1,
-    "goals": 1,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 41.2,
-    "shots_saved": 6,
-    "shots_off_target": 10,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 12,
-    "shots_on_goal": 7,
-    "shots_by_period": [
-     5,
-     7
-    ],
-    "saves": 7,
-    "saves_by_period": [
-     3,
-     4
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     2,
-     2
-    ],
-    "fouls": 9,
-    "fouls_by_period": [
-     5,
-     4
-    ],
-    "offsides": 2,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 58.3,
-    "shots_saved": 7,
-    "shots_off_target": 5,
-    "gk_save_pct": 87.5
-   },
-   "source": "gozags.com-10256",
-   "source_url": "https://gozags.com:443/sports/womens-soccer/stats/2026-27/wyoming/boxscore/10256",
    "platform": "sidearm"
   },
   {
@@ -931,80 +561,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-09-06",
-   "opponent": "Eastern Washington",
-   "home": false,
-   "result": "W",
-   "score": "2-0",
-   "for": {
-    "shots": 24,
-    "shots_on_goal": 11,
-    "shots_by_period": [
-     13,
-     11
-    ],
-    "saves": 3,
-    "saves_by_period": [
-     2,
-     1
-    ],
-    "corner_kicks": 8,
-    "corner_kicks_by_period": [
-     4,
-     4
-    ],
-    "fouls": 14,
-    "fouls_by_period": [
-     5,
-     9
-    ],
-    "offsides": 2,
-    "goals": 2,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 45.8,
-    "shots_saved": 9,
-    "shots_off_target": 13,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 11,
-    "shots_on_goal": 3,
-    "shots_by_period": [
-     7,
-     4
-    ],
-    "saves": 9,
-    "saves_by_period": [
-     7,
-     2
-    ],
-    "corner_kicks": 6,
-    "corner_kicks_by_period": [
-     3,
-     3
-    ],
-    "fouls": 6,
-    "fouls_by_period": [
-     3,
-     3
-    ],
-    "offsides": 0,
-    "goals": 0,
-    "yc": 2,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 27.3,
-    "shots_saved": 3,
-    "shots_off_target": 8,
-    "gk_save_pct": 81.8
-   },
-   "source": "gowyo.com-6983",
-   "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/eastern-washington-university/boxscore/6983",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-09-11",
    "opponent": "Montana",
    "home": false,
@@ -1076,80 +632,6 @@
    },
    "source": "gogriz.com-6589",
    "source_url": "https://gogriz.com:443/sports/womens-soccer/stats/2026/wyoming/boxscore/6589",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-09-11",
-   "opponent": "Montana",
-   "home": false,
-   "result": "W",
-   "score": "3-1",
-   "for": {
-    "shots": 22,
-    "shots_on_goal": 9,
-    "shots_by_period": [
-     12,
-     10
-    ],
-    "saves": 1,
-    "saves_by_period": [
-     0,
-     1
-    ],
-    "corner_kicks": 9,
-    "corner_kicks_by_period": [
-     4,
-     5
-    ],
-    "fouls": 4,
-    "fouls_by_period": [
-     2,
-     2
-    ],
-    "offsides": 1,
-    "goals": 3,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 40.9,
-    "shots_saved": 6,
-    "shots_off_target": 13,
-    "gk_save_pct": 50.0
-   },
-   "against": {
-    "shots": 3,
-    "shots_on_goal": 2,
-    "shots_by_period": [
-     1,
-     2
-    ],
-    "saves": 6,
-    "saves_by_period": [
-     2,
-     4
-    ],
-    "corner_kicks": 1,
-    "corner_kicks_by_period": [
-     0,
-     1
-    ],
-    "fouls": 12,
-    "fouls_by_period": [
-     7,
-     5
-    ],
-    "offsides": 0,
-    "goals": 1,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 66.7,
-    "shots_saved": 1,
-    "shots_off_target": 1,
-    "gk_save_pct": 66.7
-   },
-   "source": "gowyo.com-6984",
-   "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/university-of-montana/boxscore/6984",
    "platform": "sidearm"
   },
   {
@@ -1227,80 +709,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-09-17",
-   "opponent": "Colorado State",
-   "home": false,
-   "result": "W",
-   "score": "1-0",
-   "for": {
-    "shots": 15,
-    "shots_on_goal": 9,
-    "shots_by_period": [
-     6,
-     9
-    ],
-    "saves": 7,
-    "saves_by_period": [
-     5,
-     2
-    ],
-    "corner_kicks": 5,
-    "corner_kicks_by_period": [
-     4,
-     1
-    ],
-    "fouls": 9,
-    "fouls_by_period": [
-     3,
-     6
-    ],
-    "offsides": 2,
-    "goals": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 60.0,
-    "shots_saved": 8,
-    "shots_off_target": 6,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 19,
-    "shots_on_goal": 7,
-    "shots_by_period": [
-     14,
-     5
-    ],
-    "saves": 8,
-    "saves_by_period": [
-     4,
-     4
-    ],
-    "corner_kicks": 7,
-    "corner_kicks_by_period": [
-     2,
-     5
-    ],
-    "fouls": 6,
-    "fouls_by_period": [
-     4,
-     2
-    ],
-    "offsides": 3,
-    "goals": 0,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 36.8,
-    "shots_saved": 7,
-    "shots_off_target": 12,
-    "gk_save_pct": 88.9
-   },
-   "source": "gowyo.com-6985",
-   "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/colorado-state-university/boxscore/6985",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-09-24",
    "opponent": "Nevada",
    "home": false,
@@ -1372,80 +780,6 @@
    },
    "source": "gowyo.com-6986",
    "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/university-of-nevada/boxscore/6986",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-09-24",
-   "opponent": "Nevada",
-   "home": false,
-   "result": "W",
-   "score": "2-0",
-   "for": {
-    "shots": 15,
-    "shots_on_goal": 5,
-    "shots_by_period": [
-     8,
-     7
-    ],
-    "saves": 1,
-    "saves_by_period": [
-     1,
-     0
-    ],
-    "corner_kicks": 11,
-    "corner_kicks_by_period": [
-     6,
-     5
-    ],
-    "fouls": 16,
-    "fouls_by_period": [
-     5,
-     11
-    ],
-    "offsides": 2,
-    "goals": 2,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 33.3,
-    "shots_saved": 3,
-    "shots_off_target": 10,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 2,
-    "shots_on_goal": 1,
-    "shots_by_period": [
-     2,
-     0
-    ],
-    "saves": 3,
-    "saves_by_period": [
-     1,
-     2
-    ],
-    "corner_kicks": 2,
-    "corner_kicks_by_period": [
-     1,
-     1
-    ],
-    "fouls": 7,
-    "fouls_by_period": [
-     2,
-     5
-    ],
-    "offsides": 0,
-    "goals": 0,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 50.0,
-    "shots_saved": 1,
-    "shots_off_target": 1,
-    "gk_save_pct": 60.0
-   },
-   "source": "nevadawolfpack.com-14177",
-   "source_url": "https://nevadawolfpack.com/sports/womens-soccer/stats/2026/wyoming/boxscore/14177",
    "platform": "sidearm"
   },
   {
@@ -1819,80 +1153,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-10-18",
-   "opponent": "UTEP",
-   "home": true,
-   "result": "W",
-   "score": "2-0",
-   "for": {
-    "shots": 15,
-    "shots_on_goal": 8,
-    "shots_by_period": [
-     5,
-     10
-    ],
-    "saves": 6,
-    "saves_by_period": [
-     2,
-     4
-    ],
-    "corner_kicks": 5,
-    "corner_kicks_by_period": [
-     3,
-     2
-    ],
-    "fouls": 10,
-    "fouls_by_period": [
-     7,
-     3
-    ],
-    "offsides": 1,
-    "goals": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 53.3,
-    "shots_saved": 6,
-    "shots_off_target": 7,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 13,
-    "shots_on_goal": 6,
-    "shots_by_period": [
-     7,
-     6
-    ],
-    "saves": 6,
-    "saves_by_period": [
-     0,
-     6
-    ],
-    "corner_kicks": 2,
-    "corner_kicks_by_period": [
-     1,
-     1
-    ],
-    "fouls": 7,
-    "fouls_by_period": [
-     2,
-     5
-    ],
-    "offsides": 1,
-    "goals": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 46.2,
-    "shots_saved": 6,
-    "shots_off_target": 7,
-    "gk_save_pct": 75.0
-   },
-   "source": "utepminers.com-12476",
-   "source_url": "https://utepminers.com/sports/womens-soccer/stats/2026/wyoming/boxscore/12476",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-10-24",
    "opponent": "Colorado College",
    "home": false,
@@ -1967,80 +1227,6 @@
    "platform": "sidearm"
   },
   {
-   "date": "2026-10-24",
-   "opponent": "Colorado College",
-   "home": false,
-   "result": "L",
-   "score": "1-2",
-   "for": {
-    "shots": 18,
-    "shots_on_goal": 5,
-    "shots_by_period": [
-     8,
-     10
-    ],
-    "saves": 4,
-    "saves_by_period": [
-     4,
-     0
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     0,
-     4
-    ],
-    "fouls": 11,
-    "fouls_by_period": [
-     5,
-     6
-    ],
-    "offsides": 5,
-    "goals": 1,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 27.8,
-    "shots_saved": 4,
-    "shots_off_target": 13,
-    "gk_save_pct": 66.7
-   },
-   "against": {
-    "shots": 12,
-    "shots_on_goal": 6,
-    "shots_by_period": [
-     10,
-     2
-    ],
-    "saves": 4,
-    "saves_by_period": [
-     2,
-     2
-    ],
-    "corner_kicks": 2,
-    "corner_kicks_by_period": [
-     2,
-     0
-    ],
-    "fouls": 10,
-    "fouls_by_period": [
-     5,
-     5
-    ],
-    "offsides": 0,
-    "goals": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 1,
-    "shot_pct": 50.0,
-    "shots_saved": 4,
-    "shots_off_target": 6,
-    "gk_save_pct": 80.0
-   },
-   "source": "gowyo.com-6992",
-   "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/colorado-college/boxscore/6992",
-   "platform": "sidearm"
-  },
-  {
    "date": "2026-10-28",
    "opponent": "Grand Canyon",
    "home": false,
@@ -2112,80 +1298,6 @@
    },
    "source": "gculopes.com-21236",
    "source_url": "https://gculopes.com:443/sports/womens-soccer/stats/2026/wyoming/boxscore/21236",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-10-28",
-   "opponent": "Grand Canyon",
-   "home": false,
-   "result": "L",
-   "score": "1-2",
-   "for": {
-    "shots": 29,
-    "shots_on_goal": 12,
-    "shots_by_period": [
-     16,
-     13
-    ],
-    "saves": 1,
-    "saves_by_period": [
-     1,
-     0
-    ],
-    "corner_kicks": 10,
-    "corner_kicks_by_period": [
-     6,
-     4
-    ],
-    "fouls": 5,
-    "fouls_by_period": [
-     2,
-     3
-    ],
-    "offsides": 0,
-    "goals": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 1,
-    "shot_pct": 41.4,
-    "shots_saved": 11,
-    "shots_off_target": 17,
-    "gk_save_pct": 33.3
-   },
-   "against": {
-    "shots": 9,
-    "shots_on_goal": 3,
-    "shots_by_period": [
-     2,
-     7
-    ],
-    "saves": 11,
-    "saves_by_period": [
-     7,
-     4
-    ],
-    "corner_kicks": 3,
-    "corner_kicks_by_period": [
-     0,
-     3
-    ],
-    "fouls": 8,
-    "fouls_by_period": [
-     3,
-     5
-    ],
-    "offsides": 1,
-    "goals": 2,
-    "yc": 2,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 33.3,
-    "shots_saved": 1,
-    "shots_off_target": 6,
-    "gk_save_pct": 91.7
-   },
-   "source": "gowyo.com-6993",
-   "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/grand-canyon-university/boxscore/6993",
    "platform": "sidearm"
   },
   {
@@ -2334,80 +1446,6 @@
    },
    "source": "gowyo.com-6995",
    "source_url": "https://gowyo.com/sports/womens-soccer/stats/2026/university-of-hawaii/boxscore/6995",
-   "platform": "sidearm"
-  },
-  {
-   "date": "2026-11-07",
-   "opponent": "Hawaii",
-   "home": true,
-   "result": "W",
-   "score": "2-0",
-   "for": {
-    "shots": 24,
-    "shots_on_goal": 11,
-    "shots_by_period": [
-     8,
-     16
-    ],
-    "saves": 4,
-    "saves_by_period": [
-     3,
-     1
-    ],
-    "corner_kicks": 7,
-    "corner_kicks_by_period": [
-     1,
-     6
-    ],
-    "fouls": 9,
-    "fouls_by_period": [
-     4,
-     5
-    ],
-    "offsides": 3,
-    "goals": 2,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 45.8,
-    "shots_saved": 9,
-    "shots_off_target": 13,
-    "gk_save_pct": 100.0
-   },
-   "against": {
-    "shots": 8,
-    "shots_on_goal": 4,
-    "shots_by_period": [
-     3,
-     5
-    ],
-    "saves": 9,
-    "saves_by_period": [
-     3,
-     6
-    ],
-    "corner_kicks": 4,
-    "corner_kicks_by_period": [
-     1,
-     3
-    ],
-    "fouls": 9,
-    "fouls_by_period": [
-     4,
-     5
-    ],
-    "offsides": 1,
-    "goals": 0,
-    "yc": 2,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 50.0,
-    "shots_saved": 4,
-    "shots_off_target": 4,
-    "gk_save_pct": 81.8
-   },
-   "source": "hawaiiathletics.com-31655",
-   "source_url": "https://hawaiiathletics.com/sports/womens-soccer/stats/2026/wyoming/boxscore/31655",
    "platform": "sidearm"
   },
   {
@@ -2605,20 +1643,20 @@
    "slug": "keen-addison",
    "num": "29",
    "pos": "DEF",
-   "gp": 34,
-   "starts": 34,
-   "min": 3083,
-   "sh": 20,
-   "sog": 11,
+   "gp": 21,
+   "starts": 21,
+   "min": 1921,
+   "sh": 14,
+   "sog": 7,
    "g": 2,
    "a": 0,
-   "fouls": 18,
+   "fouls": 10,
    "yc": 1,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 55.0,
-   "shots_saved": 9,
-   "shots_off_target": 9,
+   "shot_pct": 50.0,
+   "shots_saved": 5,
+   "shots_off_target": 7,
    "no": 1,
    "gk_save_pct": null
   },
@@ -2627,13 +1665,13 @@
    "slug": "bartel-haley",
    "num": "0",
    "pos": "GK",
-   "gp": 34,
-   "starts": 34,
-   "min": 3059,
+   "gp": 21,
+   "starts": 21,
+   "min": 1909,
    "sh": 0,
    "sog": 0,
    "g": 0,
-   "a": 2,
+   "a": 1,
    "fouls": 0,
    "yc": 0,
    "rc": 0,
@@ -2655,20 +1693,20 @@
    "slug": "richardson-raegan",
    "num": "16",
    "pos": "DEF",
-   "gp": 34,
-   "starts": 34,
-   "min": 2968,
-   "sh": 26,
-   "sog": 8,
-   "g": 3,
-   "a": 2,
-   "fouls": 19,
-   "yc": 4,
+   "gp": 21,
+   "starts": 21,
+   "min": 1859,
+   "sh": 15,
+   "sog": 6,
+   "g": 2,
+   "a": 1,
+   "fouls": 13,
+   "yc": 2,
    "rc": 0,
-   "pk_g": 2,
-   "shot_pct": 30.8,
-   "shots_saved": 5,
-   "shots_off_target": 18,
+   "pk_g": 1,
+   "shot_pct": 40.0,
+   "shots_saved": 4,
+   "shots_off_target": 9,
    "no": 3,
    "gk_save_pct": null
   },
@@ -2677,20 +1715,20 @@
    "slug": "westwood-lauren",
    "num": "20",
    "pos": "DEF",
-   "gp": 34,
-   "starts": 34,
-   "min": 2747,
-   "sh": 20,
-   "sog": 11,
-   "g": 6,
+   "gp": 21,
+   "starts": 21,
+   "min": 1695,
+   "sh": 11,
+   "sog": 6,
+   "g": 3,
    "a": 0,
-   "fouls": 18,
+   "fouls": 14,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 55.0,
-   "shots_saved": 5,
-   "shots_off_target": 9,
+   "shot_pct": 54.5,
+   "shots_saved": 3,
+   "shots_off_target": 5,
    "no": 4,
    "gk_save_pct": null
   },
@@ -2699,20 +1737,20 @@
    "slug": "dahl-erin",
    "num": "3",
    "pos": "MID",
-   "gp": 34,
-   "starts": 34,
-   "min": 2593,
-   "sh": 34,
-   "sog": 9,
-   "g": 3,
-   "a": 2,
-   "fouls": 15,
-   "yc": 3,
+   "gp": 21,
+   "starts": 21,
+   "min": 1619,
+   "sh": 23,
+   "sog": 6,
+   "g": 2,
+   "a": 1,
+   "fouls": 9,
+   "yc": 2,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 26.5,
-   "shots_saved": 6,
-   "shots_off_target": 25,
+   "shot_pct": 26.1,
+   "shots_saved": 4,
+   "shots_off_target": 17,
    "no": 5,
    "gk_save_pct": null
   },
@@ -2721,43 +1759,21 @@
    "slug": "glover-alyssa",
    "num": "14",
    "pos": "MID",
-   "gp": 34,
-   "starts": 34,
-   "min": 2549,
-   "sh": 106,
-   "sog": 49,
-   "g": 15,
-   "a": 15,
-   "fouls": 17,
+   "gp": 21,
+   "starts": 21,
+   "min": 1591,
+   "sh": 64,
+   "sog": 30,
+   "g": 10,
+   "a": 9,
+   "fouls": 11,
    "yc": 0,
    "rc": 0,
    "pk_g": 1,
-   "shot_pct": 46.2,
-   "shots_saved": 34,
-   "shots_off_target": 57,
+   "shot_pct": 46.9,
+   "shots_saved": 20,
+   "shots_off_target": 34,
    "no": 6,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Linder, Hadley",
-   "slug": "linder-hadley",
-   "num": "8",
-   "pos": "MID",
-   "gp": 32,
-   "starts": 32,
-   "min": 2405,
-   "sh": 41,
-   "sog": 10,
-   "g": 2,
-   "a": 3,
-   "fouls": 18,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 24.4,
-   "shots_saved": 8,
-   "shots_off_target": 31,
-   "no": 7,
    "gk_save_pct": null
   },
   {
@@ -2765,20 +1781,42 @@
    "slug": "burr-maddie",
    "num": "4",
    "pos": "DEF",
-   "gp": 32,
-   "starts": 32,
-   "min": 2352,
-   "sh": 80,
-   "sog": 44,
-   "g": 7,
-   "a": 10,
-   "fouls": 36,
+   "gp": 20,
+   "starts": 20,
+   "min": 1486,
+   "sh": 48,
+   "sog": 27,
+   "g": 4,
+   "a": 7,
+   "fouls": 23,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 55.0,
-   "shots_saved": 37,
-   "shots_off_target": 36,
+   "shot_pct": 56.2,
+   "shots_saved": 23,
+   "shots_off_target": 21,
+   "no": 7,
+   "gk_save_pct": null
+  },
+  {
+   "name": "Linder, Hadley",
+   "slug": "linder-hadley",
+   "num": "8",
+   "pos": "MID",
+   "gp": 19,
+   "starts": 19,
+   "min": 1450,
+   "sh": 23,
+   "sog": 6,
+   "g": 1,
+   "a": 2,
+   "fouls": 12,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 26.1,
+   "shots_saved": 5,
+   "shots_off_target": 17,
    "no": 8,
    "gk_save_pct": null
   },
@@ -2787,20 +1825,20 @@
    "slug": "gould-reese",
    "num": "23",
    "pos": "MID",
-   "gp": 34,
-   "starts": 30,
-   "min": 2223,
-   "sh": 39,
-   "sog": 22,
-   "g": 3,
-   "a": 6,
-   "fouls": 10,
-   "yc": 4,
+   "gp": 21,
+   "starts": 19,
+   "min": 1407,
+   "sh": 23,
+   "sog": 13,
+   "g": 2,
+   "a": 4,
+   "fouls": 5,
+   "yc": 2,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 56.4,
-   "shots_saved": 19,
-   "shots_off_target": 17,
+   "shot_pct": 56.5,
+   "shots_saved": 11,
+   "shots_off_target": 10,
    "no": 9,
    "gk_save_pct": null
   },
@@ -2809,20 +1847,20 @@
    "slug": "vasco-isabel",
    "num": "17",
    "pos": "FWD",
-   "gp": 34,
-   "starts": 27,
-   "min": 1969,
-   "sh": 71,
-   "sog": 32,
-   "g": 8,
-   "a": 7,
-   "fouls": 13,
-   "yc": 3,
+   "gp": 21,
+   "starts": 17,
+   "min": 1224,
+   "sh": 43,
+   "sog": 20,
+   "g": 5,
+   "a": 4,
+   "fouls": 8,
+   "yc": 2,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 45.1,
-   "shots_saved": 24,
-   "shots_off_target": 39,
+   "shot_pct": 46.5,
+   "shots_saved": 15,
+   "shots_off_target": 23,
    "no": 10,
    "gk_save_pct": null
   },
@@ -2831,43 +1869,21 @@
    "slug": "ballek-kiley",
    "num": "2",
    "pos": "FWD",
-   "gp": 34,
-   "starts": 34,
-   "min": 1707,
-   "sh": 47,
-   "sog": 19,
-   "g": 2,
-   "a": 1,
-   "fouls": 21,
-   "yc": 3,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 40.4,
-   "shots_saved": 17,
-   "shots_off_target": 28,
-   "no": 11,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Wanner, Jennah",
-   "slug": "wanner-jennah",
-   "num": "10",
-   "pos": "mid",
-   "gp": 34,
-   "starts": 7,
-   "min": 1126,
+   "gp": 21,
+   "starts": 21,
+   "min": 1031,
    "sh": 26,
-   "sog": 13,
-   "g": 0,
-   "a": 0,
-   "fouls": 9,
+   "sog": 11,
+   "g": 1,
+   "a": 1,
+   "fouls": 12,
    "yc": 2,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 50.0,
-   "shots_saved": 13,
-   "shots_off_target": 13,
-   "no": 12,
+   "shot_pct": 42.3,
+   "shots_saved": 10,
+   "shots_off_target": 15,
+   "no": 11,
    "gk_save_pct": null
   },
   {
@@ -2875,20 +1891,42 @@
    "slug": "brown-brooke",
    "num": "9",
    "pos": "FWD",
-   "gp": 34,
+   "gp": 21,
    "starts": 0,
-   "min": 1117,
-   "sh": 46,
-   "sog": 18,
-   "g": 7,
+   "min": 729,
+   "sh": 29,
+   "sog": 11,
+   "g": 5,
    "a": 0,
-   "fouls": 6,
+   "fouls": 3,
    "yc": 0,
    "rc": 0,
-   "pk_g": 2,
-   "shot_pct": 39.1,
-   "shots_saved": 11,
-   "shots_off_target": 28,
+   "pk_g": 1,
+   "shot_pct": 37.9,
+   "shots_saved": 6,
+   "shots_off_target": 18,
+   "no": 12,
+   "gk_save_pct": null
+  },
+  {
+   "name": "Wanner, Jennah",
+   "slug": "wanner-jennah",
+   "num": "10",
+   "pos": "mid",
+   "gp": 21,
+   "starts": 4,
+   "min": 697,
+   "sh": 15,
+   "sog": 7,
+   "g": 0,
+   "a": 0,
+   "fouls": 6,
+   "yc": 1,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 46.7,
+   "shots_saved": 7,
+   "shots_off_target": 8,
    "no": 13,
    "gk_save_pct": null
   },
@@ -2897,20 +1935,20 @@
    "slug": "bunn-alisa",
    "num": "11",
    "pos": "FWD",
-   "gp": 23,
-   "starts": 4,
-   "min": 966,
-   "sh": 13,
-   "sog": 9,
-   "g": 4,
-   "a": 2,
-   "fouls": 6,
-   "yc": 2,
+   "gp": 13,
+   "starts": 2,
+   "min": 541,
+   "sh": 8,
+   "sog": 5,
+   "g": 2,
+   "a": 1,
+   "fouls": 4,
+   "yc": 1,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 69.2,
-   "shots_saved": 5,
-   "shots_off_target": 4,
+   "shot_pct": 62.5,
+   "shots_saved": 3,
+   "shots_off_target": 3,
    "no": 14,
    "gk_save_pct": null
   },
@@ -2919,20 +1957,20 @@
    "slug": "schroder-izzy",
    "num": "5",
    "pos": "mid",
-   "gp": 30,
+   "gp": 19,
    "starts": 0,
-   "min": 833,
-   "sh": 26,
-   "sog": 8,
-   "g": 2,
+   "min": 540,
+   "sh": 17,
+   "sog": 5,
+   "g": 1,
    "a": 1,
-   "fouls": 10,
+   "fouls": 8,
    "yc": 1,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 30.8,
-   "shots_saved": 6,
-   "shots_off_target": 18,
+   "shot_pct": 29.4,
+   "shots_saved": 4,
+   "shots_off_target": 12,
    "no": 15,
    "gk_save_pct": null
   },
@@ -2941,20 +1979,20 @@
    "slug": "espinosa-jayla",
    "num": "7",
    "pos": "MID",
-   "gp": 32,
+   "gp": 20,
    "starts": 2,
-   "min": 785,
-   "sh": 12,
+   "min": 530,
+   "sh": 8,
    "sog": 1,
    "g": 0,
    "a": 0,
-   "fouls": 12,
+   "fouls": 8,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 8.3,
+   "shot_pct": 12.5,
    "shots_saved": 1,
-   "shots_off_target": 11,
+   "shots_off_target": 7,
    "no": 16,
    "gk_save_pct": null
   },
@@ -2963,20 +2001,20 @@
    "slug": "griess-jordan",
    "num": "15",
    "pos": "mid",
-   "gp": 25,
-   "starts": 2,
-   "min": 514,
-   "sh": 8,
-   "sog": 2,
+   "gp": 15,
+   "starts": 1,
+   "min": 316,
+   "sh": 6,
+   "sog": 1,
    "g": 0,
    "a": 0,
-   "fouls": 5,
+   "fouls": 3,
    "yc": 1,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 25.0,
-   "shots_saved": 2,
-   "shots_off_target": 6,
+   "shot_pct": 16.7,
+   "shots_saved": 1,
+   "shots_off_target": 5,
    "no": 17,
    "gk_save_pct": null
   },
@@ -2985,20 +2023,20 @@
    "slug": "berkley-alexa",
    "num": "13",
    "pos": "mid",
-   "gp": 29,
+   "gp": 18,
    "starts": 0,
-   "min": 434,
-   "sh": 7,
+   "min": 286,
+   "sh": 5,
    "sog": 1,
    "g": 0,
-   "a": 2,
-   "fouls": 4,
+   "a": 1,
+   "fouls": 2,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": 14.3,
+   "shot_pct": 20.0,
    "shots_saved": 1,
-   "shots_off_target": 6,
+   "shots_off_target": 4,
    "no": 18,
    "gk_save_pct": null
   },
@@ -3007,14 +2045,14 @@
    "slug": "fothergill-macey",
    "num": "12",
    "pos": "MID",
-   "gp": 22,
+   "gp": 12,
    "starts": 0,
-   "min": 402,
+   "min": 242,
    "sh": 0,
    "sog": 0,
    "g": 0,
    "a": 0,
-   "fouls": 5,
+   "fouls": 2,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
@@ -3029,20 +2067,20 @@
    "slug": "kristufek-kammie",
    "num": "24",
    "pos": null,
-   "gp": 20,
+   "gp": 11,
    "starts": 0,
-   "min": 198,
-   "sh": 2,
+   "min": 113,
+   "sh": 1,
    "sog": 0,
    "g": 0,
    "a": 0,
-   "fouls": 2,
+   "fouls": 1,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
    "shot_pct": 0.0,
    "shots_saved": 0,
-   "shots_off_target": 2,
+   "shots_off_target": 1,
    "no": 20,
    "gk_save_pct": null
   },
@@ -3050,10 +2088,10 @@
    "name": "Herges, Julia",
    "slug": "herges-julia",
    "num": "1",
-   "pos": "gk",
-   "gp": 2,
+   "pos": "GK",
+   "gp": 1,
    "starts": 0,
-   "min": 40,
+   "min": 20,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -3079,9 +2117,9 @@
    "slug": "lenig-delaney",
    "num": "6",
    "pos": null,
-   "gp": 4,
+   "gp": 2,
    "starts": 0,
-   "min": 32,
+   "min": 16,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -3101,12 +2139,12 @@
    "slug": "team",
    "num": "TM",
    "pos": null,
-   "gp": 2,
+   "gp": 1,
    "starts": 0,
    "min": 0,
    "sh": 0,
    "sog": 0,
-   "g": 2,
+   "g": 1,
    "a": 0,
    "fouls": 0,
    "yc": 0,
@@ -3120,12 +2158,12 @@
   }
  ],
  "goal_buildup": {
-  "penalty": 5,
+  "penalty": 3,
   "corner_kick": 0,
   "free_kick": 0,
   "throw_in": 0,
   "run_of_play": 0,
-  "unknown": 58,
-  "categorized": 5
+  "unknown": 36,
+  "categorized": 3
  }
 }

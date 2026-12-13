@@ -1,45 +1,45 @@
 {
  "team": "Lipscomb",
  "season": 2026,
- "games": 23,
+ "games": 21,
  "team_slug": "lipscomb",
  "record": {
-  "w": 10,
+  "w": 9,
   "d": 8,
-  "l": 5
+  "l": 4
  },
  "totals": {
   "for": {
-   "shots": 304,
-   "shots_on_goal": 144,
-   "saves": 102,
-   "corner_kicks": 121,
-   "fouls": 211,
-   "offsides": 44,
-   "yc": 12,
-   "rc": 0,
-   "pk_g": 1,
-   "goals": 33,
-   "shot_pct": 47.4,
-   "shots_saved": 111,
-   "shots_off_target": 160,
-   "gk_save_pct": 79.7
-  },
-  "against": {
-   "shots": 284,
-   "shots_on_goal": 127,
-   "saves": 112,
-   "corner_kicks": 115,
-   "fouls": 179,
-   "offsides": 46,
-   "yc": 15,
+   "shots": 288,
+   "shots_on_goal": 135,
+   "saves": 100,
+   "corner_kicks": 111,
+   "fouls": 187,
+   "offsides": 42,
+   "yc": 10,
    "rc": 0,
    "pk_g": 0,
-   "goals": 26,
-   "shot_pct": 44.7,
-   "shots_saved": 101,
-   "shots_off_target": 157,
-   "gk_save_pct": 77.2
+   "goals": 28,
+   "shot_pct": 46.9,
+   "shots_saved": 107,
+   "shots_off_target": 153,
+   "gk_save_pct": 81.3
+  },
+  "against": {
+   "shots": 272,
+   "shots_on_goal": 122,
+   "saves": 108,
+   "corner_kicks": 99,
+   "fouls": 158,
+   "offsides": 42,
+   "yc": 14,
+   "rc": 0,
+   "pk_g": 0,
+   "goals": 23,
+   "shot_pct": 44.9,
+   "shots_saved": 99,
+   "shots_off_target": 150,
+   "gk_save_pct": 79.4
   }
  },
  "color": "#00796b",
@@ -662,11 +662,11 @@
     "score": "2-0",
     "for_goals": 2,
     "against_goals": 0,
-    "starters_min": 1499,
-    "subs_min": 481,
-    "subs_h1": 4,
-    "first_sub_h1": 26,
-    "subs_h2": 12,
+    "starters_min": 696,
+    "subs_min": 294,
+    "subs_h1": 3,
+    "first_sub_h1": 35,
+    "subs_h2": 5,
     "first_sub_h2": 48
    },
    {
@@ -686,16 +686,16 @@
    {
     "date": "2026-08-27",
     "opponent": "UT Chattanooga",
-    "result": "W",
-    "score": "4-1",
-    "for_goals": 4,
-    "against_goals": 1,
-    "starters_min": 1618,
-    "subs_min": 355,
+    "result": "D",
+    "score": "2-2",
+    "for_goals": 2,
+    "against_goals": 2,
+    "starters_min": 735,
+    "subs_min": 248,
     "subs_h1": 2,
     "first_sub_h1": 42,
-    "subs_h2": 10,
-    "first_sub_h2": 47
+    "subs_h2": 6,
+    "first_sub_h2": 48
    },
    {
     "date": "2026-08-30",
@@ -937,28 +937,28 @@
    }
   ],
   "season": {
-   "starters_min": 898.2,
-   "subs_min": 185.5,
+   "starters_min": 818.0,
+   "subs_min": 171.5,
    "subs_h1": 1.4,
-   "first_sub_h1": 30.1,
-   "subs_h2": 5.3,
-   "first_sub_h2": 55.5
+   "first_sub_h1": 30.7,
+   "subs_h2": 4.8,
+   "first_sub_h2": 55.6
   }
  },
  "sub_interpretation": {
   "first_half": [
-   "First substitution of the game typically comes around minute 30.1 (earliest 9, latest 45).",
+   "First substitution of the game typically comes around minute 30.7 (earliest 9, latest 45).",
    "Averages 1.4 sub(s) before halftime.",
-   "Varies game to game -- no single player is used consistently here (21 different players have come on)."
+   "Varies game to game -- no single player is used consistently here (20 different players have come on)."
   ],
   "second_half": [
-   "First second-half substitution typically comes around minute 55.5.",
-   "Averages 5.3 sub(s) after the break -- more than the first half.",
-   "Varies game to game -- no single player is used consistently here (32 different players have come on)."
+   "First second-half substitution typically comes around minute 55.6.",
+   "Averages 4.8 sub(s) after the break -- more than the first half.",
+   "Varies game to game -- no single player is used consistently here (25 different players have come on)."
   ],
   "overall": [
-   "Close games (\u22641-goal margin, 14 this season) have averaged 5.4 total subs vs 8.3 in blowouts (3+ goals, 6 this season) -- consistent with the usual pattern of resting starters less in tight games.",
-   "Thursday games (6) have averaged 8.0 subs vs 7.2 on Sundays (10) -- no clear Thursday-vs-Sunday gap yet in this sample.",
+   "Close games (\u22641-goal margin, 15 this season) have averaged 5.6 total subs vs 7.6 in blowouts (3+ goals, 5 this season) -- consistent with the usual pattern of resting starters less in tight games.",
+   "Thursday games (6) have averaged 7.3 subs vs 6.4 on Sundays (10) -- no clear Thursday-vs-Sunday gap yet in this sample.",
    "General pattern worth watching for: heavier, earlier rotation in non-conference/early-season games (building fitness, auditioning depth) and tighter, later substitution once conference play and close games start mattering more."
   ]
  },
@@ -1008,13 +1008,13 @@
    "g": 3,
    "g_l3": 0,
    "gw": 1,
-   "a": 2,
+   "a": 1,
    "a_l3": 0,
-   "sh": 15,
+   "sh": 14,
    "sh_l3": 0,
    "sot": 5,
    "sot_l3": 0,
-   "sh_pct": 33.3,
+   "sh_pct": 35.7,
    "sh_pct_l3": null,
    "trend": "cold",
    "recent_games": 3,
@@ -1038,44 +1038,6 @@
    "trend": "cold",
    "recent_games": 3,
    "slug": "brightwell-katie"
-  },
-  {
-   "name": "Johnson, Hailey",
-   "short": "H. Johnson",
-   "num": "19",
-   "g": 2,
-   "g_l3": 0,
-   "gw": 1,
-   "a": 1,
-   "a_l3": 0,
-   "sh": 8,
-   "sh_l3": 0,
-   "sot": 4,
-   "sot_l3": 0,
-   "sh_pct": 50.0,
-   "sh_pct_l3": null,
-   "trend": "cold",
-   "recent_games": 3,
-   "slug": "johnson-hailey"
-  },
-  {
-   "name": "Morris, Reganne",
-   "short": "R. Morris",
-   "num": "17",
-   "g": 2,
-   "g_l3": 0,
-   "gw": 0,
-   "a": 0,
-   "a_l3": 0,
-   "sh": 6,
-   "sh_l3": 0,
-   "sot": 4,
-   "sot_l3": 0,
-   "sh_pct": 66.7,
-   "sh_pct_l3": null,
-   "trend": "cold",
-   "recent_games": 3,
-   "slug": "morris-reganne"
   },
   {
    "name": "Murillo, Laila",
@@ -1114,25 +1076,6 @@
    "trend": "cold",
    "recent_games": 3,
    "slug": "ross-abigail"
-  },
-  {
-   "name": "Berryman, Avery",
-   "short": "A. Berryman",
-   "num": "10",
-   "g": 1,
-   "g_l3": 0,
-   "gw": 0,
-   "a": 0,
-   "a_l3": 0,
-   "sh": 2,
-   "sh_l3": 0,
-   "sot": 1,
-   "sot_l3": 0,
-   "sh_pct": 50.0,
-   "sh_pct_l3": null,
-   "trend": "cold",
-   "recent_games": 3,
-   "slug": "berryman-avery"
   },
   {
    "name": "Cannada, Annalise",
@@ -1192,6 +1135,25 @@
    "slug": "cole-skylar"
   },
   {
+   "name": "Johnson, Hailey",
+   "short": "H. Johnson",
+   "num": "19",
+   "g": 1,
+   "g_l3": 0,
+   "gw": 0,
+   "a": 0,
+   "a_l3": 0,
+   "sh": 7,
+   "sh_l3": 0,
+   "sot": 3,
+   "sot_l3": 0,
+   "sh_pct": 42.9,
+   "sh_pct_l3": null,
+   "trend": "cold",
+   "recent_games": 3,
+   "slug": "johnson-hailey"
+  },
+  {
    "name": "Millo, Addison",
    "short": "A. Millo",
    "num": "12",
@@ -1211,23 +1173,23 @@
    "slug": "millo-addison"
   },
   {
-   "name": "Nicholson, Eden",
-   "short": "E. Nicholson",
-   "num": "15",
+   "name": "Morris, Reganne",
+   "short": "R. Morris",
+   "num": "17",
    "g": 1,
    "g_l3": 0,
    "gw": 0,
    "a": 0,
    "a_l3": 0,
-   "sh": 1,
+   "sh": 5,
    "sh_l3": 0,
-   "sot": 1,
+   "sot": 3,
    "sot_l3": 0,
-   "sh_pct": 100.0,
+   "sh_pct": 60.0,
    "sh_pct_l3": null,
    "trend": "cold",
    "recent_games": 3,
-   "slug": "nicholson-eden"
+   "slug": "morris-reganne"
   },
   {
    "name": "Prejean, Jaide-Simone",
@@ -1249,25 +1211,6 @@
    "slug": "prejean-jaide-simone"
   },
   {
-   "name": "Switalski, Kyli",
-   "short": "K. Switalski",
-   "num": "21",
-   "g": 1,
-   "g_l3": 0,
-   "gw": 0,
-   "a": 0,
-   "a_l3": 0,
-   "sh": 7,
-   "sh_l3": 0,
-   "sot": 6,
-   "sot_l3": 0,
-   "sh_pct": 85.7,
-   "sh_pct_l3": null,
-   "trend": "cold",
-   "recent_games": 3,
-   "slug": "switalski-kyli"
-  },
-  {
    "name": "TEAM",
    "short": "TEAM",
    "num": "TM",
@@ -1285,25 +1228,6 @@
    "trend": "cold",
    "recent_games": 3,
    "slug": "team"
-  },
-  {
-   "name": "Black, Reese",
-   "short": "R. Black",
-   "num": "11",
-   "g": 0,
-   "g_l3": 0,
-   "gw": 0,
-   "a": 1,
-   "a_l3": 0,
-   "sh": 5,
-   "sh_l3": 0,
-   "sot": 1,
-   "sot_l3": 0,
-   "sh_pct": 20.0,
-   "sh_pct_l3": null,
-   "trend": "steady",
-   "recent_games": 3,
-   "slug": "black-reese"
   },
   {
    "name": "Cook, Colby",
@@ -1331,7 +1255,7 @@
    "g": 0,
    "g_l3": 0,
    "gw": 0,
-   "a": 2,
+   "a": 1,
    "a_l3": 0,
    "sh": 5,
    "sh_l3": 0,
@@ -1382,15 +1306,34 @@
    "slug": "strong-olivia"
   },
   {
+   "name": "Switalski, Kyli",
+   "short": "K. Switalski",
+   "num": "21",
+   "g": 0,
+   "g_l3": 0,
+   "gw": 0,
+   "a": 0,
+   "a_l3": 0,
+   "sh": 5,
+   "sh_l3": 0,
+   "sot": 4,
+   "sot_l3": 0,
+   "sh_pct": 80.0,
+   "sh_pct_l3": null,
+   "trend": "steady",
+   "recent_games": 3,
+   "slug": "switalski-kyli"
+  },
+  {
    "name": "Tappe, Chiara",
    "short": "C. Tappe",
    "num": "24",
    "g": 0,
    "g_l3": 0,
    "gw": 0,
-   "a": 1,
+   "a": 0,
    "a_l3": 0,
-   "sh": 8,
+   "sh": 5,
    "sh_l3": 0,
    "sot": 0,
    "sot_l3": 0,
@@ -1459,12 +1402,12 @@
   }
  ],
  "goal_buildup": {
-  "penalty": 1,
+  "penalty": 0,
   "corner_kick": 0,
   "free_kick": 0,
   "throw_in": 0,
   "run_of_play": 0,
-  "unknown": 31,
-  "categorized": 1
+  "unknown": 27,
+  "categorized": 0
  }
 }
