@@ -4,186 +4,14 @@
  "season": 2026,
  "players": [
   {
-   "name": "Alexander, Racquel",
-   "slug": "alexander-racquel",
-   "num": "4",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 20,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": false,
-     "pos": "",
-     "num": "4",
-     "min": 20,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Anderson, Corey",
-   "slug": "anderson-corey",
-   "num": "17",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 70,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "",
-     "num": "17",
-     "min": 70,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Bean, Anna",
-   "slug": "bean-anna",
-   "num": "28",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "",
-     "num": "28",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Bengtsson, Klara",
-   "slug": "bengtsson-klara",
-   "num": "20",
-   "pos": "mid",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 40,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": false,
-     "pos": "mid",
-     "num": "20",
-     "min": 40,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Burns, Cate",
    "slug": "burns-cate",
    "num": "1",
    "pos": "GK",
    "totals": {
-    "gp": 18,
-    "starts": 18,
-    "min": 1601,
+    "gp": 19,
+    "starts": 19,
+    "min": 1691,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -196,10 +24,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 18,
-     "ga": 12,
+     "gp": 19,
+     "ga": 13,
      "saves": 80,
-     "save_pct": 87.0
+     "save_pct": 86.0
     }
    },
    "matches": [
@@ -634,6 +462,30 @@
       "ga": 0,
       "saves": 3
      }
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "GK",
+     "num": "1",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 1,
+      "saves": 0
+     }
     }
    ]
   },
@@ -643,9 +495,9 @@
    "num": "10",
    "pos": "MID",
    "totals": {
-    "gp": 19,
-    "starts": 17,
-    "min": 1044,
+    "gp": 20,
+    "starts": 18,
+    "min": 1114,
     "sh": 18,
     "sog": 9,
     "g": 3,
@@ -1019,6 +871,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "MID",
+     "num": "10",
+     "min": 70,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -1028,19 +899,19 @@
    "num": "16",
    "pos": "mid",
    "totals": {
-    "gp": 17,
+    "gp": 18,
     "starts": 0,
-    "min": 400,
-    "sh": 5,
-    "sog": 2,
+    "min": 420,
+    "sh": 6,
+    "sog": 3,
     "g": 0,
     "a": 1,
     "fouls": 0,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 40.0,
-    "shots_saved": 2,
+    "shot_pct": 50.0,
+    "shots_saved": 3,
     "shots_off_target": 3
    },
    "matches": [
@@ -1366,6 +1237,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "mid",
+     "num": "16",
+     "min": 20,
+     "sh": 1,
+     "sog": 1,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -1375,9 +1265,9 @@
    "num": "22",
    "pos": "DEF",
    "totals": {
-    "gp": 19,
-    "starts": 19,
-    "min": 1687,
+    "gp": 20,
+    "starts": 20,
+    "min": 1777,
     "sh": 7,
     "sog": 4,
     "g": 0,
@@ -1751,133 +1641,23 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Cupo, Morgan",
-   "slug": "cupo-morgan",
-   "num": "13",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 81,
-    "sh": 1,
-    "sog": 1,
-    "g": 1,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 100.0,
-    "shots_saved": 0,
-    "shots_off_target": 0
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Quinnipiac",
      "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "FWD",
-     "num": "13",
-     "min": 81,
-     "sh": 1,
-     "sog": 1,
-     "g": 1,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Cuscuna, Skye",
-   "slug": "cuscuna-skye",
-   "num": "21",
-   "pos": "fwd",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 20,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": false,
-     "pos": "fwd",
-     "num": "21",
-     "min": 20,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "D'Onofrio, Bianca",
-   "slug": "d-onofrio-bianca",
-   "num": "5",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
+     "result": "L",
+     "score": "0-1",
      "start": true,
      "pos": "DEF",
-     "num": "5",
+     "num": "22",
      "min": 90,
      "sh": 0,
      "sog": 0,
      "g": 0,
      "a": 0,
      "fouls": 0,
-     "yc": 1,
+     "yc": 0,
      "rc": 0,
      "pk_g": 0
     }
@@ -1889,9 +1669,9 @@
    "num": "23",
    "pos": "MID",
    "totals": {
-    "gp": 19,
-    "starts": 19,
-    "min": 1652,
+    "gp": 20,
+    "starts": 20,
+    "min": 1742,
     "sh": 19,
     "sog": 9,
     "g": 2,
@@ -2265,45 +2045,21 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Earl, Addyson",
-   "slug": "earl-addyson",
-   "num": "7",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 81,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 1,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Quinnipiac",
      "home": true,
-     "result": "W",
-     "score": "1-0",
+     "result": "L",
+     "score": "0-1",
      "start": true,
-     "pos": "FWD",
-     "num": "7",
-     "min": 81,
+     "pos": "MID",
+     "num": "23",
+     "min": 90,
      "sh": 0,
      "sog": 0,
      "g": 0,
-     "a": 1,
+     "a": 0,
      "fouls": 0,
      "yc": 0,
      "rc": 0,
@@ -2317,10 +2073,10 @@
    "num": "2",
    "pos": "MID",
    "totals": {
-    "gp": 19,
-    "starts": 19,
-    "min": 1541,
-    "sh": 11,
+    "gp": 20,
+    "starts": 20,
+    "min": 1631,
+    "sh": 12,
     "sog": 4,
     "g": 2,
     "a": 0,
@@ -2328,9 +2084,9 @@
     "yc": 2,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 36.4,
+    "shot_pct": 33.3,
     "shots_saved": 2,
-    "shots_off_target": 7
+    "shots_off_target": 8
    },
    "matches": [
     {
@@ -2693,6 +2449,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "MID",
+     "num": "2",
+     "min": 90,
+     "sh": 1,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -2840,9 +2615,9 @@
    "num": "4",
    "pos": "mid",
    "totals": {
-    "gp": 15,
+    "gp": 16,
     "starts": 0,
-    "min": 352,
+    "min": 355,
     "sh": 1,
     "sog": 0,
     "g": 0,
@@ -3140,6 +2915,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "mid",
+     "num": "4",
+     "min": 3,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -3149,10 +2943,10 @@
    "num": "11",
    "pos": "fwd",
    "totals": {
-    "gp": 19,
+    "gp": 20,
     "starts": 0,
-    "min": 500,
-    "sh": 17,
+    "min": 532,
+    "sh": 18,
     "sog": 4,
     "g": 1,
     "a": 2,
@@ -3160,9 +2954,9 @@
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 23.5,
+    "shot_pct": 22.2,
     "shots_saved": 3,
-    "shots_off_target": 13
+    "shots_off_target": 14
    },
    "matches": [
     {
@@ -3525,42 +3319,18 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Graves, Catherine",
-   "slug": "graves-catherine",
-   "num": "26",
-   "pos": "def",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 29,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Quinnipiac",
      "home": true,
-     "result": "W",
-     "score": "1-0",
+     "result": "L",
+     "score": "0-1",
      "start": false,
-     "pos": "def",
-     "num": "26",
-     "min": 29,
-     "sh": 0,
+     "pos": "fwd",
+     "num": "11",
+     "min": 32,
+     "sh": 1,
      "sog": 0,
      "g": 0,
      "a": 0,
@@ -3577,9 +3347,9 @@
    "num": "12",
    "pos": "DEF",
    "totals": {
-    "gp": 19,
-    "starts": 19,
-    "min": 1608,
+    "gp": 20,
+    "starts": 20,
+    "min": 1698,
     "sh": 2,
     "sog": 1,
     "g": 0,
@@ -3953,6 +3723,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "DEF",
+     "num": "12",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -3962,9 +3751,9 @@
    "num": "17",
    "pos": "def",
    "totals": {
-    "gp": 8,
+    "gp": 9,
     "starts": 1,
-    "min": 232,
+    "min": 266,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -4129,6 +3918,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "def",
+     "num": "17",
+     "min": 34,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -4216,9 +4024,9 @@
    "num": "14",
    "pos": "fwd",
    "totals": {
-    "gp": 19,
-    "starts": 4,
-    "min": 700,
+    "gp": 20,
+    "starts": 5,
+    "min": 769,
     "sh": 9,
     "sog": 3,
     "g": 1,
@@ -4592,6 +4400,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "FWD",
+     "num": "14",
+     "min": 69,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -4690,146 +4517,6 @@
      "a": 0,
      "fouls": 0,
      "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Jarvis, Olivia",
-   "slug": "jarvis-olivia",
-   "num": "0",
-   "pos": "GK",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
-    "goalie": {
-     "gp": 1,
-     "ga": 0,
-     "saves": 4,
-     "save_pct": 100.0
-    }
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 0,
-      "saves": 4
-     }
-    }
-   ]
-  },
-  {
-   "name": "Lefebvre, Audrey",
-   "slug": "lefebvre-audrey",
-   "num": "2",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
-    "sh": 1,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 1
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "DEF",
-     "num": "2",
-     "min": 90,
-     "sh": 1,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Mahon, Marina",
-   "slug": "mahon-marina",
-   "num": "15",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 90,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 1,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Quinnipiac",
-     "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "DEF",
-     "num": "15",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 1,
      "rc": 0,
      "pk_g": 0
     }
@@ -5150,9 +4837,9 @@
    "num": "13",
    "pos": "fwd",
    "totals": {
-    "gp": 19,
+    "gp": 20,
     "starts": 5,
-    "min": 616,
+    "min": 631,
     "sh": 27,
     "sog": 13,
     "g": 2,
@@ -5526,41 +5213,17 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Matyczyk, Caroline",
-   "slug": "matyczyk-caroline",
-   "num": "16",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 81,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Quinnipiac",
      "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "DEF",
-     "num": "16",
-     "min": 81,
+     "result": "L",
+     "score": "0-1",
+     "start": false,
+     "pos": "fwd",
+     "num": "13",
+     "min": 15,
      "sh": 0,
      "sog": 0,
      "g": 0,
@@ -5578,10 +5241,10 @@
    "num": "15",
    "pos": "FWD",
    "totals": {
-    "gp": 16,
-    "starts": 13,
-    "min": 895,
-    "sh": 38,
+    "gp": 17,
+    "starts": 14,
+    "min": 970,
+    "sh": 39,
     "sog": 23,
     "g": 1,
     "a": 5,
@@ -5589,9 +5252,9 @@
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 60.5,
+    "shot_pct": 59.0,
     "shots_saved": 22,
-    "shots_off_target": 15
+    "shots_off_target": 16
    },
    "matches": [
     {
@@ -5897,45 +5560,21 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "O'Brien, Tatum",
-   "slug": "o-brien-tatum",
-   "num": "14",
-   "pos": "MID",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 50,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 1,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Quinnipiac",
      "home": true,
-     "result": "W",
-     "score": "1-0",
+     "result": "L",
+     "score": "0-1",
      "start": true,
-     "pos": "MID",
-     "num": "14",
-     "min": 50,
-     "sh": 0,
+     "pos": "FWD",
+     "num": "15",
+     "min": 75,
+     "sh": 1,
      "sog": 0,
      "g": 0,
-     "a": 1,
+     "a": 0,
      "fouls": 0,
      "yc": 0,
      "rc": 0,
@@ -5949,19 +5588,19 @@
    "num": "7",
    "pos": "MID",
    "totals": {
-    "gp": 19,
-    "starts": 19,
-    "min": 1583,
-    "sh": 63,
-    "sog": 40,
+    "gp": 20,
+    "starts": 20,
+    "min": 1673,
+    "sh": 65,
+    "sog": 42,
     "g": 12,
     "a": 4,
     "fouls": 5,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 63.5,
-    "shots_saved": 28,
+    "shot_pct": 64.6,
+    "shots_saved": 30,
     "shots_off_target": 23
    },
    "matches": [
@@ -6325,6 +5964,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Quinnipiac",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "MID",
+     "num": "7",
+     "min": 90,
+     "sh": 2,
+     "sog": 2,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -6472,19 +6130,19 @@
    "num": "25",
    "pos": null,
    "totals": {
-    "gp": 19,
-    "starts": 19,
-    "min": 1308,
-    "sh": 39,
-    "sog": 22,
+    "gp": 20,
+    "starts": 20,
+    "min": 1350,
+    "sh": 40,
+    "sog": 23,
     "g": 7,
     "a": 5,
     "fouls": 1,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 56.4,
-    "shots_saved": 15,
+    "shot_pct": 57.5,
+    "shots_saved": 16,
     "shots_off_target": 17
    },
    "matches": [
@@ -6848,43 +6506,19 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Torelli, Isabella Marie",
-   "slug": "torelli-isabella-marie",
-   "num": "8",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 45,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Quinnipiac",
      "home": true,
-     "result": "W",
-     "score": "1-0",
+     "result": "L",
+     "score": "0-1",
      "start": true,
-     "pos": "FWD",
-     "num": "8",
-     "min": 45,
-     "sh": 0,
-     "sog": 0,
+     "pos": "",
+     "num": "25",
+     "min": 42,
+     "sh": 1,
+     "sog": 1,
      "g": 0,
      "a": 0,
      "fouls": 0,
@@ -7057,9 +6691,9 @@
    "num": "3",
    "pos": "DEF",
    "totals": {
-    "gp": 19,
-    "starts": 18,
-    "min": 1538,
+    "gp": 20,
+    "starts": 19,
+    "min": 1628,
     "sh": 1,
     "sog": 0,
     "g": 0,
@@ -7433,41 +7067,17 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Young, Ava",
-   "slug": "young-ava",
-   "num": "23",
-   "pos": "fwd",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 23,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Quinnipiac",
      "home": true,
-     "result": "W",
-     "score": "1-0",
-     "start": false,
-     "pos": "fwd",
-     "num": "23",
-     "min": 23,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "DEF",
+     "num": "3",
+     "min": 90,
      "sh": 0,
      "sog": 0,
      "g": 0,

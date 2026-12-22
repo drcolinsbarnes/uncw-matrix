@@ -1611,6 +1611,28 @@
    "gk_save_pct": null
   },
   {
+   "name": "Cushing, Abby",
+   "slug": "cushing-abby",
+   "num": "19",
+   "pos": "FWD",
+   "gp": 18,
+   "starts": 16,
+   "min": 1191,
+   "sh": 42,
+   "sog": 21,
+   "g": 5,
+   "a": 2,
+   "fouls": 11,
+   "yc": 1,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 50.0,
+   "shots_saved": 16,
+   "shots_off_target": 21,
+   "no": 8,
+   "gk_save_pct": null
+  },
+  {
    "name": "Cerulo, Alessia",
    "slug": "cerulo-alessia",
    "num": "29",
@@ -1629,7 +1651,29 @@
    "shot_pct": 51.1,
    "shots_saved": 22,
    "shots_off_target": 22,
-   "no": 8,
+   "no": 9,
+   "gk_save_pct": null
+  },
+  {
+   "name": "Botet, Adi",
+   "slug": "botet-adi",
+   "num": "2",
+   "pos": "MID",
+   "gp": 18,
+   "starts": 10,
+   "min": 1100,
+   "sh": 18,
+   "sog": 8,
+   "g": 1,
+   "a": 1,
+   "fouls": 3,
+   "yc": 1,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 44.4,
+   "shots_saved": 7,
+   "shots_off_target": 10,
+   "no": 10,
    "gk_save_pct": null
   },
   {
@@ -1651,7 +1695,7 @@
    "shot_pct": 40.6,
    "shots_saved": 11,
    "shots_off_target": 19,
-   "no": 9,
+   "no": 11,
    "gk_save_pct": null
   },
   {
@@ -1673,73 +1717,7 @@
    "shot_pct": 53.7,
    "shots_saved": 14,
    "shots_off_target": 19,
-   "no": 10,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Cushing, Abby",
-   "slug": "cushing-abby",
-   "num": "19",
-   "pos": "FWD",
-   "gp": 10,
-   "starts": 9,
-   "min": 653,
-   "sh": 24,
-   "sog": 13,
-   "g": 2,
-   "a": 1,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 54.2,
-   "shots_saved": 11,
-   "shots_off_target": 11,
-   "no": 11,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Botet, Adi",
-   "slug": "botet-adi",
-   "num": "2",
-   "pos": "mid",
-   "gp": 10,
-   "starts": 5,
-   "min": 606,
-   "sh": 9,
-   "sog": 4,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 44.4,
-   "shots_saved": 4,
-   "shots_off_target": 5,
    "no": 12,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Cushing, Abigail",
-   "slug": "cushing-abigail",
-   "num": "19",
-   "pos": "FWD",
-   "gp": 8,
-   "starts": 7,
-   "min": 538,
-   "sh": 18,
-   "sog": 8,
-   "g": 3,
-   "a": 1,
-   "fouls": 11,
-   "yc": 1,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 44.4,
-   "shots_saved": 5,
-   "shots_off_target": 10,
-   "no": 13,
    "gk_save_pct": null
   },
   {
@@ -1761,36 +1739,14 @@
    "shot_pct": 28.6,
    "shots_saved": 1,
    "shots_off_target": 5,
-   "no": 14,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Botet, Adilin",
-   "slug": "botet-adilin",
-   "num": "2",
-   "pos": "MID",
-   "gp": 8,
-   "starts": 5,
-   "min": 494,
-   "sh": 9,
-   "sog": 4,
-   "g": 1,
-   "a": 1,
-   "fouls": 3,
-   "yc": 1,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 44.4,
-   "shots_saved": 3,
-   "shots_off_target": 5,
-   "no": 15,
+   "no": 13,
    "gk_save_pct": null
   },
   {
    "name": "Menard, Megan",
    "slug": "menard-megan",
    "num": "4",
-   "pos": "DEF",
+   "pos": "def",
    "gp": 10,
    "starts": 3,
    "min": 349,
@@ -1805,14 +1761,14 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 16,
+   "no": 14,
    "gk_save_pct": null
   },
   {
    "name": "Quezada, Keilly",
    "slug": "quezada-keilly",
    "num": "30",
-   "pos": "mid",
+   "pos": "MID",
    "gp": 14,
    "starts": 2,
    "min": 329,
@@ -1827,14 +1783,14 @@
    "shot_pct": 40.0,
    "shots_saved": 2,
    "shots_off_target": 3,
-   "no": 17,
+   "no": 15,
    "gk_save_pct": null
   },
   {
    "name": "Flanders, Paige",
    "slug": "flanders-paige",
    "num": "25",
-   "pos": "mid",
+   "pos": "MID",
    "gp": 12,
    "starts": 3,
    "min": 315,
@@ -1849,7 +1805,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 18,
+   "no": 16,
    "gk_save_pct": null
   },
   {
@@ -1871,14 +1827,14 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 19,
+   "no": 17,
    "gk_save_pct": null
   },
   {
    "name": "Cipolla, Maria",
    "slug": "cipolla-maria",
    "num": "22",
-   "pos": "DEF",
+   "pos": "def",
    "gp": 8,
    "starts": 3,
    "min": 272,
@@ -1893,7 +1849,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 2,
-   "no": 20,
+   "no": 18,
    "gk_save_pct": null
   },
   {
@@ -1915,14 +1871,14 @@
    "shot_pct": 33.3,
    "shots_saved": 2,
    "shots_off_target": 4,
-   "no": 21,
+   "no": 19,
    "gk_save_pct": null
   },
   {
    "name": "Boudreau, Katie",
    "slug": "boudreau-katie",
    "num": "9",
-   "pos": "DEF",
+   "pos": "def",
    "gp": 8,
    "starts": 3,
    "min": 253,
@@ -1937,7 +1893,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 22,
+   "no": 20,
    "gk_save_pct": null
   },
   {
@@ -1959,7 +1915,7 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 23,
+   "no": 21,
    "gk_save_pct": null
   },
   {
@@ -1981,7 +1937,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 24,
+   "no": 22,
    "gk_save_pct": null
   },
   {
@@ -2003,7 +1959,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 25,
+   "no": 23,
    "gk_save_pct": null
   },
   {
@@ -2025,7 +1981,7 @@
    "shot_pct": 50.0,
    "shots_saved": 1,
    "shots_off_target": 1,
-   "no": 26,
+   "no": 24,
    "gk_save_pct": null
   },
   {
@@ -2053,7 +2009,7 @@
     "saves": 5,
     "save_pct": 45.5
    },
-   "no": 27,
+   "no": 25,
    "gk_save_pct": 45.5
   },
   {
@@ -2075,7 +2031,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 28,
+   "no": 26,
    "gk_save_pct": null
   },
   {
@@ -2097,7 +2053,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 29,
+   "no": 27,
    "gk_save_pct": null
   },
   {
@@ -2119,7 +2075,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 30,
+   "no": 28,
    "gk_save_pct": null
   }
  ],

@@ -4031,33 +4031,57 @@
    ]
   },
   {
-   "name": "Makela, Abby",
-   "slug": "makela-abby",
+   "name": "Makela, Abigail",
+   "slug": "makela-abigail",
    "num": "22",
    "pos": "GK",
    "totals": {
-    "gp": 7,
-    "starts": 7,
-    "min": 611,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
+    "gp": 15,
+    "starts": 15,
+    "min": 1312,
+    "sh": 1,
+    "sog": 1,
+    "g": 1,
     "a": 0,
-    "fouls": 0,
+    "fouls": 1,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
+    "shot_pct": 100.0,
+    "shots_saved": 0,
+    "shots_off_target": 0,
     "goalie": {
-     "gp": 7,
-     "ga": 16,
-     "saves": 60,
-     "save_pct": 78.9
+     "gp": 15,
+     "ga": 38,
+     "saves": 109,
+     "save_pct": 74.1
     }
    },
    "matches": [
+    {
+     "date": "2026-08-13",
+     "opponent": "UMBC",
+     "home": false,
+     "result": "L",
+     "score": "1-3",
+     "start": true,
+     "pos": "GK",
+     "num": "22",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 3,
+      "saves": 6
+     }
+    },
     {
      "date": "2026-08-17",
      "opponent": "Towson",
@@ -4080,6 +4104,30 @@
       "min": "90:00",
       "ga": 2,
       "saves": 5
+     }
+    },
+    {
+     "date": "2026-08-20",
+     "opponent": "Bucknell",
+     "home": false,
+     "result": "L",
+     "score": "1-8",
+     "start": true,
+     "pos": "GK",
+     "num": "22",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 8,
+      "saves": 7
      }
     },
     {
@@ -4128,180 +4176,6 @@
       "min": "90:00",
       "ga": 0,
       "saves": 2
-     }
-    },
-    {
-     "date": "2026-09-26",
-     "opponent": "Fairfield",
-     "home": true,
-     "result": "L",
-     "score": "0-2",
-     "start": true,
-     "pos": "GK",
-     "num": "22",
-     "min": 71,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "70:50",
-      "ga": 1,
-      "saves": 13
-     }
-    },
-    {
-     "date": "2026-10-03",
-     "opponent": "Marist",
-     "home": true,
-     "result": "L",
-     "score": "0-1",
-     "start": true,
-     "pos": "GK",
-     "num": "22",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 1,
-      "saves": 14
-     }
-    },
-    {
-     "date": "2026-10-31",
-     "opponent": "Merrimack",
-     "home": true,
-     "result": "L",
-     "score": "0-6",
-     "start": true,
-     "pos": "GK",
-     "num": "22",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 6,
-      "saves": 9
-     }
-    },
-    {
-     "date": "2026-11-04",
-     "opponent": "Canisius",
-     "home": true,
-     "result": "W",
-     "score": "7-2",
-     "start": true,
-     "pos": "GK",
-     "num": "22",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 2,
-      "saves": 9
-     }
-    }
-   ]
-  },
-  {
-   "name": "Makela, Abigail",
-   "slug": "makela-abigail",
-   "num": "22",
-   "pos": "GK",
-   "totals": {
-    "gp": 8,
-    "starts": 8,
-    "min": 701,
-    "sh": 1,
-    "sog": 1,
-    "g": 1,
-    "a": 0,
-    "fouls": 1,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 100.0,
-    "shots_saved": 0,
-    "shots_off_target": 0,
-    "goalie": {
-     "gp": 8,
-     "ga": 22,
-     "saves": 49,
-     "save_pct": 69.0
-    }
-   },
-   "matches": [
-    {
-     "date": "2026-08-13",
-     "opponent": "UMBC",
-     "home": false,
-     "result": "L",
-     "score": "1-3",
-     "start": true,
-     "pos": "GK",
-     "num": "22",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 3,
-      "saves": 6
-     }
-    },
-    {
-     "date": "2026-08-20",
-     "opponent": "Bucknell",
-     "home": false,
-     "result": "L",
-     "score": "1-8",
-     "start": true,
-     "pos": "GK",
-     "num": "22",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 8,
-      "saves": 7
      }
     },
     {
@@ -4401,6 +4275,54 @@
      }
     },
     {
+     "date": "2026-09-26",
+     "opponent": "Fairfield",
+     "home": true,
+     "result": "L",
+     "score": "0-2",
+     "start": true,
+     "pos": "GK",
+     "num": "22",
+     "min": 71,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "70:50",
+      "ga": 1,
+      "saves": 13
+     }
+    },
+    {
+     "date": "2026-10-03",
+     "opponent": "Marist",
+     "home": true,
+     "result": "L",
+     "score": "0-1",
+     "start": true,
+     "pos": "GK",
+     "num": "22",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 1,
+      "saves": 14
+     }
+    },
+    {
      "date": "2026-10-07",
      "opponent": "Niagara",
      "home": false,
@@ -4446,6 +4368,54 @@
       "min": "90:00",
       "ga": 2,
       "saves": 8
+     }
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "Merrimack",
+     "home": true,
+     "result": "L",
+     "score": "0-6",
+     "start": true,
+     "pos": "GK",
+     "num": "22",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 6,
+      "saves": 9
+     }
+    },
+    {
+     "date": "2026-11-04",
+     "opponent": "Canisius",
+     "home": true,
+     "result": "W",
+     "score": "7-2",
+     "start": true,
+     "pos": "GK",
+     "num": "22",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 2,
+      "saves": 9
      }
     }
    ]
@@ -5909,7 +5879,7 @@
    "name": "Wall, Anna",
    "slug": "wall-anna",
    "num": "99",
-   "pos": "GK",
+   "pos": "gk",
    "totals": {
     "gp": 4,
     "starts": 2,

@@ -7,7 +7,7 @@
    "name": "Allen, Shae",
    "slug": "allen-shae",
    "num": "26",
-   "pos": "FWD",
+   "pos": "fwd",
    "totals": {
     "gp": 2,
     "starts": 1,
@@ -171,10 +171,10 @@
    "num": "9",
    "pos": "fwd",
    "totals": {
-    "gp": 17,
+    "gp": 18,
     "starts": 8,
-    "min": 719,
-    "sh": 10,
+    "min": 801,
+    "sh": 11,
     "sog": 7,
     "g": 2,
     "a": 1,
@@ -182,9 +182,9 @@
     "yc": 1,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 70.0,
+    "shot_pct": 63.6,
     "shots_saved": 5,
-    "shots_off_target": 3
+    "shots_off_target": 4
    },
    "matches": [
     {
@@ -509,6 +509,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": false,
+     "pos": "fwd",
+     "num": "9",
+     "min": 82,
+     "sh": 1,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -584,49 +603,6 @@
      "min": 9,
      "sh": 0,
      "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Cambio, Isabella",
-   "slug": "cambio-isabella",
-   "num": "13",
-   "pos": "MID",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 103,
-    "sh": 3,
-    "sog": 2,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 66.7,
-    "shots_saved": 2,
-    "shots_off_target": 1
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "MID",
-     "num": "13",
-     "min": 103,
-     "sh": 3,
-     "sog": 2,
      "g": 0,
      "a": 0,
      "fouls": 0,
@@ -856,7 +832,7 @@
    "num": "22",
    "pos": null,
    "totals": {
-    "gp": 5,
+    "gp": 6,
     "starts": 0,
     "min": 129,
     "sh": 0,
@@ -966,31 +942,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Destefani, Isabella",
-   "slug": "destefani-isabella",
-   "num": "25",
-   "pos": "mid",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 7,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
@@ -998,9 +950,9 @@
      "result": "D",
      "score": "0-0",
      "start": false,
-     "pos": "mid",
-     "num": "25",
-     "min": 7,
+     "pos": "",
+     "num": "22",
+     "min": 0,
      "sh": 0,
      "sog": 0,
      "g": 0,
@@ -1018,9 +970,9 @@
    "num": "29",
    "pos": "def",
    "totals": {
-    "gp": 6,
+    "gp": 7,
     "starts": 0,
-    "min": 127,
+    "min": 128,
     "sh": 1,
     "sog": 1,
     "g": 1,
@@ -1147,31 +1099,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Devereux, Rebecca",
-   "slug": "devereux-rebecca",
-   "num": "9",
-   "pos": "fwd",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 32,
-    "sh": 2,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 2
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
@@ -1179,10 +1107,10 @@
      "result": "D",
      "score": "0-0",
      "start": false,
-     "pos": "fwd",
-     "num": "9",
-     "min": 32,
-     "sh": 2,
+     "pos": "def",
+     "num": "29",
+     "min": 1,
+     "sh": 0,
      "sog": 0,
      "g": 0,
      "a": 0,
@@ -1237,57 +1165,14 @@
    ]
   },
   {
-   "name": "Dorney, Hannah",
-   "slug": "dorney-hannah",
-   "num": "11",
-   "pos": "fwd",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 13,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": false,
-     "pos": "fwd",
-     "num": "11",
-     "min": 13,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Dzemovski, Fjutorima",
    "slug": "dzemovski-fjutorima",
    "num": "15",
    "pos": "fwd",
    "totals": {
-    "gp": 7,
+    "gp": 8,
     "starts": 0,
-    "min": 111,
+    "min": 148,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -1433,85 +1318,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Ford, Melina",
-   "slug": "ford-melina",
-   "num": "1",
-   "pos": "GK",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 110,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
-    "goalie": {
-     "gp": 1,
-     "ga": 0,
-     "saves": 3,
-     "save_pct": 100.0
-    }
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "GK",
-     "num": "1",
-     "min": 110,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "110:00",
-      "ga": 0,
-      "saves": 3
-     }
-    }
-   ]
-  },
-  {
-   "name": "Frangiadakis, Vanessa",
-   "slug": "frangiadakis-vanessa",
-   "num": "12",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 10,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
@@ -1519,9 +1326,9 @@
      "result": "D",
      "score": "0-0",
      "start": false,
-     "pos": "",
-     "num": "12",
-     "min": 10,
+     "pos": "fwd",
+     "num": "15",
+     "min": 37,
      "sh": 0,
      "sog": 0,
      "g": 0,
@@ -1539,19 +1346,19 @@
    "num": "23",
    "pos": "FWD",
    "totals": {
-    "gp": 18,
-    "starts": 17,
-    "min": 1231,
-    "sh": 23,
-    "sog": 14,
+    "gp": 19,
+    "starts": 18,
+    "min": 1316,
+    "sh": 24,
+    "sog": 15,
     "g": 3,
     "a": 3,
     "fouls": 0,
     "yc": 2,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 60.9,
-    "shots_saved": 11,
+    "shot_pct": 62.5,
+    "shots_saved": 12,
     "shots_off_target": 9
    },
    "matches": [
@@ -1896,6 +1703,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "FWD",
+     "num": "23",
+     "min": 85,
+     "sh": 1,
+     "sog": 1,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -1905,10 +1731,10 @@
    "num": "16",
    "pos": "FWD",
    "totals": {
-    "gp": 18,
-    "starts": 18,
-    "min": 1293,
-    "sh": 48,
+    "gp": 19,
+    "starts": 19,
+    "min": 1338,
+    "sh": 49,
     "sog": 25,
     "g": 3,
     "a": 3,
@@ -1916,9 +1742,9 @@
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 52.1,
+    "shot_pct": 51.0,
     "shots_saved": 22,
-    "shots_off_target": 23
+    "shots_off_target": 24
    },
    "matches": [
     {
@@ -2262,31 +2088,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Girardi, Eve",
-   "slug": "girardi-eve",
-   "num": "7",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 78,
-    "sh": 4,
-    "sog": 1,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 25.0,
-    "shots_saved": 1,
-    "shots_off_target": 3
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
@@ -2295,10 +2097,10 @@
      "score": "0-0",
      "start": true,
      "pos": "FWD",
-     "num": "7",
-     "min": 78,
-     "sh": 4,
-     "sog": 1,
+     "num": "16",
+     "min": 45,
+     "sh": 1,
+     "sog": 0,
      "g": 0,
      "a": 0,
      "fouls": 0,
@@ -2314,10 +2116,10 @@
    "num": "3",
    "pos": "MID",
    "totals": {
-    "gp": 18,
-    "starts": 18,
-    "min": 1510,
-    "sh": 15,
+    "gp": 19,
+    "starts": 19,
+    "min": 1620,
+    "sh": 18,
     "sog": 6,
     "g": 1,
     "a": 5,
@@ -2325,9 +2127,9 @@
     "yc": 1,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 40.0,
+    "shot_pct": 33.3,
     "shots_saved": 5,
-    "shots_off_target": 9
+    "shots_off_target": 12
    },
    "matches": [
     {
@@ -2671,74 +2473,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Hageman, Mia",
-   "slug": "hageman-mia",
-   "num": "26",
-   "pos": "mid",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 3,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": false,
-     "pos": "mid",
-     "num": "26",
-     "min": 3,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Hansen, Abigail",
-   "slug": "hansen-abigail",
-   "num": "3",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 110,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
@@ -2746,10 +2481,10 @@
      "result": "D",
      "score": "0-0",
      "start": true,
-     "pos": "DEF",
+     "pos": "MID",
      "num": "3",
      "min": 110,
-     "sh": 0,
+     "sh": 3,
      "sog": 0,
      "g": 0,
      "a": 0,
@@ -2766,9 +2501,9 @@
    "num": "18",
    "pos": "mid",
    "totals": {
-    "gp": 17,
+    "gp": 18,
     "starts": 5,
-    "min": 652,
+    "min": 664,
     "sh": 7,
     "sog": 3,
     "g": 1,
@@ -3104,41 +2839,17 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Howe, Leah",
-   "slug": "howe-leah",
-   "num": "14",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 110,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
      "home": true,
      "result": "D",
      "score": "0-0",
-     "start": true,
-     "pos": "",
-     "num": "14",
-     "min": 110,
+     "start": false,
+     "pos": "mid",
+     "num": "18",
+     "min": 12,
      "sh": 0,
      "sog": 0,
      "g": 0,
@@ -3156,9 +2867,9 @@
    "num": "27",
    "pos": "MID",
    "totals": {
-    "gp": 18,
-    "starts": 18,
-    "min": 1570,
+    "gp": 19,
+    "starts": 19,
+    "min": 1680,
     "sh": 1,
     "sog": 0,
     "g": 0,
@@ -3513,6 +3224,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "MID",
+     "num": "27",
+     "min": 110,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -3522,9 +3252,9 @@
    "num": "5",
    "pos": "fwd",
    "totals": {
-    "gp": 17,
+    "gp": 18,
     "starts": 0,
-    "min": 274,
+    "min": 279,
     "sh": 7,
     "sog": 3,
     "g": 0,
@@ -3860,6 +3590,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": false,
+     "pos": "fwd",
+     "num": "5",
+     "min": 5,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -3869,9 +3618,9 @@
    "num": "12",
    "pos": null,
    "totals": {
-    "gp": 11,
+    "gp": 12,
     "starts": 1,
-    "min": 334,
+    "min": 337,
     "sh": 4,
     "sog": 3,
     "g": 1,
@@ -4093,6 +3842,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": false,
+     "pos": "",
+     "num": "12",
+     "min": 3,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -4102,15 +3870,15 @@
    "num": "14",
    "pos": "DEF",
    "totals": {
-    "gp": 18,
-    "starts": 17,
-    "min": 1545,
+    "gp": 19,
+    "starts": 18,
+    "min": 1654,
     "sh": 15,
     "sog": 8,
     "g": 2,
     "a": 0,
     "fouls": 2,
-    "yc": 2,
+    "yc": 3,
     "rc": 0,
     "pk_g": 0,
     "shot_pct": 53.3,
@@ -4459,6 +4227,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "DEF",
+     "num": "14",
+     "min": 109,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 1,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -4468,9 +4255,9 @@
    "num": "10",
    "pos": "FWD",
    "totals": {
-    "gp": 17,
-    "starts": 16,
-    "min": 1299,
+    "gp": 18,
+    "starts": 17,
+    "min": 1363,
     "sh": 32,
     "sog": 18,
     "g": 5,
@@ -4806,6 +4593,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "FWD",
+     "num": "10",
+     "min": 64,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -4913,21 +4719,21 @@
    "name": "Lovisa, Vanessa",
    "slug": "lovisa-vanessa",
    "num": "8",
-   "pos": "mid",
+   "pos": "MID",
    "totals": {
-    "gp": 13,
-    "starts": 6,
-    "min": 742,
-    "sh": 6,
-    "sog": 3,
+    "gp": 14,
+    "starts": 7,
+    "min": 852,
+    "sh": 7,
+    "sog": 4,
     "g": 2,
     "a": 1,
     "fouls": 0,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 50.0,
-    "shots_saved": 1,
+    "shot_pct": 57.1,
+    "shots_saved": 2,
     "shots_off_target": 3
    },
    "matches": [
@@ -5177,31 +4983,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Mangles, Valentina",
-   "slug": "mangles-valentina",
-   "num": "8",
-   "pos": "MID",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 87,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
@@ -5211,9 +4993,9 @@
      "start": true,
      "pos": "MID",
      "num": "8",
-     "min": 87,
-     "sh": 0,
-     "sog": 0,
+     "min": 110,
+     "sh": 1,
+     "sog": 1,
      "g": 0,
      "a": 0,
      "fouls": 0,
@@ -5229,9 +5011,9 @@
    "num": "13",
    "pos": "GK",
    "totals": {
-    "gp": 18,
-    "starts": 18,
-    "min": 1620,
+    "gp": 19,
+    "starts": 19,
+    "min": 1730,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -5244,10 +5026,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 18,
+     "gp": 19,
      "ga": 16,
-     "saves": 78,
-     "save_pct": 83.0
+     "saves": 83,
+     "save_pct": 83.8
     }
    },
    "matches": [
@@ -5682,6 +5464,30 @@
       "ga": 0,
       "saves": 5
      }
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "GK",
+     "num": "13",
+     "min": 110,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "110:00",
+      "ga": 0,
+      "saves": 5
+     }
     }
    ]
   },
@@ -5691,10 +5497,10 @@
    "num": "19",
    "pos": "MID",
    "totals": {
-    "gp": 17,
-    "starts": 17,
-    "min": 1414,
-    "sh": 9,
+    "gp": 18,
+    "starts": 18,
+    "min": 1524,
+    "sh": 10,
     "sog": 4,
     "g": 0,
     "a": 0,
@@ -5702,9 +5508,9 @@
     "yc": 1,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 44.4,
+    "shot_pct": 40.0,
     "shots_saved": 4,
-    "shots_off_target": 5
+    "shots_off_target": 6
    },
    "matches": [
     {
@@ -6029,42 +5835,18 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Passante, Mersades",
-   "slug": "passante-mersades",
-   "num": "10",
-   "pos": "fwd",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 52,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
      "home": true,
      "result": "D",
      "score": "0-0",
-     "start": false,
-     "pos": "fwd",
-     "num": "10",
-     "min": 52,
-     "sh": 0,
+     "start": true,
+     "pos": "MID",
+     "num": "19",
+     "min": 110,
+     "sh": 1,
      "sog": 0,
      "g": 0,
      "a": 0,
@@ -6147,49 +5929,6 @@
      "min": 2,
      "sh": 0,
      "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Powers, Riley",
-   "slug": "powers-riley",
-   "num": "2",
-   "pos": null,
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 95,
-    "sh": 3,
-    "sog": 1,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 33.3,
-    "shots_saved": 1,
-    "shots_off_target": 2
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "",
-     "num": "2",
-     "min": 95,
-     "sh": 3,
-     "sog": 1,
      "g": 0,
      "a": 0,
      "fouls": 0,
@@ -6376,111 +6115,25 @@
    ]
   },
   {
-   "name": "Radoncic, Emma",
-   "slug": "radoncic-emma",
-   "num": "16",
-   "pos": "MID",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 110,
-    "sh": 4,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 4
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "MID",
-     "num": "16",
-     "min": 110,
-     "sh": 4,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Rhodes, Alex",
-   "slug": "rhodes-alex",
-   "num": "6",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 110,
-    "sh": 1,
-    "sog": 1,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 100.0,
-    "shots_saved": 1,
-    "shots_off_target": 0
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "DEF",
-     "num": "6",
-     "min": 110,
-     "sh": 1,
-     "sog": 1,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
    "name": "Rivera, Anayah",
    "slug": "rivera-anayah",
    "num": "7",
    "pos": "FWD",
    "totals": {
-    "gp": 18,
-    "starts": 18,
-    "min": 1419,
-    "sh": 9,
-    "sog": 7,
+    "gp": 19,
+    "starts": 19,
+    "min": 1526,
+    "sh": 11,
+    "sog": 8,
     "g": 0,
     "a": 0,
     "fouls": 1,
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": 77.8,
-    "shots_saved": 7,
-    "shots_off_target": 2
+    "shot_pct": 72.7,
+    "shots_saved": 8,
+    "shots_off_target": 3
    },
    "matches": [
     {
@@ -6824,6 +6477,25 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
+    },
+    {
+     "date": "2026-11-12",
+     "opponent": "Central Connecticut",
+     "home": true,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "FWD",
+     "num": "7",
+     "min": 107,
+     "sh": 2,
+     "sog": 1,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0
     }
    ]
   },
@@ -6833,9 +6505,9 @@
    "num": "25",
    "pos": "FWD",
    "totals": {
-    "gp": 18,
-    "starts": 18,
-    "min": 1313,
+    "gp": 19,
+    "starts": 19,
+    "min": 1423,
     "sh": 3,
     "sog": 0,
     "g": 0,
@@ -7190,31 +6862,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Smith, Gabrielle",
-   "slug": "smith-gabrielle",
-   "num": "23",
-   "pos": "DEF",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 102,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
+    },
     {
      "date": "2026-11-12",
      "opponent": "Central Connecticut",
@@ -7222,9 +6870,9 @@
      "result": "D",
      "score": "0-0",
      "start": true,
-     "pos": "DEF",
-     "num": "23",
-     "min": 102,
+     "pos": "FWD",
+     "num": "25",
+     "min": 110,
      "sh": 0,
      "sog": 0,
      "g": 0,
@@ -7407,92 +7055,6 @@
      "num": "4",
      "min": 7,
      "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Wygant, Rachel",
-   "slug": "wygant-rachel",
-   "num": "18",
-   "pos": "FWD",
-   "totals": {
-    "gp": 1,
-    "starts": 1,
-    "min": 55,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "FWD",
-     "num": "18",
-     "min": 55,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Yepes, Taylor",
-   "slug": "yepes-taylor",
-   "num": "5",
-   "pos": "def",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 23,
-    "sh": 1,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 1
-   },
-   "matches": [
-    {
-     "date": "2026-11-12",
-     "opponent": "Central Connecticut",
-     "home": true,
-     "result": "D",
-     "score": "0-0",
-     "start": false,
-     "pos": "def",
-     "num": "5",
-     "min": 23,
-     "sh": 1,
      "sog": 0,
      "g": 0,
      "a": 0,

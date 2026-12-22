@@ -7,7 +7,7 @@
    "name": "Baiada, Gabriella",
    "slug": "baiada-gabriella",
    "num": "18",
-   "pos": "DEF",
+   "pos": "def",
    "totals": {
     "gp": 8,
     "starts": 0,
@@ -2403,7 +2403,7 @@
    "name": "Muller, Grace",
    "slug": "muller-grace",
    "num": "15",
-   "pos": "FWD",
+   "pos": "fwd",
    "totals": {
     "gp": 2,
     "starts": 0,
@@ -5199,15 +5199,15 @@
    ]
   },
   {
-   "name": "Sacco, Maddie",
-   "slug": "sacco-maddie",
+   "name": "Sacco, Madeline",
+   "slug": "sacco-madeline",
    "num": "22",
-   "pos": "MID",
+   "pos": "mid",
    "totals": {
-    "gp": 2,
+    "gp": 5,
     "starts": 0,
-    "min": 11,
-    "sh": 0,
+    "min": 49,
+    "sh": 1,
     "sog": 0,
     "g": 0,
     "a": 0,
@@ -5215,9 +5215,9 @@
     "yc": 0,
     "rc": 0,
     "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null
+    "shot_pct": 0.0,
+    "shots_saved": 0,
+    "shots_off_target": 1
    },
    "matches": [
     {
@@ -5257,31 +5257,7 @@
      "yc": 0,
      "rc": 0,
      "pk_g": 0
-    }
-   ]
-  },
-  {
-   "name": "Sacco, Madeline",
-   "slug": "sacco-madeline",
-   "num": "22",
-   "pos": "mid",
-   "totals": {
-    "gp": 3,
-    "starts": 0,
-    "min": 38,
-    "sh": 1,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": 0.0,
-    "shots_saved": 0,
-    "shots_off_target": 1
-   },
-   "matches": [
+    },
     {
      "date": "2026-09-20",
      "opponent": "Yale",

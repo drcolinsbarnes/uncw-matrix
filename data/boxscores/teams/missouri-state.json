@@ -1303,6 +1303,34 @@
  ],
  "roster": [
   {
+   "name": "Lewis, Kate",
+   "slug": "lewis-kate",
+   "num": "00",
+   "pos": "GK",
+   "gp": 17,
+   "starts": 17,
+   "min": 1465,
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 1,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": null,
+   "shots_saved": null,
+   "shots_off_target": null,
+   "goalie": {
+    "gp": 17,
+    "ga": 22,
+    "saves": 64,
+    "save_pct": 74.4
+   },
+   "no": 1,
+   "gk_save_pct": 74.4
+  },
+  {
    "name": "Hansen, Jane",
    "slug": "hansen-jane",
    "num": "24",
@@ -1321,7 +1349,7 @@
    "shot_pct": 27.3,
    "shots_saved": 3,
    "shots_off_target": 8,
-   "no": 1,
+   "no": 2,
    "gk_save_pct": null
   },
   {
@@ -1343,7 +1371,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 2,
+   "no": 3,
    "gk_save_pct": null
   },
   {
@@ -1365,7 +1393,7 @@
    "shot_pct": 54.5,
    "shots_saved": 2,
    "shots_off_target": 5,
-   "no": 3,
+   "no": 4,
    "gk_save_pct": null
   },
   {
@@ -1387,7 +1415,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 3,
-   "no": 4,
+   "no": 5,
    "gk_save_pct": null
   },
   {
@@ -1409,7 +1437,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 4,
-   "no": 5,
+   "no": 6,
    "gk_save_pct": null
   },
   {
@@ -1431,7 +1459,7 @@
    "shot_pct": 66.7,
    "shots_saved": 11,
    "shots_off_target": 7,
-   "no": 6,
+   "no": 7,
    "gk_save_pct": null
   },
   {
@@ -1453,7 +1481,7 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 7,
+   "no": 8,
    "gk_save_pct": null
   },
   {
@@ -1475,7 +1503,7 @@
    "shot_pct": 55.0,
    "shots_saved": 7,
    "shots_off_target": 9,
-   "no": 8,
+   "no": 9,
    "gk_save_pct": null
   },
   {
@@ -1497,36 +1525,8 @@
    "shot_pct": 40.0,
    "shots_saved": 2,
    "shots_off_target": 3,
-   "no": 9,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Lewis , Kate",
-   "slug": "lewis-kate",
-   "num": "00",
-   "pos": "GK",
-   "gp": 10,
-   "starts": 10,
-   "min": 835,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 1,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 10,
-    "ga": 11,
-    "saves": 25,
-    "save_pct": 69.4
-   },
    "no": 10,
-   "gk_save_pct": 69.4
+   "gk_save_pct": null
   },
   {
    "name": "Cattoor, Brooke",
@@ -1551,34 +1551,6 @@
    "gk_save_pct": null
   },
   {
-   "name": "Lewis, Kate",
-   "slug": "lewis-kate-2",
-   "num": "00",
-   "pos": "GK",
-   "gp": 7,
-   "starts": 7,
-   "min": 630,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 7,
-    "ga": 11,
-    "saves": 39,
-    "save_pct": 78.0
-   },
-   "no": 12,
-   "gk_save_pct": 78.0
-  },
-  {
    "name": "Smith, Kayla",
    "slug": "smith-kayla",
    "num": "23",
@@ -1597,7 +1569,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 13,
+   "no": 12,
    "gk_save_pct": null
   },
   {
@@ -1619,7 +1591,7 @@
    "shot_pct": 70.0,
    "shots_saved": 5,
    "shots_off_target": 3,
-   "no": 14,
+   "no": 13,
    "gk_save_pct": null
   },
   {
@@ -1641,7 +1613,7 @@
    "shot_pct": 55.6,
    "shots_saved": 5,
    "shots_off_target": 4,
-   "no": 15,
+   "no": 14,
    "gk_save_pct": null
   },
   {
@@ -1663,7 +1635,7 @@
    "shot_pct": 25.0,
    "shots_saved": 2,
    "shots_off_target": 9,
-   "no": 16,
+   "no": 15,
    "gk_save_pct": null
   },
   {
@@ -1685,7 +1657,7 @@
    "shot_pct": 71.4,
    "shots_saved": 4,
    "shots_off_target": 2,
-   "no": 17,
+   "no": 16,
    "gk_save_pct": null
   },
   {
@@ -1707,7 +1679,7 @@
    "shot_pct": 50.0,
    "shots_saved": 1,
    "shots_off_target": 1,
-   "no": 18,
+   "no": 17,
    "gk_save_pct": null
   },
   {
@@ -1729,6 +1701,28 @@
    "shot_pct": 33.3,
    "shots_saved": 1,
    "shots_off_target": 2,
+   "no": 18,
+   "gk_save_pct": null
+  },
+  {
+   "name": "Bartak, Elena",
+   "slug": "bartak-elena",
+   "num": "19",
+   "pos": "DEF",
+   "gp": 14,
+   "starts": 1,
+   "min": 298,
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "fouls": 2,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": null,
+   "shots_saved": null,
+   "shots_off_target": null,
    "no": 19,
    "gk_save_pct": null
   },
@@ -1755,24 +1749,24 @@
    "gk_save_pct": null
   },
   {
-   "name": "Bartak , Elena",
-   "slug": "bartak-elena",
-   "num": "19",
-   "pos": "DEF",
-   "gp": 9,
-   "starts": 1,
-   "min": 199,
-   "sh": 0,
-   "sog": 0,
+   "name": "West, Brenna",
+   "slug": "west-brenna",
+   "num": "20",
+   "pos": "MID",
+   "gp": 10,
+   "starts": 0,
+   "min": 150,
+   "sh": 4,
+   "sog": 3,
    "g": 0,
    "a": 0,
-   "fouls": 2,
+   "fouls": 1,
    "yc": 0,
    "rc": 0,
    "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
+   "shot_pct": 75.0,
+   "shots_saved": 3,
+   "shots_off_target": 1,
    "no": 21,
    "gk_save_pct": null
   },
@@ -1821,35 +1815,13 @@
    "gk_save_pct": null
   },
   {
-   "name": "West , Brenna",
-   "slug": "west-brenna",
-   "num": "20",
-   "pos": "MID",
-   "gp": 7,
-   "starts": 0,
-   "min": 112,
-   "sh": 1,
-   "sog": 1,
-   "g": 0,
-   "a": 0,
-   "fouls": 1,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 100.0,
-   "shots_saved": 1,
-   "shots_off_target": 0,
-   "no": 24,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Curtis , Tassia",
+   "name": "Curtis, Tassia",
    "slug": "curtis-tassia",
    "num": "26",
    "pos": "DEF",
-   "gp": 5,
+   "gp": 6,
    "starts": 0,
-   "min": 101,
+   "min": 103,
    "sh": 0,
    "sog": 0,
    "g": 0,
@@ -1861,29 +1833,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 25,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Bartak, Elena",
-   "slug": "bartak-elena-2",
-   "num": "19",
-   "pos": "DEF",
-   "gp": 5,
-   "starts": 0,
-   "min": 99,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "no": 26,
+   "no": 24,
    "gk_save_pct": null
   },
   {
@@ -1911,11 +1861,11 @@
     "saves": 2,
     "save_pct": 50.0
    },
-   "no": 27,
+   "no": 25,
    "gk_save_pct": 50.0
   },
   {
-   "name": "Batiuk , Ava",
+   "name": "Batiuk, Ava",
    "slug": "batiuk-ava",
    "num": "12",
    "pos": "MID",
@@ -1933,29 +1883,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 2,
-   "no": 28,
-   "gk_save_pct": null
-  },
-  {
-   "name": "West, Brenna",
-   "slug": "west-brenna-2",
-   "num": "20",
-   "pos": null,
-   "gp": 3,
-   "starts": 0,
-   "min": 38,
-   "sh": 3,
-   "sog": 2,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 66.7,
-   "shots_saved": 2,
-   "shots_off_target": 1,
-   "no": 29,
+   "no": 26,
    "gk_save_pct": null
   },
   {
@@ -1977,7 +1905,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 30,
+   "no": 27,
    "gk_save_pct": null
   },
   {
@@ -2005,30 +1933,8 @@
     "saves": 0,
     "save_pct": 0.0
    },
-   "no": 31,
+   "no": 28,
    "gk_save_pct": 0.0
-  },
-  {
-   "name": "Curtis, Tassia",
-   "slug": "curtis-tassia-2",
-   "num": "26",
-   "pos": "DEF",
-   "gp": 1,
-   "starts": 0,
-   "min": 2,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "no": 32,
-   "gk_save_pct": null
   }
  ],
  "goal_buildup": {

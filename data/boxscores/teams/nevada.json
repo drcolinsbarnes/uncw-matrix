@@ -1451,6 +1451,28 @@
  ],
  "roster": [
   {
+   "name": "Jacobo Duran, Leslie",
+   "slug": "jacobo-duran-leslie",
+   "num": "14",
+   "pos": "FWD",
+   "gp": 19,
+   "starts": 19,
+   "min": 1460,
+   "sh": 19,
+   "sog": 11,
+   "g": 7,
+   "a": 4,
+   "fouls": 2,
+   "yc": 1,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 57.9,
+   "shots_saved": 4,
+   "shots_off_target": 8,
+   "no": 1,
+   "gk_save_pct": null
+  },
+  {
    "name": "Ramon, Valeria",
    "slug": "ramon-valeria",
    "num": "6",
@@ -1469,7 +1491,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 1,
+   "no": 2,
    "gk_save_pct": null
   },
   {
@@ -1491,7 +1513,7 @@
    "shot_pct": 57.1,
    "shots_saved": 9,
    "shots_off_target": 9,
-   "no": 2,
+   "no": 3,
    "gk_save_pct": null
   },
   {
@@ -1513,7 +1535,7 @@
    "shot_pct": 46.7,
    "shots_saved": 7,
    "shots_off_target": 8,
-   "no": 3,
+   "no": 4,
    "gk_save_pct": null
   },
   {
@@ -1535,7 +1557,7 @@
    "shot_pct": 33.3,
    "shots_saved": 1,
    "shots_off_target": 2,
-   "no": 4,
+   "no": 5,
    "gk_save_pct": null
   },
   {
@@ -1557,7 +1579,7 @@
    "shot_pct": 40.0,
    "shots_saved": 1,
    "shots_off_target": 3,
-   "no": 5,
+   "no": 6,
    "gk_save_pct": null
   },
   {
@@ -1579,7 +1601,7 @@
    "shot_pct": 40.0,
    "shots_saved": 10,
    "shots_off_target": 21,
-   "no": 6,
+   "no": 7,
    "gk_save_pct": null
   },
   {
@@ -1601,7 +1623,7 @@
    "shot_pct": 53.8,
    "shots_saved": 2,
    "shots_off_target": 6,
-   "no": 7,
+   "no": 8,
    "gk_save_pct": null
   },
   {
@@ -1629,7 +1651,7 @@
     "saves": 64,
     "save_pct": 70.3
    },
-   "no": 8,
+   "no": 9,
    "gk_save_pct": 70.3
   },
   {
@@ -1651,28 +1673,6 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 9,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Jacobo Duran, Leslie",
-   "slug": "jacobo-duran-leslie",
-   "num": "14",
-   "pos": "FWD",
-   "gp": 11,
-   "starts": 11,
-   "min": 826,
-   "sh": 12,
-   "sog": 6,
-   "g": 5,
-   "a": 2,
-   "fouls": 2,
-   "yc": 1,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 50.0,
-   "shots_saved": 1,
-   "shots_off_target": 6,
    "no": 10,
    "gk_save_pct": null
   },
@@ -1752,7 +1752,7 @@
    "name": "Bonney, Charlotte",
    "slug": "bonney-charlotte",
    "num": "25",
-   "pos": "FWD",
+   "pos": "fwd",
    "gp": 19,
    "starts": 6,
    "min": 699,
@@ -1793,32 +1793,10 @@
    "gk_save_pct": null
   },
   {
-   "name": "Jacobo-Duran, Leslie",
-   "slug": "jacobo-duran-leslie-2",
-   "num": "14",
-   "pos": "FWD",
-   "gp": 8,
-   "starts": 8,
-   "min": 634,
-   "sh": 7,
-   "sog": 5,
-   "g": 2,
-   "a": 2,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 71.4,
-   "shots_saved": 3,
-   "shots_off_target": 2,
-   "no": 16,
-   "gk_save_pct": null
-  },
-  {
    "name": "Ayonon, Chloe",
    "slug": "ayonon-chloe",
    "num": "19",
-   "pos": "MD",
+   "pos": "mid",
    "gp": 17,
    "starts": 4,
    "min": 494,
@@ -1833,7 +1811,7 @@
    "shot_pct": 100.0,
    "shots_saved": 4,
    "shots_off_target": 0,
-   "no": 17,
+   "no": 16,
    "gk_save_pct": null
   },
   {
@@ -1855,7 +1833,7 @@
    "shot_pct": 50.0,
    "shots_saved": 2,
    "shots_off_target": 5,
-   "no": 18,
+   "no": 17,
    "gk_save_pct": null
   },
   {
@@ -1877,7 +1855,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 19,
+   "no": 18,
    "gk_save_pct": null
   },
   {
@@ -1899,7 +1877,7 @@
    "shot_pct": 50.0,
    "shots_saved": 1,
    "shots_off_target": 1,
-   "no": 20,
+   "no": 19,
    "gk_save_pct": null
   },
   {
@@ -1921,7 +1899,7 @@
    "shot_pct": 30.0,
    "shots_saved": 0,
    "shots_off_target": 7,
-   "no": 21,
+   "no": 20,
    "gk_save_pct": null
   },
   {
@@ -1943,7 +1921,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 22,
+   "no": 21,
    "gk_save_pct": null
   },
   {
@@ -1965,7 +1943,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 23,
+   "no": 22,
    "gk_save_pct": null
   },
   {
@@ -1987,7 +1965,7 @@
    "shot_pct": 50.0,
    "shots_saved": 2,
    "shots_off_target": 2,
-   "no": 24,
+   "no": 23,
    "gk_save_pct": null
   },
   {
@@ -2009,17 +1987,17 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 25,
+   "no": 24,
    "gk_save_pct": null
   },
   {
    "name": "Wills, Kaimiinameapono",
    "slug": "wills-kaimiinameapono",
    "num": "18",
-   "pos": "MID",
-   "gp": 3,
+   "pos": "mid",
+   "gp": 6,
    "starts": 0,
-   "min": 64,
+   "min": 108,
    "sh": 2,
    "sog": 0,
    "g": 0,
@@ -2031,14 +2009,14 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 2,
-   "no": 26,
+   "no": 25,
    "gk_save_pct": null
   },
   {
    "name": "Schlachter, Mia",
    "slug": "schlachter-mia",
    "num": "10",
-   "pos": "DEF",
+   "pos": "def",
    "gp": 2,
    "starts": 0,
    "min": 55,
@@ -2053,29 +2031,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 27,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Wills, Kaimi",
-   "slug": "wills-kaimi",
-   "num": "18",
-   "pos": "mid",
-   "gp": 3,
-   "starts": 0,
-   "min": 44,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "no": 28,
+   "no": 26,
    "gk_save_pct": null
   }
  ],

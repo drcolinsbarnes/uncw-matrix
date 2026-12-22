@@ -1413,6 +1413,34 @@
    "gk_save_pct": null
   },
   {
+   "name": "Makela, Abigail",
+   "slug": "makela-abigail",
+   "num": "22",
+   "pos": "GK",
+   "gp": 15,
+   "starts": 15,
+   "min": 1312,
+   "sh": 1,
+   "sog": 1,
+   "g": 1,
+   "a": 0,
+   "fouls": 1,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": 100.0,
+   "shots_saved": 0,
+   "shots_off_target": 0,
+   "goalie": {
+    "gp": 15,
+    "ga": 38,
+    "saves": 109,
+    "save_pct": 74.1
+   },
+   "no": 6,
+   "gk_save_pct": 74.1
+  },
+  {
    "name": "Young, Lillian",
    "slug": "young-lillian",
    "num": "7",
@@ -1431,7 +1459,7 @@
    "shot_pct": 30.8,
    "shots_saved": 7,
    "shots_off_target": 18,
-   "no": 6,
+   "no": 7,
    "gk_save_pct": null
   },
   {
@@ -1453,7 +1481,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 7,
+   "no": 8,
    "gk_save_pct": null
   },
   {
@@ -1475,7 +1503,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 8,
+   "no": 9,
    "gk_save_pct": null
   },
   {
@@ -1497,36 +1525,8 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 9,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Makela, Abigail",
-   "slug": "makela-abigail",
-   "num": "22",
-   "pos": "GK",
-   "gp": 8,
-   "starts": 8,
-   "min": 701,
-   "sh": 1,
-   "sog": 1,
-   "g": 1,
-   "a": 0,
-   "fouls": 1,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": 100.0,
-   "shots_saved": 0,
-   "shots_off_target": 0,
-   "goalie": {
-    "gp": 8,
-    "ga": 22,
-    "saves": 49,
-    "save_pct": 69.0
-   },
    "no": 10,
-   "gk_save_pct": 69.0
+   "gk_save_pct": null
   },
   {
    "name": "Ras, Jessica",
@@ -1551,34 +1551,6 @@
    "gk_save_pct": null
   },
   {
-   "name": "Makela, Abby",
-   "slug": "makela-abby",
-   "num": "22",
-   "pos": "GK",
-   "gp": 7,
-   "starts": 7,
-   "min": 611,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 7,
-    "ga": 16,
-    "saves": 60,
-    "save_pct": 78.9
-   },
-   "no": 12,
-   "gk_save_pct": 78.9
-  },
-  {
    "name": "Gannon, Molly",
    "slug": "gannon-molly",
    "num": "18",
@@ -1597,7 +1569,7 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 13,
+   "no": 12,
    "gk_save_pct": null
   },
   {
@@ -1619,7 +1591,7 @@
    "shot_pct": 66.7,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 14,
+   "no": 13,
    "gk_save_pct": null
   },
   {
@@ -1641,7 +1613,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 2,
-   "no": 15,
+   "no": 14,
    "gk_save_pct": null
   },
   {
@@ -1663,7 +1635,7 @@
    "shot_pct": 66.7,
    "shots_saved": 2,
    "shots_off_target": 1,
-   "no": 16,
+   "no": 15,
    "gk_save_pct": null
   },
   {
@@ -1685,7 +1657,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 3,
-   "no": 17,
+   "no": 16,
    "gk_save_pct": null
   },
   {
@@ -1707,7 +1679,7 @@
    "shot_pct": 80.0,
    "shots_saved": 2,
    "shots_off_target": 1,
-   "no": 18,
+   "no": 17,
    "gk_save_pct": null
   },
   {
@@ -1729,14 +1701,14 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 19,
+   "no": 18,
    "gk_save_pct": null
   },
   {
    "name": "Wall, Anna",
    "slug": "wall-anna",
    "num": "99",
-   "pos": "GK",
+   "pos": "gk",
    "gp": 4,
    "starts": 2,
    "min": 218,
@@ -1757,7 +1729,7 @@
     "saves": 19,
     "save_pct": 79.2
    },
-   "no": 20,
+   "no": 19,
    "gk_save_pct": 79.2
   },
   {
@@ -1779,7 +1751,7 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 21,
+   "no": 20,
    "gk_save_pct": null
   },
   {
@@ -1801,7 +1773,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 22,
+   "no": 21,
    "gk_save_pct": null
   },
   {
@@ -1823,7 +1795,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 23,
+   "no": 22,
    "gk_save_pct": null
   },
   {
@@ -1845,7 +1817,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 24,
+   "no": 23,
    "gk_save_pct": null
   },
   {
@@ -1867,7 +1839,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 25,
+   "no": 24,
    "gk_save_pct": null
   }
  ],

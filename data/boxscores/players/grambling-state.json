@@ -5586,9 +5586,9 @@
    "num": "0",
    "pos": "gk",
    "totals": {
-    "gp": 1,
+    "gp": 2,
     "starts": 0,
-    "min": 45,
+    "min": 83,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -5601,64 +5601,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 1,
-     "ga": 4,
-     "saves": 5,
-     "save_pct": 55.6
-    }
-   },
-   "matches": [
-    {
-     "date": "2026-09-11",
-     "opponent": "Arizona State",
-     "home": false,
-     "result": "L",
-     "score": "0-8",
-     "start": false,
-     "pos": "gk",
-     "num": "0",
-     "min": 45,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "45:00",
-      "ga": 4,
-      "saves": 5
-     }
-    }
-   ]
-  },
-  {
-   "name": "Myers, DNaela",
-   "slug": "myers-dnaela",
-   "num": "0",
-   "pos": "GK",
-   "totals": {
-    "gp": 1,
-    "starts": 0,
-    "min": 38,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
-    "goalie": {
-     "gp": 1,
-     "ga": 1,
-     "saves": 5,
-     "save_pct": 83.3
+     "gp": 2,
+     "ga": 5,
+     "saves": 10,
+     "save_pct": 66.7
     }
    },
    "matches": [
@@ -5683,6 +5629,30 @@
      "goalie": {
       "min": "38:57",
       "ga": 1,
+      "saves": 5
+     }
+    },
+    {
+     "date": "2026-09-11",
+     "opponent": "Arizona State",
+     "home": false,
+     "result": "L",
+     "score": "0-8",
+     "start": false,
+     "pos": "gk",
+     "num": "0",
+     "min": 45,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "45:00",
+      "ga": 4,
       "saves": 5
      }
     }

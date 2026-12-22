@@ -1885,7 +1885,7 @@
    "name": "Dalessandro, Grace",
    "slug": "dalessandro-grace",
    "num": "1",
-   "pos": "GK",
+   "pos": "gk",
    "totals": {
     "gp": 2,
     "starts": 1,
@@ -3230,9 +3230,9 @@
    "num": "0",
    "pos": "GK",
    "totals": {
-    "gp": 10,
-    "starts": 10,
-    "min": 900,
+    "gp": 16,
+    "starts": 16,
+    "min": 1395,
     "sh": 0,
     "sog": 0,
     "g": 0,
@@ -3245,10 +3245,10 @@
     "shots_saved": null,
     "shots_off_target": null,
     "goalie": {
-     "gp": 10,
-     "ga": 7,
-     "saves": 40,
-     "save_pct": 85.1
+     "gp": 16,
+     "ga": 9,
+     "saves": 65,
+     "save_pct": 87.8
     }
    },
    "matches": [
@@ -3274,6 +3274,30 @@
       "min": "90:00",
       "ga": 1,
       "saves": 2
+     }
+    },
+    {
+     "date": "2026-08-30",
+     "opponent": "New Haven",
+     "home": false,
+     "result": "W",
+     "score": "5-0",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 45,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "45:00",
+      "ga": 0,
+      "saves": 0
      }
     },
     {
@@ -3325,6 +3349,54 @@
      }
     },
     {
+     "date": "2026-09-17",
+     "opponent": "Hofstra",
+     "home": false,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 0,
+      "saves": 1
+     }
+    },
+    {
+     "date": "2026-09-26",
+     "opponent": "DePaul",
+     "home": false,
+     "result": "D",
+     "score": "0-0",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 0,
+      "saves": 4
+     }
+    },
+    {
      "date": "2026-09-30",
      "opponent": "Butler",
      "home": true,
@@ -3346,6 +3418,30 @@
       "min": "90:00",
       "ga": 0,
       "saves": 6
+     }
+    },
+    {
+     "date": "2026-10-03",
+     "opponent": "Xavier",
+     "home": false,
+     "result": "L",
+     "score": "0-2",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 2,
+      "saves": 7
      }
     },
     {
@@ -3421,6 +3517,30 @@
      }
     },
     {
+     "date": "2026-10-24",
+     "opponent": "Georgetown",
+     "home": false,
+     "result": "W",
+     "score": "1-0",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 0,
+      "saves": 8
+     }
+    },
+    {
      "date": "2026-10-28",
      "opponent": "Marquette",
      "home": true,
@@ -3469,180 +3589,6 @@
      }
     },
     {
-     "date": "2026-11-11",
-     "opponent": "Villanova",
-     "home": true,
-     "result": "L",
-     "score": "0-3",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 3,
-      "saves": 4
-     }
-    }
-   ]
-  },
-  {
-   "name": "Kleinsmith, Katherine",
-   "slug": "kleinsmith-katherine",
-   "num": "0",
-   "pos": "GK",
-   "totals": {
-    "gp": 6,
-    "starts": 6,
-    "min": 495,
-    "sh": 0,
-    "sog": 0,
-    "g": 0,
-    "a": 0,
-    "fouls": 0,
-    "yc": 0,
-    "rc": 0,
-    "pk_g": 0,
-    "shot_pct": null,
-    "shots_saved": null,
-    "shots_off_target": null,
-    "goalie": {
-     "gp": 6,
-     "ga": 2,
-     "saves": 25,
-     "save_pct": 92.6
-    }
-   },
-   "matches": [
-    {
-     "date": "2026-08-30",
-     "opponent": "New Haven",
-     "home": false,
-     "result": "W",
-     "score": "5-0",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 45,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "45:00",
-      "ga": 0,
-      "saves": 0
-     }
-    },
-    {
-     "date": "2026-09-17",
-     "opponent": "Hofstra",
-     "home": false,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 0,
-      "saves": 1
-     }
-    },
-    {
-     "date": "2026-09-26",
-     "opponent": "DePaul",
-     "home": false,
-     "result": "D",
-     "score": "0-0",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 0,
-      "saves": 4
-     }
-    },
-    {
-     "date": "2026-10-03",
-     "opponent": "Xavier",
-     "home": false,
-     "result": "L",
-     "score": "0-2",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 2,
-      "saves": 7
-     }
-    },
-    {
-     "date": "2026-10-24",
-     "opponent": "Georgetown",
-     "home": false,
-     "result": "W",
-     "score": "1-0",
-     "start": true,
-     "pos": "GK",
-     "num": "0",
-     "min": 90,
-     "sh": 0,
-     "sog": 0,
-     "g": 0,
-     "a": 0,
-     "fouls": 0,
-     "yc": 0,
-     "rc": 0,
-     "pk_g": 0,
-     "goalie": {
-      "min": "90:00",
-      "ga": 0,
-      "saves": 8
-     }
-    },
-    {
      "date": "2026-11-07",
      "opponent": "St. John's",
      "home": false,
@@ -3664,6 +3610,30 @@
       "min": "90:00",
       "ga": 0,
       "saves": 5
+     }
+    },
+    {
+     "date": "2026-11-11",
+     "opponent": "Villanova",
+     "home": true,
+     "result": "L",
+     "score": "0-3",
+     "start": true,
+     "pos": "GK",
+     "num": "0",
+     "min": 90,
+     "sh": 0,
+     "sog": 0,
+     "g": 0,
+     "a": 0,
+     "fouls": 0,
+     "yc": 0,
+     "rc": 0,
+     "pk_g": 0,
+     "goalie": {
+      "min": "90:00",
+      "ga": 3,
+      "saves": 4
      }
     }
    ]

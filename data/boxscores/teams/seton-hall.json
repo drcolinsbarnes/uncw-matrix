@@ -1347,6 +1347,34 @@
    "gk_save_pct": null
   },
   {
+   "name": "Kleinsmith, Kate",
+   "slug": "kleinsmith-kate",
+   "num": "0",
+   "pos": "GK",
+   "gp": 16,
+   "starts": 16,
+   "min": 1395,
+   "sh": 0,
+   "sog": 0,
+   "g": 0,
+   "a": 0,
+   "fouls": 0,
+   "yc": 0,
+   "rc": 0,
+   "pk_g": 0,
+   "shot_pct": null,
+   "shots_saved": null,
+   "shots_off_target": null,
+   "goalie": {
+    "gp": 16,
+    "ga": 9,
+    "saves": 65,
+    "save_pct": 87.8
+   },
+   "no": 3,
+   "gk_save_pct": 87.8
+  },
+  {
    "name": "Azevedo, Brianna",
    "slug": "azevedo-brianna",
    "num": "10",
@@ -1365,7 +1393,7 @@
    "shot_pct": 50.0,
    "shots_saved": 4,
    "shots_off_target": 6,
-   "no": 3,
+   "no": 4,
    "gk_save_pct": null
   },
   {
@@ -1387,7 +1415,7 @@
    "shot_pct": 40.0,
    "shots_saved": 7,
    "shots_off_target": 15,
-   "no": 4,
+   "no": 5,
    "gk_save_pct": null
   },
   {
@@ -1409,7 +1437,7 @@
    "shot_pct": 41.2,
    "shots_saved": 10,
    "shots_off_target": 20,
-   "no": 5,
+   "no": 6,
    "gk_save_pct": null
   },
   {
@@ -1431,7 +1459,7 @@
    "shot_pct": 56.2,
    "shots_saved": 7,
    "shots_off_target": 7,
-   "no": 6,
+   "no": 7,
    "gk_save_pct": null
   },
   {
@@ -1453,36 +1481,8 @@
    "shot_pct": 37.5,
    "shots_saved": 3,
    "shots_off_target": 5,
-   "no": 7,
-   "gk_save_pct": null
-  },
-  {
-   "name": "Kleinsmith, Kate",
-   "slug": "kleinsmith-kate",
-   "num": "0",
-   "pos": "GK",
-   "gp": 10,
-   "starts": 10,
-   "min": 900,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 10,
-    "ga": 7,
-    "saves": 40,
-    "save_pct": 85.1
-   },
    "no": 8,
-   "gk_save_pct": 85.1
+   "gk_save_pct": null
   },
   {
    "name": "Proia, Nicole",
@@ -1661,34 +1661,6 @@
    "gk_save_pct": null
   },
   {
-   "name": "Kleinsmith, Katherine",
-   "slug": "kleinsmith-katherine",
-   "num": "0",
-   "pos": "GK",
-   "gp": 6,
-   "starts": 6,
-   "min": 495,
-   "sh": 0,
-   "sog": 0,
-   "g": 0,
-   "a": 0,
-   "fouls": 0,
-   "yc": 0,
-   "rc": 0,
-   "pk_g": 0,
-   "shot_pct": null,
-   "shots_saved": null,
-   "shots_off_target": null,
-   "goalie": {
-    "gp": 6,
-    "ga": 2,
-    "saves": 25,
-    "save_pct": 92.6
-   },
-   "no": 17,
-   "gk_save_pct": 92.6
-  },
-  {
    "name": "Sanders, Leyla",
    "slug": "sanders-leyla",
    "num": "8",
@@ -1707,7 +1679,7 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 18,
+   "no": 17,
    "gk_save_pct": null
   },
   {
@@ -1729,7 +1701,7 @@
    "shot_pct": 50.0,
    "shots_saved": 3,
    "shots_off_target": 3,
-   "no": 19,
+   "no": 18,
    "gk_save_pct": null
   },
   {
@@ -1751,7 +1723,7 @@
    "shot_pct": 100.0,
    "shots_saved": 7,
    "shots_off_target": 0,
-   "no": 20,
+   "no": 19,
    "gk_save_pct": null
   },
   {
@@ -1773,14 +1745,14 @@
    "shot_pct": 0.0,
    "shots_saved": 0,
    "shots_off_target": 1,
-   "no": 21,
+   "no": 20,
    "gk_save_pct": null
   },
   {
    "name": "Dalessandro, Grace",
    "slug": "dalessandro-grace",
    "num": "1",
-   "pos": "GK",
+   "pos": "gk",
    "gp": 2,
    "starts": 1,
    "min": 135,
@@ -1801,7 +1773,7 @@
     "saves": 2,
     "save_pct": 100.0
    },
-   "no": 22,
+   "no": 21,
    "gk_save_pct": 100.0
   },
   {
@@ -1823,7 +1795,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 23,
+   "no": 22,
    "gk_save_pct": null
   },
   {
@@ -1845,7 +1817,7 @@
    "shot_pct": 66.7,
    "shots_saved": 2,
    "shots_off_target": 1,
-   "no": 24,
+   "no": 23,
    "gk_save_pct": null
   },
   {
@@ -1867,7 +1839,7 @@
    "shot_pct": 100.0,
    "shots_saved": 1,
    "shots_off_target": 0,
-   "no": 25,
+   "no": 24,
    "gk_save_pct": null
   },
   {
@@ -1889,7 +1861,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 26,
+   "no": 25,
    "gk_save_pct": null
   },
   {
@@ -1911,7 +1883,7 @@
    "shot_pct": null,
    "shots_saved": null,
    "shots_off_target": null,
-   "no": 27,
+   "no": 26,
    "gk_save_pct": null
   }
  ],
